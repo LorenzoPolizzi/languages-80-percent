@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/eurobarometer_540_l2.csv
+!data/raw/l2_overrides.csv
