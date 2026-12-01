@@ -1,5 +1,7 @@
 pandas>=2.2
 numpy>=1.26
 matplotlib>=3.8
+openpyxl>=3.1
+certifi>=2024.0
 jupyterlab>=4.1
 ipykernel>=6.29

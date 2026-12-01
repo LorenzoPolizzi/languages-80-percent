@@ -1,0 +1,2129 @@
+{
+  "metadata": {
+    "generated_on": "2026-12-01",
+    "target_threshold_pct": 80.0,
+    "construct": "L1 (CLDR base + census overrides for MX/ID/BR/HK) + conversational English L2 (27 non-EU overrides) + EU-27 L1/L2 conversational (Eurobarometer 540, 25 languages)",
+    "model": "Within-country conditional independence (noisy-OR) with re-optimized [zero-overlap, max-overlap] sensitivity bounds",
+    "vintages": {
+      "population": "World Bank SP.POP.TOTL (latest, 2025; excludes Taiwan)",
+      "online_users": "World Bank IT.NET.USER.ZS (latest 2021-2025; 97.2% world pop covered)",
+      "global_travelers": "World Bank ST.INT.DPRT (2019 pre-COVID + capped non-EU tier imputation)",
+      "eu_tourists": "Eurostat tour_occ_arnraw (2024; 90.2% of EU-27 foreign arrivals retained)",
+      "us_tourists": "U.S. Dept. of Commerce NTTO (2024; top 14 source markets = 80.6% of 72.39M total)"
+    }
+  },
+  "scenarios": {
+    "World Population": {
+      "k80": 37,
+      "k80_interval": [
+        19,
+        null
+      ],
+      "lower_bound_ceiling_pct": 75.25,
+      "k80_macro_languages": 35,
+      "curve": [
+        {
+          "step": 1,
+          "lang": "en",
+          "language_name": "English",
+          "marginal_gain_pct": 18.18,
+          "cum_coverage_pct": 18.18,
+          "lower_bound_pct": 18.18,
+          "upper_bound_pct": 18.18
+        },
+        {
+          "step": 2,
+          "lang": "zh",
+          "language_name": "Mandarin Chinese",
+          "marginal_gain_pct": 15.44,
+          "cum_coverage_pct": 33.62,
+          "lower_bound_pct": 33.47,
+          "upper_bound_pct": 33.9
+        },
+        {
+          "step": 3,
+          "lang": "hi",
+          "language_name": "Hindi",
+          "marginal_gain_pct": 6.56,
+          "cum_coverage_pct": 40.18,
+          "lower_bound_pct": 38.9,
+          "upper_bound_pct": 41.25
+        },
+        {
+          "step": 4,
+          "lang": "es",
+          "language_name": "Spanish",
+          "marginal_gain_pct": 5.21,
+          "cum_coverage_pct": 45.4,
+          "lower_bound_pct": 43.72,
+          "upper_bound_pct": 47.11
+        },
+        {
+          "step": 5,
+          "lang": "ar",
+          "language_name": "Arabic",
+          "marginal_gain_pct": 4.45,
+          "cum_coverage_pct": 49.84,
+          "lower_bound_pct": 48.02,
+          "upper_bound_pct": 51.87
+        },
+        {
+          "step": 6,
+          "lang": "ur",
+          "language_name": "Urdu",
+          "marginal_gain_pct": 3.08,
+          "cum_coverage_pct": 52.92,
+          "lower_bound_pct": 50.99,
+          "upper_bound_pct": 55.51
+        },
+        {
+          "step": 7,
+          "lang": "pt",
+          "language_name": "Portuguese",
+          "marginal_gain_pct": 2.98,
+          "cum_coverage_pct": 55.9,
+          "lower_bound_pct": 53.92,
+          "upper_bound_pct": 58.72
+        },
+        {
+          "step": 8,
+          "lang": "id",
+          "language_name": "Indonesian",
+          "marginal_gain_pct": 2.92,
+          "cum_coverage_pct": 58.82,
+          "lower_bound_pct": 56.51,
+          "upper_bound_pct": 61.82
+        },
+        {
+          "step": 9,
+          "lang": "fr",
+          "language_name": "French",
+          "marginal_gain_pct": 2.51,
+          "cum_coverage_pct": 61.33,
+          "lower_bound_pct": 58.71,
+          "upper_bound_pct": 64.87
+        },
+        {
+          "step": 10,
+          "lang": "bn",
+          "language_name": "Bengali",
+          "marginal_gain_pct": 2.45,
+          "cum_coverage_pct": 63.78,
+          "lower_bound_pct": 60.88,
+          "upper_bound_pct": 67.74
+        },
+        {
+          "step": 11,
+          "lang": "ru",
+          "language_name": "Russian",
+          "marginal_gain_pct": 2.31,
+          "cum_coverage_pct": 66.09,
+          "lower_bound_pct": 62.6,
+          "upper_bound_pct": 70.19
+        },
+        {
+          "step": 12,
+          "lang": "sw",
+          "language_name": "Swahili",
+          "marginal_gain_pct": 1.88,
+          "cum_coverage_pct": 67.98,
+          "lower_bound_pct": 64.04,
+          "upper_bound_pct": 72.58
+        },
+        {
+          "step": 13,
+          "lang": "ja",
+          "language_name": "Japanese",
+          "marginal_gain_pct": 1.29,
+          "cum_coverage_pct": 69.26,
+          "lower_bound_pct": 65.32,
+          "upper_bound_pct": 73.93
+        },
+        {
+          "step": 14,
+          "lang": "fa",
+          "language_name": "Persian",
+          "marginal_gain_pct": 1.1,
+          "cum_coverage_pct": 70.36,
+          "lower_bound_pct": 66.41,
+          "upper_bound_pct": 75.22
+        },
+        {
+          "step": 15,
+          "lang": "vi",
+          "language_name": "Vietnamese",
+          "marginal_gain_pct": 0.97,
+          "cum_coverage_pct": 71.34,
+          "lower_bound_pct": 67.38,
+          "upper_bound_pct": 76.47
+        },
+        {
+          "step": 16,
+          "lang": "tr",
+          "language_name": "Turkish",
+          "marginal_gain_pct": 0.82,
+          "cum_coverage_pct": 72.16,
+          "lower_bound_pct": 68.17,
+          "upper_bound_pct": 77.6
+        },
+        {
+          "step": 17,
+          "lang": "ko",
+          "language_name": "Korean",
+          "marginal_gain_pct": 0.79,
+          "cum_coverage_pct": 72.95,
+          "lower_bound_pct": 68.96,
+          "upper_bound_pct": 78.71
+        },
+        {
+          "step": 18,
+          "lang": "te",
+          "language_name": "Telugu",
+          "marginal_gain_pct": 0.59,
+          "cum_coverage_pct": 73.54,
+          "lower_bound_pct": 69.53,
+          "upper_bound_pct": 79.77
+        },
+        {
+          "step": 19,
+          "lang": "th",
+          "language_name": "Thai",
+          "marginal_gain_pct": 0.58,
+          "cum_coverage_pct": 74.13,
+          "lower_bound_pct": 69.99,
+          "upper_bound_pct": 80.81
+        },
+        {
+          "step": 20,
+          "lang": "mr",
+          "language_name": "Marathi",
+          "marginal_gain_pct": 0.53,
+          "cum_coverage_pct": 74.66,
+          "lower_bound_pct": 70.41,
+          "upper_bound_pct": 81.71
+        },
+        {
+          "step": 21,
+          "lang": "am",
+          "language_name": "Amharic",
+          "marginal_gain_pct": 0.49,
+          "cum_coverage_pct": 75.15,
+          "lower_bound_pct": 70.82,
+          "upper_bound_pct": 82.53
+        },
+        {
+          "step": 22,
+          "lang": "ta",
+          "language_name": "Tamil",
+          "marginal_gain_pct": 0.46,
+          "cum_coverage_pct": 75.62,
+          "lower_bound_pct": 71.2,
+          "upper_bound_pct": 83.33
+        },
+        {
+          "step": 23,
+          "lang": "my",
+          "language_name": "Burmese",
+          "marginal_gain_pct": 0.43,
+          "cum_coverage_pct": 76.04,
+          "lower_bound_pct": 71.52,
+          "upper_bound_pct": 84.03
+        },
+        {
+          "step": 24,
+          "lang": "it",
+          "language_name": "Italian",
+          "marginal_gain_pct": 0.42,
+          "cum_coverage_pct": 76.47,
+          "lower_bound_pct": 71.81,
+          "upper_bound_pct": 84.69
+        },
+        {
+          "step": 25,
+          "lang": "de",
+          "language_name": "German",
+          "marginal_gain_pct": 0.38,
+          "cum_coverage_pct": 76.84,
+          "lower_bound_pct": 72.07,
+          "upper_bound_pct": 85.3
+        },
+        {
+          "step": 26,
+          "lang": "uz",
+          "language_name": "Uzbek",
+          "marginal_gain_pct": 0.35,
+          "cum_coverage_pct": 77.19,
+          "lower_bound_pct": 72.26,
+          "upper_bound_pct": 85.87
+        },
+        {
+          "step": 27,
+          "lang": "om",
+          "language_name": "Oromo",
+          "marginal_gain_pct": 0.32,
+          "cum_coverage_pct": 77.51,
+          "lower_bound_pct": 72.44,
+          "upper_bound_pct": 86.45
+        },
+        {
+          "step": 28,
+          "lang": "ha",
+          "language_name": "Hausa",
+          "marginal_gain_pct": 0.31,
+          "cum_coverage_pct": 77.82,
+          "lower_bound_pct": 72.59,
+          "upper_bound_pct": 86.99
+        },
+        {
+          "step": 29,
+          "lang": "gu",
+          "language_name": "Gujarati",
+          "marginal_gain_pct": 0.3,
+          "cum_coverage_pct": 78.12,
+          "lower_bound_pct": 72.74,
+          "upper_bound_pct": 87.53
+        },
+        {
+          "step": 30,
+          "lang": "pa",
+          "language_name": "Punjabi",
+          "marginal_gain_pct": 0.28,
+          "cum_coverage_pct": 78.4,
+          "lower_bound_pct": 72.86,
+          "upper_bound_pct": 88.06
+        },
+        {
+          "step": 31,
+          "lang": "pl",
+          "language_name": "Polish",
+          "marginal_gain_pct": 0.27,
+          "cum_coverage_pct": 78.67,
+          "lower_bound_pct": 72.97,
+          "upper_bound_pct": 88.55
+        },
+        {
+          "step": 32,
+          "lang": "fil",
+          "language_name": "Filipino",
+          "marginal_gain_pct": 0.27,
+          "cum_coverage_pct": 78.93,
+          "lower_bound_pct": 73.08,
+          "upper_bound_pct": 89.0
+        },
+        {
+          "step": 33,
+          "lang": "pcm",
+          "language_name": "Nigerian Pidgin",
+          "marginal_gain_pct": 0.25,
+          "cum_coverage_pct": 79.18,
+          "lower_bound_pct": 73.19,
+          "upper_bound_pct": 89.42
+        },
+        {
+          "step": 34,
+          "lang": "kn",
+          "language_name": "Kannada",
+          "marginal_gain_pct": 0.23,
+          "cum_coverage_pct": 79.41,
+          "lower_bound_pct": 73.3,
+          "upper_bound_pct": 89.84
+        },
+        {
+          "step": 35,
+          "lang": "mg",
+          "language_name": "Malagasy",
+          "marginal_gain_pct": 0.22,
+          "cum_coverage_pct": 79.63,
+          "lower_bound_pct": 73.4,
+          "upper_bound_pct": 90.23
+        },
+        {
+          "step": 36,
+          "lang": "km",
+          "language_name": "Khmer",
+          "marginal_gain_pct": 0.19,
+          "cum_coverage_pct": 79.82,
+          "lower_bound_pct": 73.5,
+          "upper_bound_pct": 90.61
+        },
+        {
+          "step": 37,
+          "lang": "ml",
+          "language_name": "Malayalam",
+          "marginal_gain_pct": 0.19,
+          "cum_coverage_pct": 80.01,
+          "lower_bound_pct": 73.59,
+          "upper_bound_pct": 90.9
+        },
+        {
+          "step": 38,
+          "lang": "ne",
+          "language_name": "Nepali",
+          "marginal_gain_pct": 0.19,
+          "cum_coverage_pct": 80.2,
+          "lower_bound_pct": 73.68,
+          "upper_bound_pct": 91.17
+        },
+        {
+          "step": 39,
+          "lang": "or",
+          "language_name": "Odia",
+          "marginal_gain_pct": 0.18,
+          "cum_coverage_pct": 80.38,
+          "lower_bound_pct": 73.77,
+          "upper_bound_pct": 91.43
+        },
+        {
+          "step": 40,
+          "lang": "az",
+          "language_name": "Azerbaijani",
+          "marginal_gain_pct": 0.18,
+          "cum_coverage_pct": 80.56,
+          "lower_bound_pct": 73.85,
+          "upper_bound_pct": 91.66
+        },
+        {
+          "step": 41,
+          "lang": "so",
+          "language_name": "Somali",
+          "marginal_gain_pct": 0.17,
+          "cum_coverage_pct": 80.73,
+          "lower_bound_pct": 73.94,
+          "upper_bound_pct": 91.88
+        },
+        {
+          "step": 42,
+          "lang": "ro",
+          "language_name": "Romanian",
+          "marginal_gain_pct": 0.16,
+          "cum_coverage_pct": 80.89,
+          "lower_bound_pct": 74.01,
+          "upper_bound_pct": 92.08
+        },
+        {
+          "step": 43,
+          "lang": "uk",
+          "language_name": "Ukrainian",
+          "marginal_gain_pct": 0.15,
+          "cum_coverage_pct": 81.04,
+          "lower_bound_pct": 74.09,
+          "upper_bound_pct": 92.28
+        },
+        {
+          "step": 44,
+          "lang": "bho",
+          "language_name": "Bhojpuri",
+          "marginal_gain_pct": 0.14,
+          "cum_coverage_pct": 81.18,
+          "lower_bound_pct": 74.16,
+          "upper_bound_pct": 92.48
+        },
+        {
+          "step": 45,
+          "lang": "apd",
+          "language_name": "Sudanese Arabic",
+          "marginal_gain_pct": 0.14,
+          "cum_coverage_pct": 81.32,
+          "lower_bound_pct": 74.23,
+          "upper_bound_pct": 92.67
+        }
+      ]
+    },
+    "Online Population": {
+      "k80": 22,
+      "k80_interval": [
+        15,
+        null
+      ],
+      "lower_bound_ceiling_pct": 79.28,
+      "k80_macro_languages": 20,
+      "curve": [
+        {
+          "step": 1,
+          "lang": "zh",
+          "language_name": "Mandarin Chinese",
+          "marginal_gain_pct": 20.23,
+          "cum_coverage_pct": 20.23,
+          "lower_bound_pct": 20.23,
+          "upper_bound_pct": 20.23
+        },
+        {
+          "step": 2,
+          "lang": "en",
+          "language_name": "English",
+          "marginal_gain_pct": 19.42,
+          "cum_coverage_pct": 39.64,
+          "lower_bound_pct": 39.46,
+          "upper_bound_pct": 40.01
+        },
+        {
+          "step": 3,
+          "lang": "hi",
+          "language_name": "Hindi",
+          "marginal_gain_pct": 6.44,
+          "cum_coverage_pct": 46.08,
+          "lower_bound_pct": 44.98,
+          "upper_bound_pct": 47.23
+        },
+        {
+          "step": 4,
+          "lang": "es",
+          "language_name": "Spanish",
+          "marginal_gain_pct": 5.96,
+          "cum_coverage_pct": 52.04,
+          "lower_bound_pct": 50.31,
+          "upper_bound_pct": 53.93
+        },
+        {
+          "step": 5,
+          "lang": "ar",
+          "language_name": "Arabic",
+          "marginal_gain_pct": 3.87,
+          "cum_coverage_pct": 55.91,
+          "lower_bound_pct": 54.07,
+          "upper_bound_pct": 58.08
+        },
+        {
+          "step": 6,
+          "lang": "pt",
+          "language_name": "Portuguese",
+          "marginal_gain_pct": 3.2,
+          "cum_coverage_pct": 59.12,
+          "lower_bound_pct": 57.26,
+          "upper_bound_pct": 61.36
+        },
+        {
+          "step": 7,
+          "lang": "ru",
+          "language_name": "Russian",
+          "marginal_gain_pct": 2.99,
+          "cum_coverage_pct": 62.11,
+          "lower_bound_pct": 60.25,
+          "upper_bound_pct": 64.53
+        },
+        {
+          "step": 8,
+          "lang": "id",
+          "language_name": "Indonesian",
+          "marginal_gain_pct": 2.98,
+          "cum_coverage_pct": 65.09,
+          "lower_bound_pct": 63.1,
+          "upper_bound_pct": 67.7
+        },
+        {
+          "step": 9,
+          "lang": "ur",
+          "language_name": "Urdu",
+          "marginal_gain_pct": 2.55,
+          "cum_coverage_pct": 67.65,
+          "lower_bound_pct": 65.18,
+          "upper_bound_pct": 70.79
+        },
+        {
+          "step": 10,
+          "lang": "bn",
+          "language_name": "Bengali",
+          "marginal_gain_pct": 2.0,
+          "cum_coverage_pct": 69.65,
+          "lower_bound_pct": 66.71,
+          "upper_bound_pct": 73.52
+        },
+        {
+          "step": 11,
+          "lang": "fr",
+          "language_name": "French",
+          "marginal_gain_pct": 1.62,
+          "cum_coverage_pct": 71.27,
+          "lower_bound_pct": 68.0,
+          "upper_bound_pct": 75.5
+        },
+        {
+          "step": 12,
+          "lang": "ja",
+          "language_name": "Japanese",
+          "marginal_gain_pct": 1.54,
+          "cum_coverage_pct": 72.81,
+          "lower_bound_pct": 69.27,
+          "upper_bound_pct": 77.12
+        },
+        {
+          "step": 13,
+          "lang": "vi",
+          "language_name": "Vietnamese",
+          "marginal_gain_pct": 1.15,
+          "cum_coverage_pct": 73.96,
+          "lower_bound_pct": 70.41,
+          "upper_bound_pct": 78.45
+        },
+        {
+          "step": 14,
+          "lang": "fa",
+          "language_name": "Persian",
+          "marginal_gain_pct": 1.06,
+          "cum_coverage_pct": 75.02,
+          "lower_bound_pct": 71.46,
+          "upper_bound_pct": 79.71
+        },
+        {
+          "step": 15,
+          "lang": "tr",
+          "language_name": "Turkish",
+          "marginal_gain_pct": 1.03,
+          "cum_coverage_pct": 76.05,
+          "lower_bound_pct": 72.46,
+          "upper_bound_pct": 80.97
+        },
+        {
+          "step": 16,
+          "lang": "th",
+          "language_name": "Thai",
+          "marginal_gain_pct": 0.74,
+          "cum_coverage_pct": 76.79,
+          "lower_bound_pct": 73.19,
+          "upper_bound_pct": 82.19
+        },
+        {
+          "step": 17,
+          "lang": "ko",
+          "language_name": "Korean",
+          "marginal_gain_pct": 0.7,
+          "cum_coverage_pct": 77.49,
+          "lower_bound_pct": 73.88,
+          "upper_bound_pct": 83.33
+        },
+        {
+          "step": 18,
+          "lang": "sw",
+          "language_name": "Swahili",
+          "marginal_gain_pct": 0.65,
+          "cum_coverage_pct": 78.14,
+          "lower_bound_pct": 74.45,
+          "upper_bound_pct": 84.42
+        },
+        {
+          "step": 19,
+          "lang": "te",
+          "language_name": "Telugu",
+          "marginal_gain_pct": 0.58,
+          "cum_coverage_pct": 78.72,
+          "lower_bound_pct": 74.98,
+          "upper_bound_pct": 85.51
+        },
+        {
+          "step": 20,
+          "lang": "de",
+          "language_name": "German",
+          "marginal_gain_pct": 0.53,
+          "cum_coverage_pct": 79.25,
+          "lower_bound_pct": 75.5,
+          "upper_bound_pct": 86.4
+        },
+        {
+          "step": 21,
+          "lang": "mr",
+          "language_name": "Marathi",
+          "marginal_gain_pct": 0.52,
+          "cum_coverage_pct": 79.78,
+          "lower_bound_pct": 75.91,
+          "upper_bound_pct": 87.21
+        },
+        {
+          "step": 22,
+          "lang": "it",
+          "language_name": "Italian",
+          "marginal_gain_pct": 0.49,
+          "cum_coverage_pct": 80.27,
+          "lower_bound_pct": 76.27,
+          "upper_bound_pct": 88.0
+        },
+        {
+          "step": 23,
+          "lang": "ta",
+          "language_name": "Tamil",
+          "marginal_gain_pct": 0.45,
+          "cum_coverage_pct": 80.72,
+          "lower_bound_pct": 76.49,
+          "upper_bound_pct": 88.73
+        },
+        {
+          "step": 24,
+          "lang": "uz",
+          "language_name": "Uzbek",
+          "marginal_gain_pct": 0.42,
+          "cum_coverage_pct": 81.13,
+          "lower_bound_pct": 76.68,
+          "upper_bound_pct": 89.38
+        },
+        {
+          "step": 25,
+          "lang": "pl",
+          "language_name": "Polish",
+          "marginal_gain_pct": 0.34,
+          "cum_coverage_pct": 81.47,
+          "lower_bound_pct": 76.83,
+          "upper_bound_pct": 90.0
+        },
+        {
+          "step": 26,
+          "lang": "gu",
+          "language_name": "Gujarati",
+          "marginal_gain_pct": 0.3,
+          "cum_coverage_pct": 81.76,
+          "lower_bound_pct": 76.97,
+          "upper_bound_pct": 90.57
+        },
+        {
+          "step": 27,
+          "lang": "pa",
+          "language_name": "Punjabi",
+          "marginal_gain_pct": 0.25,
+          "cum_coverage_pct": 82.02,
+          "lower_bound_pct": 77.1,
+          "upper_bound_pct": 91.13
+        },
+        {
+          "step": 28,
+          "lang": "fil",
+          "language_name": "Filipino",
+          "marginal_gain_pct": 0.25,
+          "cum_coverage_pct": 82.27,
+          "lower_bound_pct": 77.22,
+          "upper_bound_pct": 91.69
+        },
+        {
+          "step": 29,
+          "lang": "kn",
+          "language_name": "Kannada",
+          "marginal_gain_pct": 0.23,
+          "cum_coverage_pct": 82.49,
+          "lower_bound_pct": 77.33,
+          "upper_bound_pct": 92.18
+        },
+        {
+          "step": 30,
+          "lang": "az",
+          "language_name": "Azerbaijani",
+          "marginal_gain_pct": 0.22,
+          "cum_coverage_pct": 82.72,
+          "lower_bound_pct": 77.44,
+          "upper_bound_pct": 92.65
+        },
+        {
+          "step": 31,
+          "lang": "ro",
+          "language_name": "Romanian",
+          "marginal_gain_pct": 0.2,
+          "cum_coverage_pct": 82.91,
+          "lower_bound_pct": 77.54,
+          "upper_bound_pct": 93.0
+        },
+        {
+          "step": 32,
+          "lang": "ml",
+          "language_name": "Malayalam",
+          "marginal_gain_pct": 0.19,
+          "cum_coverage_pct": 83.1,
+          "lower_bound_pct": 77.65,
+          "upper_bound_pct": 93.36
+        },
+        {
+          "step": 33,
+          "lang": "km",
+          "language_name": "Khmer",
+          "marginal_gain_pct": 0.19,
+          "cum_coverage_pct": 83.29,
+          "lower_bound_pct": 77.74,
+          "upper_bound_pct": 93.61
+        },
+        {
+          "step": 34,
+          "lang": "or",
+          "language_name": "Odia",
+          "marginal_gain_pct": 0.18,
+          "cum_coverage_pct": 83.47,
+          "lower_bound_pct": 77.83,
+          "upper_bound_pct": 93.84
+        },
+        {
+          "step": 35,
+          "lang": "ms",
+          "language_name": "Malay",
+          "marginal_gain_pct": 0.18,
+          "cum_coverage_pct": 83.65,
+          "lower_bound_pct": 77.92,
+          "upper_bound_pct": 94.06
+        },
+        {
+          "step": 36,
+          "lang": "uk",
+          "language_name": "Ukrainian",
+          "marginal_gain_pct": 0.17,
+          "cum_coverage_pct": 83.82,
+          "lower_bound_pct": 78.01,
+          "upper_bound_pct": 94.28
+        },
+        {
+          "step": 37,
+          "lang": "pcm",
+          "language_name": "Nigerian Pidgin",
+          "marginal_gain_pct": 0.17,
+          "cum_coverage_pct": 83.98,
+          "lower_bound_pct": 78.09,
+          "upper_bound_pct": 94.48
+        },
+        {
+          "step": 38,
+          "lang": "am",
+          "language_name": "Amharic",
+          "marginal_gain_pct": 0.15,
+          "cum_coverage_pct": 84.13,
+          "lower_bound_pct": 78.16,
+          "upper_bound_pct": 94.68
+        },
+        {
+          "step": 39,
+          "lang": "zu",
+          "language_name": "Zulu",
+          "marginal_gain_pct": 0.14,
+          "cum_coverage_pct": 84.28,
+          "lower_bound_pct": 78.23,
+          "upper_bound_pct": 94.86
+        },
+        {
+          "step": 40,
+          "lang": "bho",
+          "language_name": "Bhojpuri",
+          "marginal_gain_pct": 0.14,
+          "cum_coverage_pct": 84.42,
+          "lower_bound_pct": 78.3,
+          "upper_bound_pct": 95.04
+        },
+        {
+          "step": 41,
+          "lang": "yue",
+          "language_name": "Cantonese",
+          "marginal_gain_pct": 0.14,
+          "cum_coverage_pct": 84.56,
+          "lower_bound_pct": 78.36,
+          "upper_bound_pct": 95.21
+        },
+        {
+          "step": 42,
+          "lang": "ak",
+          "language_name": "Akan",
+          "marginal_gain_pct": 0.13,
+          "cum_coverage_pct": 84.69,
+          "lower_bound_pct": 78.42,
+          "upper_bound_pct": 95.38
+        },
+        {
+          "step": 43,
+          "lang": "ne",
+          "language_name": "Nepali",
+          "marginal_gain_pct": 0.12,
+          "cum_coverage_pct": 84.82,
+          "lower_bound_pct": 78.47,
+          "upper_bound_pct": 95.54
+        },
+        {
+          "step": 44,
+          "lang": "wuu",
+          "language_name": "Wu Chinese",
+          "marginal_gain_pct": 0.12,
+          "cum_coverage_pct": 84.94,
+          "lower_bound_pct": 78.52,
+          "upper_bound_pct": 95.7
+        },
+        {
+          "step": 45,
+          "lang": "ha",
+          "language_name": "Hausa",
+          "marginal_gain_pct": 0.11,
+          "cum_coverage_pct": 85.05,
+          "lower_bound_pct": 78.57,
+          "upper_bound_pct": 95.85
+        }
+      ]
+    },
+    "Global Travelers (2019)": {
+      "k80": 10,
+      "k80_interval": [
+        7,
+        12
+      ],
+      "lower_bound_ceiling_pct": 90.76,
+      "k80_macro_languages": 9,
+      "curve": [
+        {
+          "step": 1,
+          "lang": "en",
+          "language_name": "English",
+          "marginal_gain_pct": 43.0,
+          "cum_coverage_pct": 43.0,
+          "lower_bound_pct": 43.0,
+          "upper_bound_pct": 43.0
+        },
+        {
+          "step": 2,
+          "lang": "zh",
+          "language_name": "Mandarin Chinese",
+          "marginal_gain_pct": 9.91,
+          "cum_coverage_pct": 52.91,
+          "lower_bound_pct": 51.39,
+          "upper_bound_pct": 54.55
+        },
+        {
+          "step": 3,
+          "lang": "es",
+          "language_name": "Spanish",
+          "marginal_gain_pct": 8.32,
+          "cum_coverage_pct": 61.23,
+          "lower_bound_pct": 58.83,
+          "upper_bound_pct": 64.42
+        },
+        {
+          "step": 4,
+          "lang": "ru",
+          "language_name": "Russian",
+          "marginal_gain_pct": 4.85,
+          "cum_coverage_pct": 66.08,
+          "lower_bound_pct": 63.11,
+          "upper_bound_pct": 69.94
+        },
+        {
+          "step": 5,
+          "lang": "ar",
+          "language_name": "Arabic",
+          "marginal_gain_pct": 4.36,
+          "cum_coverage_pct": 70.44,
+          "lower_bound_pct": 67.28,
+          "upper_bound_pct": 74.6
+        },
+        {
+          "step": 6,
+          "lang": "de",
+          "language_name": "German",
+          "marginal_gain_pct": 3.3,
+          "cum_coverage_pct": 73.74,
+          "lower_bound_pct": 69.8,
+          "upper_bound_pct": 78.7
+        },
+        {
+          "step": 7,
+          "lang": "fr",
+          "language_name": "French",
+          "marginal_gain_pct": 2.36,
+          "cum_coverage_pct": 76.1,
+          "lower_bound_pct": 72.12,
+          "upper_bound_pct": 81.2
+        },
+        {
+          "step": 8,
+          "lang": "it",
+          "language_name": "Italian",
+          "marginal_gain_pct": 2.02,
+          "cum_coverage_pct": 78.12,
+          "lower_bound_pct": 74.16,
+          "upper_bound_pct": 83.21
+        },
+        {
+          "step": 9,
+          "lang": "pl",
+          "language_name": "Polish",
+          "marginal_gain_pct": 1.8,
+          "cum_coverage_pct": 79.92,
+          "lower_bound_pct": 76.17,
+          "upper_bound_pct": 84.63
+        },
+        {
+          "step": 10,
+          "lang": "ko",
+          "language_name": "Korean",
+          "marginal_gain_pct": 1.4,
+          "cum_coverage_pct": 81.32,
+          "lower_bound_pct": 78.14,
+          "upper_bound_pct": 85.7
+        },
+        {
+          "step": 11,
+          "lang": "yue",
+          "language_name": "Cantonese",
+          "marginal_gain_pct": 1.18,
+          "cum_coverage_pct": 82.51,
+          "lower_bound_pct": 79.53,
+          "upper_bound_pct": 86.76
+        },
+        {
+          "step": 12,
+          "lang": "ja",
+          "language_name": "Japanese",
+          "marginal_gain_pct": 1.01,
+          "cum_coverage_pct": 83.52,
+          "lower_bound_pct": 80.54,
+          "upper_bound_pct": 87.5
+        },
+        {
+          "step": 13,
+          "lang": "hu",
+          "language_name": "Hungarian",
+          "marginal_gain_pct": 0.89,
+          "cum_coverage_pct": 84.41,
+          "lower_bound_pct": 81.55,
+          "upper_bound_pct": 88.22
+        },
+        {
+          "step": 14,
+          "lang": "ro",
+          "language_name": "Romanian",
+          "marginal_gain_pct": 0.77,
+          "cum_coverage_pct": 85.18,
+          "lower_bound_pct": 82.48,
+          "upper_bound_pct": 88.88
+        },
+        {
+          "step": 15,
+          "lang": "hi",
+          "language_name": "Hindi",
+          "marginal_gain_pct": 0.6,
+          "cum_coverage_pct": 85.77,
+          "lower_bound_pct": 83.07,
+          "upper_bound_pct": 89.53
+        },
+        {
+          "step": 16,
+          "lang": "vi",
+          "language_name": "Vietnamese",
+          "marginal_gain_pct": 0.59,
+          "cum_coverage_pct": 86.37,
+          "lower_bound_pct": 83.65,
+          "upper_bound_pct": 90.15
+        },
+        {
+          "step": 17,
+          "lang": "id",
+          "language_name": "Indonesian",
+          "marginal_gain_pct": 0.58,
+          "cum_coverage_pct": 86.95,
+          "lower_bound_pct": 84.14,
+          "upper_bound_pct": 90.7
+        },
+        {
+          "step": 18,
+          "lang": "uk",
+          "language_name": "Ukrainian",
+          "marginal_gain_pct": 0.53,
+          "cum_coverage_pct": 87.48,
+          "lower_bound_pct": 84.57,
+          "upper_bound_pct": 91.22
+        },
+        {
+          "step": 19,
+          "lang": "tr",
+          "language_name": "Turkish",
+          "marginal_gain_pct": 0.47,
+          "cum_coverage_pct": 87.96,
+          "lower_bound_pct": 84.98,
+          "upper_bound_pct": 91.72
+        },
+        {
+          "step": 20,
+          "lang": "th",
+          "language_name": "Thai",
+          "marginal_gain_pct": 0.41,
+          "cum_coverage_pct": 88.37,
+          "lower_bound_pct": 85.38,
+          "upper_bound_pct": 92.19
+        },
+        {
+          "step": 21,
+          "lang": "pt",
+          "language_name": "Portuguese",
+          "marginal_gain_pct": 0.39,
+          "cum_coverage_pct": 88.76,
+          "lower_bound_pct": 85.76,
+          "upper_bound_pct": 92.62
+        },
+        {
+          "step": 22,
+          "lang": "az",
+          "language_name": "Azerbaijani",
+          "marginal_gain_pct": 0.39,
+          "cum_coverage_pct": 89.15,
+          "lower_bound_pct": 86.14,
+          "upper_bound_pct": 93.04
+        },
+        {
+          "step": 23,
+          "lang": "sq",
+          "language_name": "Albanian",
+          "marginal_gain_pct": 0.38,
+          "cum_coverage_pct": 89.52,
+          "lower_bound_pct": 86.49,
+          "upper_bound_pct": 93.44
+        },
+        {
+          "step": 24,
+          "lang": "ur",
+          "language_name": "Urdu",
+          "marginal_gain_pct": 0.37,
+          "cum_coverage_pct": 89.9,
+          "lower_bound_pct": 86.82,
+          "upper_bound_pct": 93.81
+        },
+        {
+          "step": 25,
+          "lang": "uz",
+          "language_name": "Uzbek",
+          "marginal_gain_pct": 0.37,
+          "cum_coverage_pct": 90.26,
+          "lower_bound_pct": 87.15,
+          "upper_bound_pct": 94.18
+        },
+        {
+          "step": 26,
+          "lang": "ms",
+          "language_name": "Malay",
+          "marginal_gain_pct": 0.35,
+          "cum_coverage_pct": 90.61,
+          "lower_bound_pct": 87.43,
+          "upper_bound_pct": 94.53
+        },
+        {
+          "step": 27,
+          "lang": "fa",
+          "language_name": "Persian",
+          "marginal_gain_pct": 0.25,
+          "cum_coverage_pct": 90.87,
+          "lower_bound_pct": 87.68,
+          "upper_bound_pct": 94.86
+        },
+        {
+          "step": 28,
+          "lang": "bg",
+          "language_name": "Bulgarian",
+          "marginal_gain_pct": 0.19,
+          "cum_coverage_pct": 91.06,
+          "lower_bound_pct": 87.92,
+          "upper_bound_pct": 95.12
+        },
+        {
+          "step": 29,
+          "lang": "el",
+          "language_name": "Greek",
+          "marginal_gain_pct": 0.19,
+          "cum_coverage_pct": 91.25,
+          "lower_bound_pct": 88.15,
+          "upper_bound_pct": 95.37
+        },
+        {
+          "step": 30,
+          "lang": "sw",
+          "language_name": "Swahili",
+          "marginal_gain_pct": 0.19,
+          "cum_coverage_pct": 91.44,
+          "lower_bound_pct": 88.37,
+          "upper_bound_pct": 95.56
+        },
+        {
+          "step": 31,
+          "lang": "ka",
+          "language_name": "Georgian",
+          "marginal_gain_pct": 0.17,
+          "cum_coverage_pct": 91.61,
+          "lower_bound_pct": 88.55,
+          "upper_bound_pct": 95.73
+        },
+        {
+          "step": 32,
+          "lang": "cs",
+          "language_name": "Czech",
+          "marginal_gain_pct": 0.16,
+          "cum_coverage_pct": 91.78,
+          "lower_bound_pct": 88.72,
+          "upper_bound_pct": 95.88
+        },
+        {
+          "step": 33,
+          "lang": "hr",
+          "language_name": "Croatian",
+          "marginal_gain_pct": 0.13,
+          "cum_coverage_pct": 91.9,
+          "lower_bound_pct": 88.86,
+          "upper_bound_pct": 96.02
+        },
+        {
+          "step": 34,
+          "lang": "my",
+          "language_name": "Burmese",
+          "marginal_gain_pct": 0.12,
+          "cum_coverage_pct": 92.02,
+          "lower_bound_pct": 88.98,
+          "upper_bound_pct": 96.16
+        },
+        {
+          "step": 35,
+          "lang": "sr",
+          "language_name": "Serbian",
+          "marginal_gain_pct": 0.11,
+          "cum_coverage_pct": 92.13,
+          "lower_bound_pct": 89.1,
+          "upper_bound_pct": 96.3
+        },
+        {
+          "step": 36,
+          "lang": "lo",
+          "language_name": "Lao",
+          "marginal_gain_pct": 0.11,
+          "cum_coverage_pct": 92.24,
+          "lower_bound_pct": 89.21,
+          "upper_bound_pct": 96.43
+        },
+        {
+          "step": 37,
+          "lang": "zu",
+          "language_name": "Zulu",
+          "marginal_gain_pct": 0.11,
+          "cum_coverage_pct": 92.35,
+          "lower_bound_pct": 89.32,
+          "upper_bound_pct": 96.55
+        },
+        {
+          "step": 38,
+          "lang": "km",
+          "language_name": "Khmer",
+          "marginal_gain_pct": 0.11,
+          "cum_coverage_pct": 92.45,
+          "lower_bound_pct": 89.43,
+          "upper_bound_pct": 96.67
+        },
+        {
+          "step": 39,
+          "lang": "sv",
+          "language_name": "Swedish",
+          "marginal_gain_pct": 0.1,
+          "cum_coverage_pct": 92.55,
+          "lower_bound_pct": 89.54,
+          "upper_bound_pct": 96.78
+        },
+        {
+          "step": 40,
+          "lang": "ky",
+          "language_name": "Kyrgyz",
+          "marginal_gain_pct": 0.1,
+          "cum_coverage_pct": 92.65,
+          "lower_bound_pct": 89.65,
+          "upper_bound_pct": 96.9
+        },
+        {
+          "step": 41,
+          "lang": "kk",
+          "language_name": "Kazakh",
+          "marginal_gain_pct": 0.09,
+          "cum_coverage_pct": 92.74,
+          "lower_bound_pct": 89.74,
+          "upper_bound_pct": 97.01
+        },
+        {
+          "step": 42,
+          "lang": "sn",
+          "language_name": "Shona",
+          "marginal_gain_pct": 0.09,
+          "cum_coverage_pct": 92.83,
+          "lower_bound_pct": 89.83,
+          "upper_bound_pct": 97.12
+        },
+        {
+          "step": 43,
+          "lang": "af",
+          "language_name": "Afrikaans",
+          "marginal_gain_pct": 0.09,
+          "cum_coverage_pct": 92.92,
+          "lower_bound_pct": 89.91,
+          "upper_bound_pct": 97.23
+        },
+        {
+          "step": 44,
+          "lang": "bn",
+          "language_name": "Bengali",
+          "marginal_gain_pct": 0.08,
+          "cum_coverage_pct": 93.0,
+          "lower_bound_pct": 89.99,
+          "upper_bound_pct": 97.34
+        },
+        {
+          "step": 45,
+          "lang": "he",
+          "language_name": "Hebrew",
+          "marginal_gain_pct": 0.07,
+          "cum_coverage_pct": 93.07,
+          "lower_bound_pct": 90.05,
+          "upper_bound_pct": 97.45
+        }
+      ]
+    },
+    "Tourists in EU-27 (2024)": {
+      "k80": 3,
+      "k80_interval": [
+        3,
+        5
+      ],
+      "lower_bound_ceiling_pct": 95.26,
+      "k80_macro_languages": 3,
+      "curve": [
+        {
+          "step": 1,
+          "lang": "en",
+          "language_name": "English",
+          "marginal_gain_pct": 63.79,
+          "cum_coverage_pct": 63.79,
+          "lower_bound_pct": 63.79,
+          "upper_bound_pct": 63.79
+        },
+        {
+          "step": 2,
+          "lang": "de",
+          "language_name": "German",
+          "marginal_gain_pct": 10.68,
+          "cum_coverage_pct": 74.47,
+          "lower_bound_pct": 71.85,
+          "upper_bound_pct": 77.22
+        },
+        {
+          "step": 3,
+          "lang": "fr",
+          "language_name": "French",
+          "marginal_gain_pct": 5.69,
+          "cum_coverage_pct": 80.16,
+          "lower_bound_pct": 76.32,
+          "upper_bound_pct": 83.03
+        },
+        {
+          "step": 4,
+          "lang": "it",
+          "language_name": "Italian",
+          "marginal_gain_pct": 2.71,
+          "cum_coverage_pct": 82.87,
+          "lower_bound_pct": 79.05,
+          "upper_bound_pct": 85.74
+        },
+        {
+          "step": 5,
+          "lang": "pl",
+          "language_name": "Polish",
+          "marginal_gain_pct": 2.19,
+          "cum_coverage_pct": 85.06,
+          "lower_bound_pct": 81.26,
+          "upper_bound_pct": 88.01
+        },
+        {
+          "step": 6,
+          "lang": "es",
+          "language_name": "Spanish",
+          "marginal_gain_pct": 1.98,
+          "cum_coverage_pct": 87.04,
+          "lower_bound_pct": 83.31,
+          "upper_bound_pct": 89.98
+        },
+        {
+          "step": 7,
+          "lang": "pt",
+          "language_name": "Portuguese",
+          "marginal_gain_pct": 1.67,
+          "cum_coverage_pct": 88.71,
+          "lower_bound_pct": 85.12,
+          "upper_bound_pct": 91.67
+        },
+        {
+          "step": 8,
+          "lang": "zh",
+          "language_name": "Mandarin Chinese",
+          "marginal_gain_pct": 1.66,
+          "cum_coverage_pct": 90.36,
+          "lower_bound_pct": 86.77,
+          "upper_bound_pct": 93.35
+        },
+        {
+          "step": 9,
+          "lang": "ru",
+          "language_name": "Russian",
+          "marginal_gain_pct": 1.41,
+          "cum_coverage_pct": 91.77,
+          "lower_bound_pct": 87.85,
+          "upper_bound_pct": 94.89
+        },
+        {
+          "step": 10,
+          "lang": "ro",
+          "language_name": "Romanian",
+          "marginal_gain_pct": 0.93,
+          "cum_coverage_pct": 92.7,
+          "lower_bound_pct": 88.91,
+          "upper_bound_pct": 95.79
+        },
+        {
+          "step": 11,
+          "lang": "tr",
+          "language_name": "Turkish",
+          "marginal_gain_pct": 0.78,
+          "cum_coverage_pct": 93.48,
+          "lower_bound_pct": 89.87,
+          "upper_bound_pct": 96.65
+        },
+        {
+          "step": 12,
+          "lang": "ko",
+          "language_name": "Korean",
+          "marginal_gain_pct": 0.73,
+          "cum_coverage_pct": 94.21,
+          "lower_bound_pct": 90.6,
+          "upper_bound_pct": 97.38
+        },
+        {
+          "step": 13,
+          "lang": "cs",
+          "language_name": "Czech",
+          "marginal_gain_pct": 0.66,
+          "cum_coverage_pct": 94.88,
+          "lower_bound_pct": 91.33,
+          "upper_bound_pct": 98.04
+        },
+        {
+          "step": 14,
+          "lang": "hu",
+          "language_name": "Hungarian",
+          "marginal_gain_pct": 0.63,
+          "cum_coverage_pct": 95.5,
+          "lower_bound_pct": 92.04,
+          "upper_bound_pct": 98.63
+        },
+        {
+          "step": 15,
+          "lang": "ja",
+          "language_name": "Japanese",
+          "marginal_gain_pct": 0.55,
+          "cum_coverage_pct": 96.06,
+          "lower_bound_pct": 92.6,
+          "upper_bound_pct": 99.08
+        },
+        {
+          "step": 16,
+          "lang": "uk",
+          "language_name": "Ukrainian",
+          "marginal_gain_pct": 0.35,
+          "cum_coverage_pct": 96.4,
+          "lower_bound_pct": 93.07,
+          "upper_bound_pct": 99.24
+        },
+        {
+          "step": 17,
+          "lang": "hr",
+          "language_name": "Croatian",
+          "marginal_gain_pct": 0.25,
+          "cum_coverage_pct": 96.65,
+          "lower_bound_pct": 93.4,
+          "upper_bound_pct": 99.38
+        },
+        {
+          "step": 18,
+          "lang": "bg",
+          "language_name": "Bulgarian",
+          "marginal_gain_pct": 0.23,
+          "cum_coverage_pct": 96.88,
+          "lower_bound_pct": 93.66,
+          "upper_bound_pct": 99.53
+        },
+        {
+          "step": 19,
+          "lang": "el",
+          "language_name": "Greek",
+          "marginal_gain_pct": 0.21,
+          "cum_coverage_pct": 97.09,
+          "lower_bound_pct": 93.92,
+          "upper_bound_pct": 99.65
+        },
+        {
+          "step": 20,
+          "lang": "nl",
+          "language_name": "Dutch",
+          "marginal_gain_pct": 0.19,
+          "cum_coverage_pct": 97.28,
+          "lower_bound_pct": 94.14,
+          "upper_bound_pct": 99.76
+        },
+        {
+          "step": 21,
+          "lang": "sk",
+          "language_name": "Slovak",
+          "marginal_gain_pct": 0.18,
+          "cum_coverage_pct": 97.46,
+          "lower_bound_pct": 94.35,
+          "upper_bound_pct": 99.85
+        },
+        {
+          "step": 22,
+          "lang": "gsw",
+          "language_name": "Swiss German",
+          "marginal_gain_pct": 0.17,
+          "cum_coverage_pct": 97.63,
+          "lower_bound_pct": 94.55,
+          "upper_bound_pct": 99.91
+        },
+        {
+          "step": 23,
+          "lang": "nb",
+          "language_name": "Norwegian (Bokm\u00e5l)",
+          "marginal_gain_pct": 0.14,
+          "cum_coverage_pct": 97.78,
+          "lower_bound_pct": 94.7,
+          "upper_bound_pct": 99.93
+        },
+        {
+          "step": 24,
+          "lang": "sv",
+          "language_name": "Swedish",
+          "marginal_gain_pct": 0.14,
+          "cum_coverage_pct": 97.92,
+          "lower_bound_pct": 94.84,
+          "upper_bound_pct": 99.96
+        },
+        {
+          "step": 25,
+          "lang": "sl",
+          "language_name": "Slovenian",
+          "marginal_gain_pct": 0.06,
+          "cum_coverage_pct": 97.98,
+          "lower_bound_pct": 94.98,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 26,
+          "lang": "lt",
+          "language_name": "Lithuanian",
+          "marginal_gain_pct": 0.06,
+          "cum_coverage_pct": 98.05,
+          "lower_bound_pct": 95.09,
+          "upper_bound_pct": 99.98
+        },
+        {
+          "step": 27,
+          "lang": "fi",
+          "language_name": "Finnish",
+          "marginal_gain_pct": 0.06,
+          "cum_coverage_pct": 98.1,
+          "lower_bound_pct": 95.2,
+          "upper_bound_pct": 99.99
+        },
+        {
+          "step": 28,
+          "lang": "da",
+          "language_name": "Danish",
+          "marginal_gain_pct": 0.05,
+          "cum_coverage_pct": 98.16,
+          "lower_bound_pct": 95.24,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 29,
+          "lang": "bar",
+          "language_name": "Bavarian",
+          "marginal_gain_pct": 0.03,
+          "cum_coverage_pct": 98.18,
+          "lower_bound_pct": 95.25,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 30,
+          "lang": "zu",
+          "language_name": "Zulu",
+          "marginal_gain_pct": 0.02,
+          "cum_coverage_pct": 98.2,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 31,
+          "lang": "et",
+          "language_name": "Estonian",
+          "marginal_gain_pct": 0.02,
+          "cum_coverage_pct": 98.22,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 32,
+          "lang": "yue",
+          "language_name": "Cantonese",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 98.23,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 33,
+          "lang": "is",
+          "language_name": "Icelandic",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 98.24,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 34,
+          "lang": "xh",
+          "language_name": "Xhosa",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 98.25,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 35,
+          "lang": "wuu",
+          "language_name": "Wu Chinese",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 98.26,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 36,
+          "lang": "ca",
+          "language_name": "Catalan",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 98.27,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 37,
+          "lang": "pa",
+          "language_name": "Punjabi",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 98.28,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 38,
+          "lang": "lv",
+          "language_name": "Latvian",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 98.29,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 39,
+          "lang": "nds",
+          "language_name": "Low German",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 98.3,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 40,
+          "lang": "lmo",
+          "language_name": "Lombard",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 98.31,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 41,
+          "lang": "af",
+          "language_name": "Afrikaans",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 98.31,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 42,
+          "lang": "ur",
+          "language_name": "Urdu",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 98.32,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 43,
+          "lang": "vls",
+          "language_name": "West Flemish",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 98.32,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 44,
+          "lang": "ga",
+          "language_name": "Irish",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 98.33,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        },
+        {
+          "step": 45,
+          "lang": "ta",
+          "language_name": "Tamil",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 98.34,
+          "lower_bound_pct": 95.26,
+          "upper_bound_pct": 100.0
+        }
+      ]
+    },
+    "Tourists in the U.S. (2024, Top 14)": {
+      "k80": 3,
+      "k80_interval": [
+        3,
+        4
+      ],
+      "lower_bound_ceiling_pct": 91.94,
+      "k80_macro_languages": 3,
+      "curve": [
+        {
+          "step": 1,
+          "lang": "en",
+          "language_name": "English",
+          "marginal_gain_pct": 48.72,
+          "cum_coverage_pct": 48.72,
+          "lower_bound_pct": 48.72,
+          "upper_bound_pct": 48.72
+        },
+        {
+          "step": 2,
+          "lang": "es",
+          "language_name": "Spanish",
+          "marginal_gain_pct": 28.25,
+          "cum_coverage_pct": 76.96,
+          "lower_bound_pct": 76.34,
+          "upper_bound_pct": 78.76
+        },
+        {
+          "step": 3,
+          "lang": "pt",
+          "language_name": "Portuguese",
+          "marginal_gain_pct": 3.12,
+          "cum_coverage_pct": 80.08,
+          "lower_bound_pct": 79.39,
+          "upper_bound_pct": 84.19
+        },
+        {
+          "step": 4,
+          "lang": "fr",
+          "language_name": "French",
+          "marginal_gain_pct": 2.96,
+          "cum_coverage_pct": 83.04,
+          "lower_bound_pct": 82.07,
+          "upper_bound_pct": 87.3
+        },
+        {
+          "step": 5,
+          "lang": "ja",
+          "language_name": "Japanese",
+          "marginal_gain_pct": 2.71,
+          "cum_coverage_pct": 85.75,
+          "lower_bound_pct": 84.56,
+          "upper_bound_pct": 90.14
+        },
+        {
+          "step": 6,
+          "lang": "zh",
+          "language_name": "Mandarin Chinese",
+          "marginal_gain_pct": 2.57,
+          "cum_coverage_pct": 88.32,
+          "lower_bound_pct": 86.89,
+          "upper_bound_pct": 92.69
+        },
+        {
+          "step": 7,
+          "lang": "ko",
+          "language_name": "Korean",
+          "marginal_gain_pct": 2.35,
+          "cum_coverage_pct": 90.67,
+          "lower_bound_pct": 88.5,
+          "upper_bound_pct": 95.03
+        },
+        {
+          "step": 8,
+          "lang": "hi",
+          "language_name": "Hindi",
+          "marginal_gain_pct": 1.44,
+          "cum_coverage_pct": 92.11,
+          "lower_bound_pct": 89.71,
+          "upper_bound_pct": 96.57
+        },
+        {
+          "step": 9,
+          "lang": "it",
+          "language_name": "Italian",
+          "marginal_gain_pct": 1.12,
+          "cum_coverage_pct": 93.23,
+          "lower_bound_pct": 90.85,
+          "upper_bound_pct": 97.69
+        },
+        {
+          "step": 10,
+          "lang": "de",
+          "language_name": "German",
+          "marginal_gain_pct": 0.89,
+          "cum_coverage_pct": 94.12,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 98.0
+        },
+        {
+          "step": 11,
+          "lang": "bn",
+          "language_name": "Bengali",
+          "marginal_gain_pct": 0.17,
+          "cum_coverage_pct": 94.29,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 98.27
+        },
+        {
+          "step": 12,
+          "lang": "te",
+          "language_name": "Telugu",
+          "marginal_gain_pct": 0.13,
+          "cum_coverage_pct": 94.42,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 98.53
+        },
+        {
+          "step": 13,
+          "lang": "pa",
+          "language_name": "Punjabi",
+          "marginal_gain_pct": 0.12,
+          "cum_coverage_pct": 94.55,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 98.75
+        },
+        {
+          "step": 14,
+          "lang": "ta",
+          "language_name": "Tamil",
+          "marginal_gain_pct": 0.12,
+          "cum_coverage_pct": 94.67,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 98.96
+        },
+        {
+          "step": 15,
+          "lang": "ur",
+          "language_name": "Urdu",
+          "marginal_gain_pct": 0.11,
+          "cum_coverage_pct": 94.78,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.15
+        },
+        {
+          "step": 16,
+          "lang": "mr",
+          "language_name": "Marathi",
+          "marginal_gain_pct": 0.1,
+          "cum_coverage_pct": 94.88,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.31
+        },
+        {
+          "step": 17,
+          "lang": "gu",
+          "language_name": "Gujarati",
+          "marginal_gain_pct": 0.08,
+          "cum_coverage_pct": 94.96,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.48
+        },
+        {
+          "step": 18,
+          "lang": "yue",
+          "language_name": "Cantonese",
+          "marginal_gain_pct": 0.07,
+          "cum_coverage_pct": 95.03,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.62
+        },
+        {
+          "step": 19,
+          "lang": "ar",
+          "language_name": "Arabic",
+          "marginal_gain_pct": 0.06,
+          "cum_coverage_pct": 95.09,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.74
+        },
+        {
+          "step": 20,
+          "lang": "fil",
+          "language_name": "Filipino",
+          "marginal_gain_pct": 0.05,
+          "cum_coverage_pct": 95.14,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.86
+        },
+        {
+          "step": 21,
+          "lang": "kn",
+          "language_name": "Kannada",
+          "marginal_gain_pct": 0.05,
+          "cum_coverage_pct": 95.19,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.94
+        },
+        {
+          "step": 22,
+          "lang": "ml",
+          "language_name": "Malayalam",
+          "marginal_gain_pct": 0.04,
+          "cum_coverage_pct": 95.23,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.96
+        },
+        {
+          "step": 23,
+          "lang": "or",
+          "language_name": "Odia",
+          "marginal_gain_pct": 0.04,
+          "cum_coverage_pct": 95.26,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 24,
+          "lang": "bho",
+          "language_name": "Bhojpuri",
+          "marginal_gain_pct": 0.03,
+          "cum_coverage_pct": 95.29,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 25,
+          "lang": "ru",
+          "language_name": "Russian",
+          "marginal_gain_pct": 0.02,
+          "cum_coverage_pct": 95.31,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 26,
+          "lang": "awa",
+          "language_name": "Awadhi",
+          "marginal_gain_pct": 0.02,
+          "cum_coverage_pct": 95.34,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 27,
+          "lang": "pl",
+          "language_name": "Polish",
+          "marginal_gain_pct": 0.02,
+          "cum_coverage_pct": 95.35,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 28,
+          "lang": "vi",
+          "language_name": "Vietnamese",
+          "marginal_gain_pct": 0.02,
+          "cum_coverage_pct": 95.37,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 29,
+          "lang": "wuu",
+          "language_name": "Wu Chinese",
+          "marginal_gain_pct": 0.02,
+          "cum_coverage_pct": 95.39,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 30,
+          "lang": "fa",
+          "language_name": "Persian",
+          "marginal_gain_pct": 0.02,
+          "cum_coverage_pct": 95.4,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 31,
+          "lang": "as",
+          "language_name": "Assamese",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.42,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 32,
+          "lang": "bgc",
+          "language_name": "Haryanvi",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.43,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 33,
+          "lang": "mag",
+          "language_name": "Magahi",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.44,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 34,
+          "lang": "mai",
+          "language_name": "Maithili",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.45,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 35,
+          "lang": "mwr",
+          "language_name": "Marwari",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.47,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 36,
+          "lang": "hne",
+          "language_name": "Chhattisgarhi",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.48,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 37,
+          "lang": "dcc",
+          "language_name": "Deccan",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.49,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 38,
+          "lang": "el",
+          "language_name": "Greek",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.5,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 39,
+          "lang": "ro",
+          "language_name": "Romanian",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.51,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 40,
+          "lang": "uk",
+          "language_name": "Ukrainian",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.52,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 41,
+          "lang": "nl",
+          "language_name": "Dutch",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.53,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 42,
+          "lang": "hsn",
+          "language_name": "Xiang Chinese",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.53,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 43,
+          "lang": "tr",
+          "language_name": "Turkish",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.54,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 44,
+          "lang": "bjj",
+          "language_name": "Kanauji",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.54,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        },
+        {
+          "step": 45,
+          "lang": "ne",
+          "language_name": "Nepali",
+          "marginal_gain_pct": 0.01,
+          "cum_coverage_pct": 95.55,
+          "lower_bound_pct": 91.94,
+          "upper_bound_pct": 99.97
+        }
+      ]
+    }
+  },
+  "personal_it_en": [
+    {
+      "scenario": "World Population",
+      "Italian + English coverage (%)": 18.74,
+      "extra_languages_to_80pct": 35,
+      "best_next_3_languages": "Mandarin Chinese (+15.4pp), Hindi (+6.6pp), Spanish (+5.2pp)"
+    },
+    {
+      "scenario": "Online Population",
+      "Italian + English coverage (%)": 20.54,
+      "extra_languages_to_80pct": 20,
+      "best_next_3_languages": "Mandarin Chinese (+19.8pp), Hindi (+6.4pp), Spanish (+5.9pp)"
+    },
+    {
+      "scenario": "Global Travelers (2019)",
+      "Italian + English coverage (%)": 45.84,
+      "extra_languages_to_80pct": 8,
+      "best_next_3_languages": "Mandarin Chinese (+9.9pp), Spanish (+8.1pp), Russian (+4.8pp)"
+    },
+    {
+      "scenario": "Tourists in EU-27 (2024)",
+      "Italian + English coverage (%)": 67.83,
+      "extra_languages_to_80pct": 2,
+      "best_next_3_languages": "German (+9.9pp), French (+5.1pp), Polish (+2.2pp)"
+    },
+    {
+      "scenario": "Tourists in the U.S. (2024, Top 14)",
+      "Italian + English coverage (%)": 50.19,
+      "extra_languages_to_80pct": 2,
+      "best_next_3_languages": "Spanish (+28.1pp), Portuguese (+3.1pp), French (+2.7pp)"
+    }
+  ]
+}

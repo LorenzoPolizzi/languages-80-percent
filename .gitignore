@@ -7,3 +7,4 @@ data/raw/*
 !data/raw/.gitkeep
 !data/raw/eurobarometer_540_l2.csv
 !data/raw/l2_overrides.csv
+!data/raw/ntto_us_arrivals_2024.csv

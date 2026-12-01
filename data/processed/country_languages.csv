@@ -1,1598 +1,1645 @@
-iso2,country,lang,language_name,pct_speakers,source
-AD,Andorra,ca,Catalan,51.0,cldr
-AD,Andorra,es,Spanish,43.0,cldr
-AD,Andorra,fr,French,6.8,cldr
-AE,United Arab Emirates,ar,Arabic,78.0,cldr
-AE,United Arab Emirates,en,English,50.0,cldr
-AE,United Arab Emirates,ml,Malayalam,7.0,cldr
-AE,United Arab Emirates,ps,Pashto,2.9,cldr
-AE,United Arab Emirates,bal,Baluchi,2.3,cldr
-AE,United Arab Emirates,fa,Persian,1.9,cldr
-AF,Afghanistan,fa,Persian,50.0,cldr
-AF,Afghanistan,ps,Pashto,43.0,cldr
-AF,Afghanistan,haz,haz,5.9,cldr
-AF,Afghanistan,uz,Uzbek,4.7,cldr
-AF,Afghanistan,tk,Turkmen,1.7,cldr
-AF,Afghanistan,prd,prd,1.2,cldr
-AF,Afghanistan,bgn,Western Balochi,0.63,cldr
-AF,Afghanistan,kaa,Kara-Kalpak,0.0084,cldr
-AF,Afghanistan,ug,Uyghur,0.0075,cldr
-AF,Afghanistan,kk,Kazakh,0.005,cldr
-AG,Antigua & Barbuda,en,English,86.0,cldr
-AG,Antigua & Barbuda,pt,Portuguese,1.6,cldr
-AL,Albania,sq,Albanian,100.0,cldr
-AL,Albania,el,Greek,1.9,cldr
-AL,Albania,mk,Macedonian,0.47,cldr
-AM,Armenia,hy,Armenian,99.0,cldr
-AM,Armenia,ru,Russian,65.0,cldr
-AM,Armenia,ku,Kurmanji,3.3,cldr
-AO,Angola,pt,Portuguese,67.0,cldr
-AO,Angola,umb,Umbundu,29.0,cldr
-AO,Angola,kmb,Kimbundu,25.0,cldr
-AO,Angola,ln,Lingala,0.67,cldr
-AR,Argentina,es,Spanish,100.0,cldr
-AR,Argentina,en,English,15.0,l2_override
-AR,Argentina,cy,Welsh,0.066,cldr
-AR,Argentina,gn,Guarani,0.047,cldr
-AS,American Samoa,sm,Samoan,99.0,cldr
-AS,American Samoa,en,English,97.0,cldr
-AT,Austria,de,German,98.0,eurobarometer_540_alllang
-AT,Austria,bar,Bavarian,95.0,cldr
-AT,Austria,en,English,59.0,eurobarometer_540_alllang
-AT,Austria,fr,French,11.0,eurobarometer_540_alllang
-AT,Austria,it,Italian,9.0,eurobarometer_540_alllang
-AT,Austria,es,Spanish,4.0,eurobarometer_540_alllang
-AT,Austria,hr,Croatian,1.2,cldr
-AT,Austria,pt,Portuguese,1.0,eurobarometer_540_alllang
-AT,Austria,ru,Russian,1.0,eurobarometer_540_alllang
-AT,Austria,nl,Dutch,1.0,eurobarometer_540_alllang
-AT,Austria,sl,Slovenian,0.37,cldr
-AT,Austria,hu,Hungarian,0.26,cldr
-AU,Australia,en,English,96.0,cldr
-AU,Australia,zh,Chinese,2.1,cldr
-AU,Australia,it,Italian,1.9,cldr
-AU,Australia,wbp,Warlpiri,0.0093,cldr
-AU,Australia,hnj,Hmong Njua,0.0082,cldr
-AW,Aruba,nl,Dutch,97.0,cldr
-AW,Aruba,pap,Papiamento,61.0,cldr
-AW,Aruba,en,English,2.4,cldr
-AZ,Azerbaijan,az,Azerbaijani,89.0,cldr
-AZ,Azerbaijan,tly,Talysh,9.8,cldr
-AZ,Azerbaijan,ku,Kurmanji,0.24,cldr
-AZ,Azerbaijan,ttt,Muslim Tat,0.22,cldr
-AZ,Azerbaijan,tkr,Tsakhur,0.16,cldr
-BA,Bosnia & Herzegovina,bs,Bosnian,99.0,cldr
-BA,Bosnia & Herzegovina,en,English,45.0,cldr
-BA,Bosnia & Herzegovina,hr,Croatian,12.0,cldr
-BA,Bosnia & Herzegovina,sr,Serbian,10.0,cldr
-BB,Barbados,en,English,100.0,cldr
-BD,Bangladesh,bn,Bangla,98.0,cldr
-BD,Bangladesh,en,English,18.0,cldr
-BD,Bangladesh,rkt,rkt,6.5,cldr
-BD,Bangladesh,syl,syl,5.0,cldr
-BD,Bangladesh,rhg,Rohingya,0.53,cldr
-BD,Bangladesh,ccp,Chakma,0.22,cldr
-BD,Bangladesh,my,Burmese,0.21,cldr
-BD,Bangladesh,grt,grt,0.073,cldr
-BD,Bangladesh,mro,mro,0.018,cldr
-BD,Bangladesh,mni,Manipuri,0.011,cldr
-BE,Belgium,fr,French,83.0,eurobarometer_540_alllang
-BE,Belgium,nl,Dutch,63.0,eurobarometer_540_alllang
-BE,Belgium,en,English,61.0,eurobarometer_540_alllang
-BE,Belgium,de,German,18.0,eurobarometer_540_alllang
-BE,Belgium,vls,West Flemish,10.0,cldr
-BE,Belgium,es,Spanish,10.0,eurobarometer_540_alllang
-BE,Belgium,it,Italian,7.0,eurobarometer_540_alllang
-BE,Belgium,wa,Walloon,5.8,cldr
-BE,Belgium,ru,Russian,2.0,eurobarometer_540_alllang
-BE,Belgium,pt,Portuguese,1.0,eurobarometer_540_alllang
-BF,Burkina Faso,mos,Mossi,40.0,cldr
-BF,Burkina Faso,dyu,Dyula,32.0,cldr
-BF,Burkina Faso,fr,French,25.0,cldr
-BG,Bulgaria,bg,Bulgarian,100.0,cldr
-BG,Bulgaria,en,English,30.0,eurobarometer_540_alllang
-BG,Bulgaria,ru,Russian,14.0,eurobarometer_540_alllang
-BG,Bulgaria,tr,Turkish,11.0,cldr
-BG,Bulgaria,de,German,5.0,eurobarometer_540_alllang
-BG,Bulgaria,es,Spanish,3.0,eurobarometer_540_alllang
-BG,Bulgaria,fr,French,3.0,eurobarometer_540_alllang
-BG,Bulgaria,it,Italian,1.0,eurobarometer_540_alllang
-BG,Bulgaria,nl,Dutch,1.0,eurobarometer_540_alllang
-BH,Bahrain,ar,Arabic,87.0,cldr
-BH,Bahrain,ml,Malayalam,3.3,cldr
-BI,Burundi,rn,Rundi,63.0,cldr
-BI,Burundi,fr,French,59.0,cldr
-BI,Burundi,sw,Swahili,0.047,cldr
-BI,Burundi,en,English,0.046,cldr
-BJ,Benin,fr,French,34.0,cldr
-BJ,Benin,fon,Fon,25.0,cldr
-BJ,Benin,yo,Yoruba,6.7,cldr
-BJ,Benin,blo,Anii,0.3,cldr
-BM,Bermuda,en,English,92.0,cldr
-BN,Brunei,ms,Malay,93.0,cldr
-BN,Brunei,zh,Chinese,11.0,cldr
-BN,Brunei,en,English,1.6,cldr
-BO,Bolivia,es,Spanish,61.0,cldr
-BO,Bolivia,qu,Quechua,32.0,cldr
-BO,Bolivia,ay,Aymara,20.0,cldr
-BO,Bolivia,gn,Guarani,0.45,cldr
-BO,Bolivia,aro,Araona,0.0009,cldr
-BR,Brazil,pt,Portuguese,91.0,cldr
-BR,Brazil,en,English,5.0,l2_override
-BR,Brazil,de,German,0.84,cldr
-BR,Brazil,hrx,hrx,0.59,cldr
-BR,Brazil,it,Italian,0.28,cldr
-BR,Brazil,vec,Venetian,0.24,cldr
-BR,Brazil,ja,Japanese,0.21,cldr
-BR,Brazil,es,Spanish,0.036,cldr
-BR,Brazil,kgp,Kaingang,0.024,cldr
-BR,Brazil,ko,Korean,0.021,cldr
-BR,Brazil,yrl,Nheengatu,0.01,cldr
-BR,Brazil,gub,gub,0.0084,cldr
-BR,Brazil,xav,xav,0.0045,cldr
-BS,Bahamas,en,English,100.0,cldr
-BT,Bhutan,dz,Dzongkha,47.0,cldr
-BT,Bhutan,ne,Nepali,17.0,cldr
-BT,Bhutan,tsj,tsj,15.0,cldr
-BT,Bhutan,en,English,11.0,cldr
-BT,Bhutan,lep,lep,3.9,cldr
-BW,Botswana,en,English,81.0,cldr
-BW,Botswana,tn,Tswana,62.0,cldr
-BW,Botswana,af,Afrikaans,0.24,cldr
-BY,Belarus,ru,Russian,71.0,cldr
-BY,Belarus,be,Belarusian,26.0,cldr
-BZ,Belize,en,English,77.0,cldr
-BZ,Belize,es,Spanish,55.0,cldr
-BZ,Belize,bzj,bzj,50.0,cldr
-BZ,Belize,kek,Qʼeqchiʼ,6.5,cldr
-BZ,Belize,mop,mop,4.0,cldr
-BZ,Belize,cab,cab,1.9,cldr
-CA,Canada,en,English,87.0,cldr
-CA,Canada,fr,French,29.0,cldr
-CA,Canada,es,Spanish,3.2,cldr
-CA,Canada,zh,Chinese,2.7,cldr
-CA,Canada,pa,Punjabi,2.6,cldr
-CA,Canada,ar,Arabic,2.3,cldr
-CA,Canada,hi,Hindi,2.1,cldr
-CA,Canada,yue,Cantonese,2.0,cldr
-CA,Canada,fil,Filipino,2.0,cldr
-CA,Canada,it,Italian,1.5,cldr
-CA,Canada,de,German,1.2,cldr
-CA,Canada,ur,Urdu,1.1,cldr
-CA,Canada,pt,Portuguese,0.93,cldr
-CA,Canada,ru,Russian,0.85,cldr
-CA,Canada,ta,Tamil,0.65,cldr
-CA,Canada,vi,Vietnamese,0.64,cldr
-CA,Canada,fa,Persian,0.61,cldr
-CA,Canada,gu,Gujarati,0.58,cldr
-CA,Canada,ko,Korean,0.56,cldr
-CA,Canada,pl,Polish,0.56,cldr
-CA,Canada,el,Greek,0.4,cldr
-CA,Canada,uk,Ukrainian,0.36,cldr
-CA,Canada,bn,Bangla,0.33,cldr
-CA,Canada,ro,Romanian,0.32,cldr
-CA,Canada,nl,Dutch,0.3,cldr
-CA,Canada,ja,Japanese,0.27,cldr
-CA,Canada,sr,Serbian,0.23,cldr
-CA,Canada,tr,Turkish,0.22,cldr
-CA,Canada,hr,Croatian,0.2,cldr
-CA,Canada,hu,Hungarian,0.18,cldr
-CA,Canada,so,Somali,0.16,cldr
-CA,Canada,iu,Inuktitut,0.11,cldr
-CA,Canada,pdt,Plautdietsch,0.11,cldr
-CA,Canada,oj,Ojibwa,0.072,cldr
-CA,Canada,ojs,Oji-Cree,0.042,cldr
-CA,Canada,crk,Plains Cree,0.033,cldr
-CA,Canada,chp,Chipewyan,0.032,cldr
-CA,Canada,moe,Innu-aimun,0.03,cldr
-CA,Canada,mic,Mi'kmaw,0.024,cldr
-CA,Canada,atj,Atikamekw,0.018,cldr
-CA,Canada,bla,Siksiká,0.017,cldr
-CA,Canada,crl,Northern East Cree,0.013,cldr
-CA,Canada,cr,Cree,0.013,cldr
-CA,Canada,war,Waray,0.012,cldr
-CA,Canada,csw,Swampy Cree,0.012,cldr
-CA,Canada,ojw,Western Ojibwa,0.0094,cldr
-CA,Canada,den,Slave,0.006,cldr
-CA,Canada,dgr,Dogrib,0.0055,cldr
-CA,Canada,crg,Michif,0.0049,cldr
-CA,Canada,moh,Mohawk,0.0041,cldr
-CA,Canada,dak,Dakota,0.0039,cldr
-CA,Canada,hur,Halkomelem,0.0036,cldr
-CA,Canada,nsk,nsk,0.0027,cldr
-CA,Canada,clc,Chilcotin,0.0022,cldr
-CA,Canada,pqm,Maliseet-Passamaquoddy,0.0021,cldr
-CA,Canada,kwk,Kwakʼwala,0.0021,cldr
-CA,Canada,oka,Okanagan,0.0018,cldr
-CA,Canada,lil,Lillooet,0.0015,cldr
-CA,Canada,gwi,Gwichʼin,0.0008,cldr
-CD,Congo - Kinshasa,fr,French,51.0,cldr
-CD,Congo - Kinshasa,sw,Swahili,50.0,cldr
-CD,Congo - Kinshasa,lua,Luba-Lulua,9.6,cldr
-CD,Congo - Kinshasa,ln,Lingala,3.1,cldr
-CD,Congo - Kinshasa,lu,Luba-Katanga,2.3,cldr
-CD,Congo - Kinshasa,kg,Kongo,1.5,cldr
-CD,Congo - Kinshasa,lol,Mongo,0.61,cldr
-CD,Congo - Kinshasa,rw,Kinyarwanda,0.38,cldr
-CF,Central African Republic,sg,Sango,49.0,cldr
-CF,Central African Republic,fr,French,29.0,cldr
-CF,Central African Republic,ln,Lingala,0.24,cldr
-CG,Congo - Brazzaville,fr,French,61.0,cldr
-CG,Congo - Brazzaville,ln,Lingala,2.4,cldr
-CH,Switzerland,de,German,76.0,cldr
-CH,Switzerland,gsw,Swiss German,66.0,cldr
-CH,Switzerland,en,English,45.0,l2_override
-CH,Switzerland,fr,French,39.0,cldr
-CH,Switzerland,it,Italian,15.0,cldr
-CH,Switzerland,lmo,Lombard,4.1,cldr
-CH,Switzerland,pt,Portuguese,3.4,cldr
-CH,Switzerland,rm,Romansh,0.5,cldr
-CH,Switzerland,rmo,rmo,0.29,cldr
-CH,Switzerland,wae,Walser,0.11,cldr
-CI,Côte d’Ivoire,fr,French,34.0,cldr
-CI,Côte d’Ivoire,bci,bci,11.0,cldr
-CI,Côte d’Ivoire,sef,sef,4.3,cldr
-CI,Côte d’Ivoire,dnj,dnj,4.0,cldr
-CI,Côte d’Ivoire,kfo,Koro,0.23,cldr
-CL,Chile,es,Spanish,98.0,cldr
-CL,Chile,en,English,9.5,cldr
-CL,Chile,arn,Mapuche,1.5,cldr
-CM,Cameroon,fr,French,68.0,cldr
-CM,Cameroon,en,English,38.0,cldr
-CM,Cameroon,bum,Bulu,4.6,cldr
-CM,Cameroon,ff,Fula,3.6,cldr
-CM,Cameroon,ewo,Ewondo,3.1,cldr
-CM,Cameroon,ybb,Yemba,1.6,cldr
-CM,Cameroon,nnh,Ngiemboon,1.4,cldr
-CM,Cameroon,bbj,Ghomala,1.4,cldr
-CM,Cameroon,bkm,Kom,1.3,cldr
-CM,Cameroon,bax,Bamun,1.2,cldr
-CM,Cameroon,bas,Basaa,1.2,cldr
-CM,Cameroon,byv,Medumba,1.1,cldr
-CM,Cameroon,mua,Mundang,1.0,cldr
-CM,Cameroon,maf,Mafa,0.74,cldr
-CM,Cameroon,bfd,Bafut,0.57,cldr
-CM,Cameroon,kkj,Kako,0.54,cldr
-CM,Cameroon,bss,Akoose,0.54,cldr
-CM,Cameroon,dua,Duala,0.48,cldr
-CM,Cameroon,mgo,Metaʼ,0.47,cldr
-CM,Cameroon,ar,Arabic,0.39,cldr
-CM,Cameroon,jgo,Ngomba,0.34,cldr
-CM,Cameroon,ksf,Bafia,0.32,cldr
-CM,Cameroon,ken,Kenyang,0.25,cldr
-CM,Cameroon,ha,Hausa,0.14,cldr
-CM,Cameroon,agq,Aghem,0.14,cldr
-CM,Cameroon,nmg,Kwasio,0.029,cldr
-CM,Cameroon,yav,Yangben,0.0074,cldr
-CN,China,zh,Chinese,90.0,cldr
-CN,China,wuu,Wu Chinese,6.0,cldr
-CN,China,yue,Cantonese,5.2,cldr
-CN,China,hsn,Xiang Chinese,2.9,cldr
-CN,China,hak,Hakka Chinese,2.3,cldr
-CN,China,nan,Min Nan Chinese,1.9,cldr
-CN,China,gan,Gan Chinese,1.7,cldr
-CN,China,en,English,1.0,l2_override
-CN,China,ii,Sichuan Yi,0.6,cldr
-CN,China,ug,Uyghur,0.55,cldr
-CN,China,za,Zhuang,0.31,cldr
-CN,China,mn,Mongolian,0.26,cldr
-CN,China,bo,Tibetan,0.2,cldr
-CN,China,ko,Korean,0.15,cldr
-CN,China,kk,Kazakh,0.085,cldr
-CN,China,lis,lis,0.045,cldr
-CN,China,ky,Kyrgyz,0.034,cldr
-CN,China,nxq,nxq,0.024,cldr
-CN,China,khb,khb,0.019,cldr
-CN,China,tdd,tdd,0.019,cldr
-CN,China,mww,mww,0.017,cldr
-CN,China,lcp,lcp,0.0058,cldr
-CN,China,hnj,Hmong Njua,0.004,cldr
-CN,China,ru,Russian,0.001,cldr
-CN,China,vi,Vietnamese,0.0005,cldr
-CN,China,uz,Uzbek,0.0004,cldr
-CO,Colombia,es,Spanish,93.0,cldr
-CO,Colombia,en,English,5.0,l2_override
-CO,Colombia,guc,Wayuu,0.27,cldr
-CO,Colombia,yrl,Nheengatu,0.006,cldr
-CR,Costa Rica,es,Spanish,95.0,cldr
-CU,Cuba,es,Spanish,100.0,cldr
-CV,Cape Verde,kea,Kabuverdianu,91.0,cldr
-CV,Cape Verde,pt,Portuguese,76.0,cldr
-CW,Curaçao,pap,Papiamento,81.0,cldr
-CW,Curaçao,nl,Dutch,8.0,cldr
-CW,Curaçao,es,Spanish,3.7,cldr
-CY,Cyprus,el,Greek,95.0,cldr
-CY,Cyprus,en,English,80.0,eurobarometer_540_alllang
-CY,Cyprus,tr,Turkish,23.0,cldr
-CY,Cyprus,fr,French,9.0,eurobarometer_540_alllang
-CY,Cyprus,de,German,7.0,eurobarometer_540_alllang
-CY,Cyprus,ru,Russian,5.0,eurobarometer_540_alllang
-CY,Cyprus,it,Italian,3.0,eurobarometer_540_alllang
-CY,Cyprus,es,Spanish,1.0,eurobarometer_540_alllang
-CY,Cyprus,nl,Dutch,1.0,eurobarometer_540_alllang
-CY,Cyprus,hy,Armenian,0.21,cldr
-CY,Cyprus,ar,Arabic,0.098,cldr
-CY,Cyprus,ecy,ecy,0.0001,cldr
-CZ,Czechia,cs,Czech,98.0,cldr
-CZ,Czechia,en,English,43.0,eurobarometer_540_alllang
-CZ,Czechia,de,German,20.0,eurobarometer_540_alllang
-CZ,Czechia,sk,Slovak,16.0,cldr
-CZ,Czechia,ru,Russian,15.0,eurobarometer_540_alllang
-CZ,Czechia,fr,French,5.0,eurobarometer_540_alllang
-CZ,Czechia,es,Spanish,3.0,eurobarometer_540_alllang
-CZ,Czechia,it,Italian,2.0,eurobarometer_540_alllang
-CZ,Czechia,pl,Polish,0.49,cldr
-DE,Germany,de,German,98.0,eurobarometer_540_alllang
-DE,Germany,en,English,66.0,eurobarometer_540_alllang
-DE,Germany,bar,Bavarian,17.0,cldr
-DE,Germany,fr,French,16.0,eurobarometer_540_alllang
-DE,Germany,nds,Low German,12.0,cldr
-DE,Germany,es,Spanish,8.0,eurobarometer_540_alllang
-DE,Germany,vmf,Main-Franconian,6.0,cldr
-DE,Germany,it,Italian,4.0,eurobarometer_540_alllang
-DE,Germany,ru,Russian,4.0,eurobarometer_540_alllang
-DE,Germany,tr,Turkish,2.5,cldr
-DE,Germany,gsw,Swiss German,2.3,cldr
-DE,Germany,da,Danish,2.0,cldr
-DE,Germany,swg,swg,1.0,cldr
-DE,Germany,nl,Dutch,1.0,eurobarometer_540_alllang
-DE,Germany,hr,Croatian,0.79,cldr
-DE,Germany,ku,Kurmanji,0.66,cldr
-DE,Germany,el,Greek,0.38,cldr
-DE,Germany,ksh,Colognian,0.3,cldr
-DE,Germany,pl,Polish,0.29,cldr
-DE,Germany,hsb,Upper Sorbian,0.016,cldr
-DE,Germany,frr,Northern Frisian,0.012,cldr
-DE,Germany,dsb,Lower Sorbian,0.0083,cldr
-DE,Germany,frs,Eastern Frisian,0.0024,cldr
-DE,Germany,stq,Saterland Frisian,0.0012,cldr
-DJ,Djibouti,fr,French,50.0,cldr
-DJ,Djibouti,aa,Afar,42.0,cldr
-DJ,Djibouti,so,Somali,41.0,cldr
-DJ,Djibouti,ar,Arabic,7.3,cldr
-DK,Denmark,da,Danish,93.0,cldr
-DK,Denmark,en,English,90.0,eurobarometer_540_alllang
-DK,Denmark,de,German,50.0,eurobarometer_540_alllang
-DK,Denmark,sv,Swedish,13.0,cldr
-DK,Denmark,fr,French,11.0,eurobarometer_540_alllang
-DK,Denmark,es,Spanish,9.0,eurobarometer_540_alllang
-DK,Denmark,pt,Portuguese,1.0,eurobarometer_540_alllang
-DK,Denmark,it,Italian,1.0,eurobarometer_540_alllang
-DK,Denmark,nl,Dutch,1.0,eurobarometer_540_alllang
-DK,Denmark,fo,Faroese,0.38,cldr
-DK,Denmark,kl,Kalaallisut,0.12,cldr
-DM,Dominica,en,English,94.0,cldr
-DO,Dominican Republic,es,Spanish,78.0,cldr
-DO,Dominican Republic,en,English,0.074,cldr
-DZ,Algeria,arq,Algerian Arabic,83.0,cldr
-DZ,Algeria,ar,Arabic,74.0,cldr
-DZ,Algeria,fr,French,33.0,cldr
-DZ,Algeria,mey,mey,11.0,cldr
-DZ,Algeria,kab,Kabyle,7.8,cldr
-DZ,Algeria,en,English,7.0,cldr
-DZ,Algeria,mzb,mzb,0.36,cldr
-DZ,Algeria,grr,grr,0.026,cldr
-EC,Ecuador,es,Spanish,96.0,cldr
-EC,Ecuador,qu,Quechua,17.0,cldr
-EC,Ecuador,qug,Chimborazo Highland Quichua,5.7,cldr
-EE,Estonia,ru,Russian,74.0,eurobarometer_540_alllang
-EE,Estonia,et,Estonian,71.0,cldr
-EE,Estonia,en,English,59.0,eurobarometer_540_alllang
-EE,Estonia,fi,Finnish,21.0,cldr
-EE,Estonia,de,German,14.0,eurobarometer_540_alllang
-EE,Estonia,vro,Võro,5.7,cldr
-EE,Estonia,es,Spanish,2.0,eurobarometer_540_alllang
-EE,Estonia,fr,French,2.0,eurobarometer_540_alllang
-EE,Estonia,it,Italian,1.0,eurobarometer_540_alllang
-EE,Estonia,ie,Interlingue,0.0001,cldr
-EG,Egypt,ar,Arabic,94.0,cldr
-EG,Egypt,arz,Egyptian Arabic,64.0,cldr
-EG,Egypt,en,English,10.0,l2_override
-EG,Egypt,cop,Coptic,6.0,cldr
-EG,Egypt,el,Greek,0.061,cldr
-ER,Eritrea,ti,Tigrinya,60.0,cldr
-ER,Eritrea,en,English,59.0,cldr
-ER,Eritrea,tig,Tigre,18.0,cldr
-ER,Eritrea,ar,Arabic,4.9,cldr
-ER,Eritrea,ssy,Saho,3.6,cldr
-ER,Eritrea,aa,Afar,3.6,cldr
-ER,Eritrea,byn,Blin,1.3,cldr
-ES,Spain,es,Spanish,97.0,eurobarometer_540_alllang
-ES,Spain,en,English,39.0,eurobarometer_540_alllang
-ES,Spain,ca,Catalan,17.0,cldr
-ES,Spain,fr,French,13.0,eurobarometer_540_alllang
-ES,Spain,gl,Galician,7.0,cldr
-ES,Spain,it,Italian,4.0,eurobarometer_540_alllang
-ES,Spain,pt,Portuguese,3.0,eurobarometer_540_alllang
-ES,Spain,de,German,3.0,eurobarometer_540_alllang
-ES,Spain,eu,Basque,2.0,cldr
-ES,Spain,ast,Asturian,1.3,cldr
-ES,Spain,ext,Extremaduran,0.49,cldr
-ES,Spain,an,Aragonese,0.052,cldr
-ES,Spain,oc,Occitan,0.01,cldr
-ET,Ethiopia,en,English,43.0,cldr
-ET,Ethiopia,am,Amharic,33.0,cldr
-ET,Ethiopia,om,Oromo,32.0,cldr
-ET,Ethiopia,ti,Tigrinya,6.0,cldr
-ET,Ethiopia,so,Somali,6.0,cldr
-ET,Ethiopia,sid,Sidamo,3.5,cldr
-ET,Ethiopia,wal,Wolaytta,1.8,cldr
-ET,Ethiopia,aa,Afar,1.4,cldr
-FI,Finland,fi,Finnish,94.0,cldr
-FI,Finland,en,English,82.0,eurobarometer_540_alllang
-FI,Finland,sv,Swedish,44.0,cldr
-FI,Finland,de,German,19.0,eurobarometer_540_alllang
-FI,Finland,es,Spanish,4.0,eurobarometer_540_alllang
-FI,Finland,ru,Russian,4.0,eurobarometer_540_alllang
-FI,Finland,fr,French,4.0,eurobarometer_540_alllang
-FI,Finland,it,Italian,2.0,eurobarometer_540_alllang
-FI,Finland,et,Estonian,0.11,cldr
-FI,Finland,rmf,rmf,0.089,cldr
-FI,Finland,se,Northern Sami,0.036,cldr
-FI,Finland,sms,Skolt Sami,0.011,cldr
-FI,Finland,smn,Inari Sami,0.011,cldr
-FJ,Fiji,en,English,94.0,cldr
-FJ,Fiji,hi,Hindi,44.0,cldr
-FJ,Fiji,hif,Fiji Hindi,41.0,cldr
-FJ,Fiji,fj,Fijian,39.0,cldr
-FJ,Fiji,rtm,Rotuman,0.26,cldr
-FM,Micronesia,en,English,57.0,cldr
-FM,Micronesia,chk,Chuukese,30.0,cldr
-FM,Micronesia,pon,Pohnpeian,23.0,cldr
-FM,Micronesia,kos,Kosraean,8.0,cldr
-FM,Micronesia,yap,Yapese,6.6,cldr
-FM,Micronesia,uli,uli,3.0,cldr
-FO,Faroe Islands,fo,Faroese,95.0,cldr
-FR,France,fr,French,97.0,eurobarometer_540_alllang
-FR,France,en,English,42.0,eurobarometer_540_alllang
-FR,France,es,Spanish,14.0,eurobarometer_540_alllang
-FR,France,de,German,6.0,eurobarometer_540_alllang
-FR,France,it,Italian,5.0,eurobarometer_540_alllang
-FR,France,oc,Occitan,3.0,cldr
-FR,France,pt,Portuguese,2.0,eurobarometer_540_alllang
-FR,France,pcd,Picard,1.1,cldr
-FR,France,ru,Russian,1.0,eurobarometer_540_alllang
-FR,France,gsw,Swiss German,0.91,cldr
-FR,France,br,Breton,0.83,cldr
-FR,France,co,Corsican,0.24,cldr
-FR,France,hnj,Hmong Njua,0.19,cldr
-FR,France,ca,Catalan,0.17,cldr
-FR,France,eu,Basque,0.13,cldr
-FR,France,frp,Arpitan,0.094,cldr
-FR,France,mww,mww,0.015,cldr
-FR,France,ia,Interlingua,0.0002,cldr
-GA,Gabon,fr,French,63.0,cldr
-GA,Gabon,puu,puu,9.0,cldr
-GB,United Kingdom,en,English,98.0,cldr
-GB,United Kingdom,fr,French,17.0,cldr
-GB,United Kingdom,de,German,9.0,cldr
-GB,United Kingdom,es,Spanish,8.0,cldr
-GB,United Kingdom,pl,Polish,4.0,cldr
-GB,United Kingdom,pa,Punjabi,3.6,cldr
-GB,United Kingdom,ur,Urdu,3.5,cldr
-GB,United Kingdom,ta,Tamil,3.2,cldr
-GB,United Kingdom,gu,Gujarati,2.9,cldr
-GB,United Kingdom,sco,Scots,2.5,cldr
-GB,United Kingdom,cy,Welsh,1.3,cldr
-GB,United Kingdom,ro,Romanian,0.8,cldr
-GB,United Kingdom,bn,Bangla,0.4,cldr
-GB,United Kingdom,ar,Arabic,0.3,cldr
-GB,United Kingdom,zh,Chinese,0.3,cldr
-GB,United Kingdom,pt,Portuguese,0.2,cldr
-GB,United Kingdom,lt,Lithuanian,0.2,cldr
-GB,United Kingdom,it,Italian,0.2,cldr
-GB,United Kingdom,so,Somali,0.2,cldr
-GB,United Kingdom,tr,Turkish,0.2,cldr
-GB,United Kingdom,ga,Irish,0.15,cldr
-GB,United Kingdom,gd,Scottish Gaelic,0.11,cldr
-GB,United Kingdom,kw,Cornish,0.0029,cldr
-GB,United Kingdom,pi,Pali,0.0002,cldr
-GD,Grenada,en,English,96.0,cldr
-GE,Georgia,ka,Georgian,86.0,cldr
-GE,Georgia,xmf,Mingrelian,11.0,cldr
-GE,Georgia,ru,Russian,9.0,cldr
-GE,Georgia,hy,Armenian,7.0,cldr
-GE,Georgia,os,Ossetic,2.2,cldr
-GE,Georgia,ab,Abkhazian,2.2,cldr
-GE,Georgia,ku,Kurmanji,0.89,cldr
-GE,Georgia,lzz,Laz,0.002,cldr
-GH,Ghana,ak,Akan,39.0,cldr
-GH,Ghana,en,English,21.0,cldr
-GH,Ghana,ee,Ewe,11.0,cldr
-GH,Ghana,abr,abr,5.0,cldr
-GH,Ghana,gur,Frafra,3.5,cldr
-GH,Ghana,ada,Adangme,3.0,cldr
-GH,Ghana,gaa,Ga,2.8,cldr
-GH,Ghana,nzi,Nzima,1.0,cldr
-GH,Ghana,ha,Hausa,0.86,cldr
-GH,Ghana,saf,saf,0.012,cldr
-GI,Gibraltar,en,English,80.0,cldr
-GI,Gibraltar,es,Spanish,50.0,cldr
-GL,Greenland,kl,Kalaallisut,84.0,cldr
-GL,Greenland,da,Danish,14.0,cldr
-GM,Gambia,en,English,40.0,cldr
-GM,Gambia,man,Mandingo,29.0,cldr
-GN,Guinea,fr,French,27.0,cldr
-GN,Guinea,ff,Fula,26.0,cldr
-GN,Guinea,sus,Susu,24.0,cldr
-GN,Guinea,man,Mandingo,23.0,cldr
-GN,Guinea,nqo,N’Ko,5.0,cldr
-GN,Guinea,kpe,Kpelle,3.8,cldr
-GQ,Equatorial Guinea,es,Spanish,87.0,cldr
-GQ,Equatorial Guinea,fan,Fang,51.0,cldr
-GQ,Equatorial Guinea,fr,French,29.0,cldr
-GQ,Equatorial Guinea,bvb,bvb,7.9,cldr
-GQ,Equatorial Guinea,pt,Portuguese,0.0001,cldr
-GR,Greece,el,Greek,99.0,cldr
-GR,Greece,en,English,52.0,eurobarometer_540_alllang
-GR,Greece,de,German,7.0,eurobarometer_540_alllang
-GR,Greece,fr,French,6.0,eurobarometer_540_alllang
-GR,Greece,pnt,Pontic,3.7,cldr
-GR,Greece,it,Italian,3.0,eurobarometer_540_alllang
-GR,Greece,es,Spanish,2.0,eurobarometer_540_alllang
-GR,Greece,ru,Russian,2.0,eurobarometer_540_alllang
-GR,Greece,mk,Macedonian,1.6,cldr
-GR,Greece,tr,Turkish,1.2,cldr
-GR,Greece,bg,Bulgarian,0.27,cldr
-GR,Greece,sq,Albanian,0.096,cldr
-GR,Greece,tsd,Tsakonian,0.0019,cldr
-GT,Guatemala,es,Spanish,88.0,cldr
-GT,Guatemala,kek,Qʼeqchiʼ,8.8,cldr
-GT,Guatemala,cak,cak,8.8,cldr
-GT,Guatemala,quc,Kʼicheʼ,8.6,cldr
-GT,Guatemala,mam,mam,4.6,cldr
-GT,Guatemala,en,English,3.1,cldr
-GT,Guatemala,poh,poh,1.2,cldr
-GT,Guatemala,kjb,kjb,1.2,cldr
-GT,Guatemala,acr,acr,1.1,cldr
-GT,Guatemala,ixl,ixl,0.89,cldr
-GT,Guatemala,tzj,tzj,0.61,cldr
-GT,Guatemala,knj,knj,0.58,cldr
-GT,Guatemala,cac,cac,0.43,cldr
-GT,Guatemala,jac,jac,0.31,cldr
-GT,Guatemala,agu,agu,0.26,cldr
-GT,Guatemala,caa,caa,0.13,cldr
-GT,Guatemala,poc,poc,0.09,cldr
-GT,Guatemala,quv,quv,0.054,cldr
-GT,Guatemala,usp,usp,0.045,cldr
-GT,Guatemala,qum,qum,0.036,cldr
-GT,Guatemala,xin,xin,0.027,cldr
-GT,Guatemala,ttc,ttc,0.027,cldr
-GT,Guatemala,cab,cab,0.027,cldr
-GT,Guatemala,mop,mop,0.018,cldr
-GT,Guatemala,ckz,ckz,0.018,cldr
-GT,Guatemala,itz,itz,0.0091,cldr
-GU,Guam,en,English,91.0,cldr
-GU,Guam,ch,Chamorro,22.0,cldr
-GW,Guinea-Bissau,pt,Portuguese,100.0,cldr
-GW,Guinea-Bissau,fr,French,15.0,cldr
-GW,Guinea-Bissau,knf,knf,2.6,cldr
-GY,Guyana,en,English,100.0,cldr
-HK,Hong Kong SAR China,zh,Chinese,95.0,cldr
-HK,Hong Kong SAR China,yue,Cantonese,90.0,cldr
-HK,Hong Kong SAR China,en,English,51.0,cldr
-HN,Honduras,es,Spanish,91.0,cldr
-HN,Honduras,cab,cab,0.47,cldr
-HN,Honduras,en,English,0.44,cldr
-HR,Croatia,hr,Croatian,99.0,cldr
-HR,Croatia,en,English,45.0,eurobarometer_540_alllang
-HR,Croatia,de,German,15.0,eurobarometer_540_alllang
-HR,Croatia,it,Italian,8.0,eurobarometer_540_alllang
-HR,Croatia,fr,French,4.0,eurobarometer_540_alllang
-HR,Croatia,es,Spanish,1.0,eurobarometer_540_alllang
-HR,Croatia,ru,Russian,1.0,eurobarometer_540_alllang
-HR,Croatia,vec,Venetian,0.7,cldr
-HT,Haiti,ht,Haitian Creole,81.0,cldr
-HT,Haiti,fr,French,42.0,cldr
-HU,Hungary,hu,Hungarian,100.0,cldr
-HU,Hungary,en,English,31.0,eurobarometer_540_alllang
-HU,Hungary,de,German,13.0,eurobarometer_540_alllang
-HU,Hungary,it,Italian,2.0,eurobarometer_540_alllang
-HU,Hungary,es,Spanish,2.0,eurobarometer_540_alllang
-HU,Hungary,ru,Russian,2.0,eurobarometer_540_alllang
-HU,Hungary,fr,French,2.0,eurobarometer_540_alllang
-HU,Hungary,nl,Dutch,1.0,eurobarometer_540_alllang
-HU,Hungary,ro,Romanian,0.99,cldr
-HU,Hungary,hr,Croatian,0.32,cldr
-HU,Hungary,sk,Slovak,0.12,cldr
-HU,Hungary,sl,Slovenian,0.051,cldr
-ID,Indonesia,id,Indonesian,64.0,cldr
-ID,Indonesia,jv,Javanese,34.0,cldr
-ID,Indonesia,su,Sundanese,12.0,cldr
-ID,Indonesia,en,English,10.0,l2_override
-ID,Indonesia,mad,Madurese,6.3,cldr
-ID,Indonesia,ms,Malay,3.4,cldr
-ID,Indonesia,min,Minangkabau,3.0,cldr
-ID,Indonesia,bew,Betawi,2.1,cldr
-ID,Indonesia,ban,Balinese,1.8,cldr
-ID,Indonesia,bug,Buginese,1.6,cldr
-ID,Indonesia,bjn,Banjar,1.5,cldr
-ID,Indonesia,ace,Acehnese,1.4,cldr
-ID,Indonesia,sas,Sasak,0.97,cldr
-ID,Indonesia,zh,Chinese,0.92,cldr
-ID,Indonesia,bbc,Batak Toba,0.92,cldr
-ID,Indonesia,mak,Makasar,0.73,cldr
-ID,Indonesia,ljp,ljp,0.69,cldr
-ID,Indonesia,rej,Rejang,0.46,cldr
-ID,Indonesia,gor,Gorontalo,0.41,cldr
-ID,Indonesia,nij,nij,0.37,cldr
-ID,Indonesia,kge,kge,0.32,cldr
-ID,Indonesia,aoz,aoz,0.27,cldr
-ID,Indonesia,kvr,kvr,0.14,cldr
-ID,Indonesia,lbw,lbw,0.13,cldr
-ID,Indonesia,gay,Gayo,0.12,cldr
-ID,Indonesia,rob,rob,0.11,cldr
-ID,Indonesia,sxn,sxn,0.092,cldr
-ID,Indonesia,mdr,Mandar,0.092,cldr
-ID,Indonesia,sly,Selayar,0.054,cldr
-ID,Indonesia,mwv,Mentawai,0.024,cldr
-IE,Ireland,en,English,97.0,eurobarometer_540_alllang
-IE,Ireland,ga,Irish,22.0,cldr
-IE,Ireland,fr,French,13.0,eurobarometer_540_alllang
-IE,Ireland,es,Spanish,7.0,eurobarometer_540_alllang
-IE,Ireland,de,German,7.0,eurobarometer_540_alllang
-IE,Ireland,it,Italian,2.0,eurobarometer_540_alllang
-IE,Ireland,pt,Portuguese,1.0,eurobarometer_540_alllang
-IE,Ireland,ru,Russian,1.0,eurobarometer_540_alllang
-IE,Ireland,nl,Dutch,1.0,eurobarometer_540_alllang
-IL,Israel,he,Hebrew,100.0,cldr
-IL,Israel,en,English,80.0,l2_override
-IL,Israel,ar,Arabic,20.0,cldr
-IL,Israel,apc,apc,17.0,cldr
-IL,Israel,ru,Russian,11.0,cldr
-IL,Israel,ro,Romanian,3.7,cldr
-IL,Israel,yi,Yiddish,3.0,cldr
-IL,Israel,pl,Polish,1.5,cldr
-IL,Israel,lad,Ladino,1.3,cldr
-IL,Israel,hu,Hungarian,1.0,cldr
-IL,Israel,am,Amharic,0.59,cldr
-IL,Israel,ti,Tigrinya,0.11,cldr
-IL,Israel,ml,Malayalam,0.085,cldr
-IM,Isle of Man,en,English,100.0,cldr
-IM,Isle of Man,gv,Manx,1.8,cldr
-IN,India,hi,Hindi,41.0,cldr
-IN,India,en,English,10.6,l2_override
-IN,India,bn,Bangla,8.1,cldr
-IN,India,te,Telugu,7.2,cldr
-IN,India,mr,Marathi,7.0,cldr
-IN,India,ta,Tamil,5.9,cldr
-IN,India,ur,Urdu,5.0,cldr
-IN,India,gu,Gujarati,4.5,cldr
-IN,India,kn,Kannada,3.7,cldr
-IN,India,or,Odia,3.2,cldr
-IN,India,ml,Malayalam,3.2,cldr
-IN,India,pa,Punjabi,2.8,cldr
-IN,India,bho,Bhojpuri,2.3,cldr
-IN,India,awa,Awadhi,1.9,cldr
-IN,India,as,Assamese,1.3,cldr
-IN,India,mwr,Marwari,1.2,cldr
-IN,India,mai,Maithili,1.2,cldr
-IN,India,mag,Magahi,1.2,cldr
-IN,India,bgc,Haryanvi,1.2,cldr
-IN,India,hne,hne,1.1,cldr
-IN,India,dcc,dcc,0.99,cldr
-IN,India,ne,Nepali,0.56,cldr
-IN,India,bjj,bjj,0.56,cldr
-IN,India,sat,Santali,0.55,cldr
-IN,India,wtm,wtm,0.46,cldr
-IN,India,rkt,rkt,0.43,cldr
-IN,India,ks,Kashmiri,0.41,cldr
-IN,India,knn,knn,0.37,cldr
-IN,India,kok,Konkani,0.32,cldr
-IN,India,swv,swv,0.28,cldr
-IN,India,gbm,gbm,0.27,cldr
-IN,India,lmn,lmn,0.27,cldr
-IN,India,sd,Sindhi,0.26,cldr
-IN,India,gon,Gondi,0.24,cldr
-IN,India,kfy,kfy,0.22,cldr
-IN,India,doi,Dogri,0.2,cldr
-IN,India,kru,Kurukh,0.19,cldr
-IN,India,wbq,wbq,0.18,cldr
-IN,India,sck,sck,0.18,cldr
-IN,India,xnr,Kangri,0.16,cldr
-IN,India,khn,khn,0.15,cldr
-IN,India,wbr,wbr,0.15,cldr
-IN,India,tcy,Tulu,0.15,cldr
-IN,India,brx,Bodo,0.14,cldr
-IN,India,noe,noe,0.13,cldr
-IN,India,bhb,bhb,0.12,cldr
-IN,India,mni,Manipuri,0.11,cldr
-IN,India,raj,Rajasthani,0.1,cldr
-IN,India,hoc,hoc,0.099,cldr
-IN,India,mtr,mtr,0.097,cldr
-IN,India,unr,unr,0.094,cldr
-IN,India,bhi,bhi,0.092,cldr
-IN,India,hoj,hoj,0.082,cldr
-IN,India,kha,Khasi,0.08,cldr
-IN,India,kfr,kfr,0.075,cldr
-IN,India,grt,grt,0.053,cldr
-IN,India,unx,unx,0.048,cldr
-IN,India,bfy,bfy,0.037,cldr
-IN,India,srx,srx,0.035,cldr
-IN,India,saz,Sourashtra,0.029,cldr
-IN,India,ccp,Chakma,0.028,cldr
-IN,India,njo,Ao Naga,0.023,cldr
-IN,India,bfq,Badaga,0.023,cldr
-IN,India,wsg,wsg,0.021,cldr
-IN,India,ria,ria,0.013,cldr
-IN,India,bo,Tibetan,0.011,cldr
-IN,India,bpy,Bishnupriya,0.0068,cldr
-IN,India,bft,bft,0.0062,cldr
-IN,India,bra,Braj,0.0041,cldr
-IN,India,lep,lep,0.0035,cldr
-IN,India,mrh,mrh,0.0034,cldr
-IN,India,kxv,Kuvi,0.0029,cldr
-IN,India,btv,btv,0.0026,cldr
-IN,India,lif,lif,0.0026,cldr
-IN,India,lah,Western Panjabi,0.0025,cldr
-IN,India,sa,Sanskrit,0.0012,cldr
-IN,India,kht,kht,0.0006,cldr
-IN,India,dv,Divehi,0.0003,cldr
-IN,India,dz,Dzongkha,0.0002,cldr
-IQ,Iraq,ar,Arabic,68.0,cldr
-IQ,Iraq,en,English,35.0,cldr
-IQ,Iraq,ckb,Central,12.0,cldr
-IQ,Iraq,ku,Kurmanji,10.0,cldr
-IQ,Iraq,az,Azerbaijani,1.8,cldr
-IQ,Iraq,fa,Persian,0.87,cldr
-IQ,Iraq,lrc,Northern Luri,0.61,cldr
-IQ,Iraq,syr,Syriac,0.5,cldr
-IR,Iran,fa,Persian,75.0,cldr
-IR,Iran,az,Azerbaijani,24.0,cldr
-IR,Iran,mzn,Mazanderani,5.0,cldr
-IR,Iran,glk,Gilaki,4.6,cldr
-IR,Iran,sdh,Southern,4.5,cldr
-IR,Iran,tk,Turkmen,2.8,cldr
-IR,Iran,lrc,Northern Luri,2.1,cldr
-IR,Iran,bal,Baluchi,2.0,cldr
-IR,Iran,ar,Arabic,2.0,cldr
-IR,Iran,rmt,rmt,1.9,cldr
-IR,Iran,bqi,Bakhtiari,1.4,cldr
-IR,Iran,luz,luz,1.2,cldr
-IR,Iran,lki,lki,0.76,cldr
-IR,Iran,kaa,Kara-Kalpak,0.67,cldr
-IR,Iran,ckb,Central,0.63,cldr
-IR,Iran,ku,Kurmanji,0.56,cldr
-IR,Iran,bgn,Western Balochi,0.56,cldr
-IR,Iran,prd,prd,0.5,cldr
-IR,Iran,hy,Armenian,0.24,cldr
-IR,Iran,ps,Pashto,0.16,cldr
-IR,Iran,ka,Georgian,0.071,cldr
-IR,Iran,gbz,Zoroastrian Dari,0.0091,cldr
-IR,Iran,kk,Kazakh,0.0034,cldr
-IS,Iceland,is,Icelandic,100.0,cldr
-IS,Iceland,da,Danish,0.62,cldr
-IT,Italy,it,Italian,97.0,eurobarometer_540_alllang
-IT,Italy,en,English,34.0,eurobarometer_540_alllang
-IT,Italy,fr,French,10.0,eurobarometer_540_alllang
-IT,Italy,es,Spanish,6.0,eurobarometer_540_alllang
-IT,Italy,lmo,Lombard,5.7,cldr
-IT,Italy,de,German,4.0,eurobarometer_540_alllang
-IT,Italy,sc,Sardinian,1.7,cldr
-IT,Italy,vec,Venetian,1.3,cldr
-IT,Italy,pms,Piedmontese,1.1,cldr
-IT,Italy,ru,Russian,1.0,eurobarometer_540_alllang
-IT,Italy,nap,Neapolitan,0.97,cldr
-IT,Italy,lij,Ligurian,0.86,cldr
-IT,Italy,scn,Sicilian,0.82,cldr
-IT,Italy,sdc,Sassarese Sardinian,0.17,cldr
-IT,Italy,sl,Slovenian,0.17,cldr
-IT,Italy,fur,Friulian,0.06,cldr
-IT,Italy,egl,Emilian,0.05,cldr
-IT,Italy,lld,Ladin,0.048,cldr
-IT,Italy,el,Greek,0.035,cldr
-IT,Italy,ca,Catalan,0.035,cldr
-IT,Italy,hr,Croatian,0.0057,cldr
-IT,Italy,mhn,mhn,0.0023,cldr
-JM,Jamaica,en,English,98.0,cldr
-JM,Jamaica,jam,Jamaican Creole English,95.0,cldr
-JO,Jordan,ar,Arabic,100.0,cldr
-JO,Jordan,apc,apc,66.0,cldr
-JO,Jordan,en,English,45.0,cldr
-JO,Jordan,ady,Adyghe,1.0,cldr
-JP,Japan,ja,Japanese,95.0,cldr
-JP,Japan,en,English,10.0,l2_override
-JP,Japan,ryu,ryu,0.77,cldr
-JP,Japan,ko,Korean,0.52,cldr
-KE,Kenya,sw,Swahili,66.0,cldr
-KE,Kenya,en,English,19.0,cldr
-KE,Kenya,ki,Kikuyu,17.0,cldr
-KE,Kenya,luy,Luyia,11.0,cldr
-KE,Kenya,luo,Luo,9.8,cldr
-KE,Kenya,kln,Kalenjin,7.6,cldr
-KE,Kenya,kam,Kamba,7.6,cldr
-KE,Kenya,guz,Gusii,4.9,cldr
-KE,Kenya,mer,Meru,4.0,cldr
-KE,Kenya,mas,Masai,1.6,cldr
-KE,Kenya,ebu,Embu,1.5,cldr
-KE,Kenya,so,Somali,1.3,cldr
-KE,Kenya,dav,Taita,0.82,cldr
-KE,Kenya,teo,Teso,0.74,cldr
-KE,Kenya,pko,pko,0.69,cldr
-KE,Kenya,om,Oromo,0.47,cldr
-KE,Kenya,saq,Samburu,0.46,cldr
-KE,Kenya,ar,Arabic,0.046,cldr
-KE,Kenya,pa,Punjabi,0.017,cldr
-KE,Kenya,gu,Gujarati,0.0086,cldr
-KG,Kyrgyzstan,ky,Kyrgyz,48.0,cldr
-KG,Kyrgyzstan,ru,Russian,36.0,cldr
-KG,Kyrgyzstan,kaa,Kara-Kalpak,0.019,cldr
-KH,Cambodia,km,Khmer,89.0,cldr
-KH,Cambodia,cja,cja,1.6,cldr
-KH,Cambodia,kdt,kdt,0.11,cldr
-KI,Kiribati,en,English,100.0,cldr
-KI,Kiribati,gil,Gilbertese,60.0,cldr
-KM,Comoros,ar,Arabic,66.0,cldr
-KM,Comoros,zdj,zdj,37.0,cldr
-KM,Comoros,wni,wni,34.0,cldr
-KM,Comoros,fr,French,26.0,cldr
-KN,St. Kitts & Nevis,en,English,98.0,cldr
-KP,North Korea,ko,Korean,88.0,cldr
-KR,South Korea,ko,Korean,100.0,cldr
-KR,South Korea,en,English,20.0,l2_override
-KW,Kuwait,ar,Arabic,100.0,cldr
-KY,Cayman Islands,en,English,98.0,cldr
-KZ,Kazakhstan,ru,Russian,72.0,cldr
-KZ,Kazakhstan,kk,Kazakh,64.0,cldr
-KZ,Kazakhstan,en,English,15.0,cldr
-KZ,Kazakhstan,de,German,6.4,cldr
-KZ,Kazakhstan,ug,Uyghur,2.0,cldr
-KZ,Kazakhstan,kaa,Kara-Kalpak,0.018,cldr
-LA,Laos,lo,Lao,69.0,cldr
-LA,Laos,kjg,kjg,5.8,cldr
-LA,Laos,hnj,Hmong Njua,3.0,cldr
-LA,Laos,mww,mww,2.3,cldr
-LA,Laos,kdt,kdt,0.96,cldr
-LB,Lebanon,apc,apc,100.0,cldr
-LB,Lebanon,ar,Arabic,86.0,cldr
-LB,Lebanon,en,English,40.0,cldr
-LB,Lebanon,fr,French,38.0,cldr
-LB,Lebanon,hy,Armenian,5.2,cldr
-LB,Lebanon,ku,Kurmanji,1.7,cldr
-LC,St. Lucia,en,English,90.0,cldr
-LI,Liechtenstein,de,German,100.0,cldr
-LI,Liechtenstein,gsw,Swiss German,85.0,cldr
-LI,Liechtenstein,wae,Walser,3.2,cldr
-LK,Sri Lanka,si,Sinhala,68.0,cldr
-LK,Sri Lanka,ta,Tamil,15.0,cldr
-LK,Sri Lanka,en,English,10.0,cldr
-LR,Liberia,en,English,83.0,cldr
-LR,Liberia,lir,lir,74.0,cldr
-LR,Liberia,kpe,Kpelle,20.0,cldr
-LR,Liberia,bsq,bsq,14.0,cldr
-LR,Liberia,kro,kro,10.0,cldr
-LR,Liberia,grb,Grebo,9.9,cldr
-LR,Liberia,dnj,dnj,7.9,cldr
-LR,Liberia,mev,mev,7.2,cldr
-LR,Liberia,kss,kss,4.3,cldr
-LR,Liberia,vai,Vai,3.8,cldr
-LR,Liberia,bza,bza,2.9,cldr
-LR,Liberia,men,Mende,1.7,cldr
-LS,Lesotho,st,Southern Sotho,98.0,cldr
-LS,Lesotho,en,English,27.0,cldr
-LS,Lesotho,zu,Zulu,14.0,cldr
-LS,Lesotho,ss,Swati,2.4,cldr
-LS,Lesotho,xh,Xhosa,0.99,cldr
-LT,Lithuania,lt,Lithuanian,86.0,cldr
-LT,Lithuania,ru,Russian,66.0,eurobarometer_540_alllang
-LT,Lithuania,en,English,45.0,eurobarometer_540_alllang
-LT,Lithuania,de,German,12.0,eurobarometer_540_alllang
-LT,Lithuania,fr,French,3.0,eurobarometer_540_alllang
-LT,Lithuania,it,Italian,1.0,eurobarometer_540_alllang
-LT,Lithuania,es,Spanish,1.0,eurobarometer_540_alllang
-LU,Luxembourg,fr,French,94.0,eurobarometer_540_alllang
-LU,Luxembourg,en,English,71.0,eurobarometer_540_alllang
-LU,Luxembourg,lb,Luxembourgish,67.0,cldr
-LU,Luxembourg,de,German,66.0,eurobarometer_540_alllang
-LU,Luxembourg,pt,Portuguese,24.0,eurobarometer_540_alllang
-LU,Luxembourg,es,Spanish,15.0,eurobarometer_540_alllang
-LU,Luxembourg,it,Italian,10.0,eurobarometer_540_alllang
-LU,Luxembourg,nl,Dutch,4.0,eurobarometer_540_alllang
-LU,Luxembourg,ru,Russian,1.0,eurobarometer_540_alllang
-LV,Latvia,ru,Russian,91.0,eurobarometer_540_alllang
-LV,Latvia,lv,Latvian,61.0,cldr
-LV,Latvia,en,English,55.0,eurobarometer_540_alllang
-LV,Latvia,de,German,18.0,eurobarometer_540_alllang
-LV,Latvia,ltg,Latgalian,8.9,cldr
-LV,Latvia,fr,French,3.0,eurobarometer_540_alllang
-LV,Latvia,es,Spanish,2.0,eurobarometer_540_alllang
-LV,Latvia,it,Italian,1.0,eurobarometer_540_alllang
-LY,Libya,ar,Arabic,74.0,cldr
-MA,Morocco,ary,Moroccan Arabic,87.0,cldr
-MA,Morocco,ar,Arabic,62.0,cldr
-MA,Morocco,fr,French,36.0,cldr
-MA,Morocco,zgh,Standard Moroccan Tamazight,22.0,cldr
-MA,Morocco,en,English,14.0,cldr
-MA,Morocco,tzm,Central Atlas Tamazight,9.8,cldr
-MA,Morocco,shi,Tachelhit,8.7,cldr
-MA,Morocco,rif,Riffian,4.9,cldr
-MA,Morocco,mey,mey,0.82,cldr
-MA,Morocco,es,Spanish,0.065,cldr
-MC,Monaco,fr,French,97.0,cldr
-MD,Moldova,ro,Romanian,63.0,cldr
-MD,Moldova,uk,Ukrainian,14.0,cldr
-MD,Moldova,bg,Bulgarian,9.4,cldr
-MD,Moldova,gag,Gagauz,3.3,cldr
-MD,Moldova,ru,Russian,3.0,cldr
-ME,Montenegro,sr,Serbian,100.0,cldr
-ME,Montenegro,sq,Albanian,7.9,cldr
-MF,St. Martin,fr,French,84.0,cldr
-MG,Madagascar,mg,Malagasy,90.0,cldr
-MG,Madagascar,fr,French,27.0,cldr
-MG,Madagascar,en,English,18.0,cldr
-MH,Marshall Islands,en,English,93.0,cldr
-MH,Marshall Islands,mh,Marshallese,73.0,cldr
-MK,North Macedonia,mk,Macedonian,67.0,cldr
-MK,North Macedonia,sq,Albanian,25.0,cldr
-MK,North Macedonia,tr,Turkish,3.5,cldr
-ML,Mali,bm,Bambara,46.0,cldr
-ML,Mali,fr,French,17.0,cldr
-ML,Mali,ffm,ffm,7.7,cldr
-ML,Mali,snk,Soninke,5.9,cldr
-ML,Mali,mwk,mwk,5.0,cldr
-ML,Mali,ses,Koyraboro Senni,3.4,cldr
-ML,Mali,tmh,Tamashek,2.1,cldr
-ML,Mali,khq,Koyra Chiini,1.7,cldr
-ML,Mali,dtm,dtm,1.1,cldr
-ML,Mali,kao,kao,1.0,cldr
-ML,Mali,ar,Arabic,0.9,cldr
-ML,Mali,bmq,bmq,0.86,cldr
-ML,Mali,bze,bze,0.85,cldr
-MM,Myanmar (Burma),my,Burmese,64.0,cldr
-MM,Myanmar (Burma),shn,Shan,6.4,cldr
-MM,Myanmar (Burma),rhg,Rohingya,1.7,cldr
-MM,Myanmar (Burma),kac,Kachin,1.7,cldr
-MM,Myanmar (Burma),mnw,mnw,1.5,cldr
-MM,Myanmar (Burma),mrh,mrh,0.036,cldr
-MM,Myanmar (Burma),hnj,Hmong Njua,0.022,cldr
-MM,Myanmar (Burma),stu,stu,0.017,cldr
-MM,Myanmar (Burma),kht,kht,0.0074,cldr
-MN,Mongolia,mn,Mongolian,93.0,cldr
-MN,Mongolia,kk,Kazakh,7.2,cldr
-MN,Mongolia,zh,Chinese,1.4,cldr
-MN,Mongolia,ru,Russian,0.12,cldr
-MN,Mongolia,ug,Uyghur,0.03,cldr
-MO,Macao SAR China,zh,Chinese,98.0,cldr
-MO,Macao SAR China,yue,Cantonese,86.0,cldr
-MO,Macao SAR China,en,English,23.0,cldr
-MO,Macao SAR China,nan,Min Nan Chinese,3.7,cldr
-MO,Macao SAR China,fil,Filipino,3.1,cldr
-MO,Macao SAR China,pt,Portuguese,2.3,cldr
-MP,Northern Mariana Islands,en,English,97.0,cldr
-MP,Northern Mariana Islands,ch,Chamorro,18.0,cldr
-MR,Mauritania,mey,mey,87.0,cldr
-MR,Mauritania,ar,Arabic,85.0,cldr
-MR,Mauritania,fr,French,13.0,cldr
-MR,Mauritania,ff,Fula,5.7,cldr
-MR,Mauritania,wo,Wolof,0.23,cldr
-MT,Malta,mt,Maltese,100.0,cldr
-MT,Malta,en,English,91.0,eurobarometer_540_alllang
-MT,Malta,it,Italian,52.0,eurobarometer_540_alllang
-MT,Malta,fr,French,13.0,eurobarometer_540_alllang
-MT,Malta,es,Spanish,4.0,eurobarometer_540_alllang
-MT,Malta,de,German,4.0,eurobarometer_540_alllang
-MT,Malta,ru,Russian,1.0,eurobarometer_540_alllang
-MU,Mauritius,mfe,Morisyen,90.0,cldr
-MU,Mauritius,fr,French,73.0,cldr
-MU,Mauritius,en,English,72.0,cldr
-MU,Mauritius,bho,Bhojpuri,8.6,cldr
-MU,Mauritius,ur,Urdu,5.2,cldr
-MU,Mauritius,ta,Tamil,2.5,cldr
-MV,Maldives,dv,Divehi,98.0,cldr
-MV,Maldives,en,English,75.0,cldr
-MW,Malawi,ny,Nyanja,63.0,cldr
-MW,Malawi,en,English,63.0,cldr
-MW,Malawi,tum,Tumbuka,8.4,cldr
-MW,Malawi,tog,Nyasa Tonga,0.98,cldr
-MW,Malawi,zu,Zulu,0.33,cldr
-MX,Mexico,es,Spanish,83.0,cldr
-MX,Mexico,en,English,12.9,l2_override
-MX,Mexico,yua,yua,0.67,cldr
-MX,Mexico,nhw,nhw,0.39,cldr
-MX,Mexico,nhe,nhe,0.39,cldr
-MX,Mexico,maz,maz,0.34,cldr
-MX,Mexico,nch,nch,0.19,cldr
-MX,Mexico,vec,Venetian,0.0019,cldr
-MX,Mexico,sei,Seri,0.0007,cldr
-MY,Malaysia,ms,Malay,75.0,cldr
-MY,Malaysia,en,English,55.0,l2_override
-MY,Malaysia,zh,Chinese,17.0,cldr
-MY,Malaysia,ta,Tamil,4.2,cldr
-MY,Malaysia,iba,Iban,2.5,cldr
-MY,Malaysia,zmi,zmi,1.2,cldr
-MY,Malaysia,jv,Javanese,1.2,cldr
-MY,Malaysia,dtp,Central Dusun,0.56,cldr
-MY,Malaysia,ml,Malayalam,0.15,cldr
-MY,Malaysia,bug,Buginese,0.079,cldr
-MY,Malaysia,bjn,Banjar,0.014,cldr
-MZ,Mozambique,pt,Portuguese,27.0,cldr
-MZ,Mozambique,vmw,Makhuwa,13.0,cldr
-MZ,Mozambique,ndc,ndc,9.9,cldr
-MZ,Mozambique,ts,Tsonga,7.9,cldr
-MZ,Mozambique,ngl,ngl,6.8,cldr
-MZ,Mozambique,seh,Sena,4.6,cldr
-MZ,Mozambique,mgh,Makhuwa-Meetto,4.5,cldr
-MZ,Mozambique,rng,rng,3.4,cldr
-MZ,Mozambique,ny,Nyanja,2.6,cldr
-MZ,Mozambique,yao,Yao,2.4,cldr
-MZ,Mozambique,sw,Swahili,0.028,cldr
-MZ,Mozambique,zu,Zulu,0.0054,cldr
-NA,Namibia,af,Afrikaans,75.0,cldr
-NA,Namibia,kj,Kuanyama,35.0,cldr
-NA,Namibia,ng,Ndonga,21.0,cldr
-NA,Namibia,naq,Nama,11.0,cldr
-NA,Namibia,hz,Herero,9.1,cldr
-NA,Namibia,en,English,7.0,cldr
-NA,Namibia,de,German,0.9,cldr
-NA,Namibia,tn,Tswana,0.56,cldr
-NC,New Caledonia,fr,French,99.0,cldr
-NE,Niger,ha,Hausa,41.0,cldr
-NE,Niger,dje,Zarma,17.0,cldr
-NE,Niger,fr,French,13.0,cldr
-NE,Niger,fuq,fuq,7.0,cldr
-NE,Niger,tmh,Tamashek,6.0,cldr
-NE,Niger,ar,Arabic,0.21,cldr
-NE,Niger,twq,Tasawaq,0.03,cldr
-NG,Nigeria,en,English,53.0,cldr
-NG,Nigeria,pcm,Nigerian Pidgin,21.0,cldr
-NG,Nigeria,yo,Yoruba,13.0,cldr
-NG,Nigeria,ha,Hausa,13.0,cldr
-NG,Nigeria,ig,Igbo,13.0,cldr
-NG,Nigeria,fuv,fuv,6.7,cldr
-NG,Nigeria,tiv,Tiv,1.6,cldr
-NG,Nigeria,ibb,Ibibio,1.4,cldr
-NG,Nigeria,efi,Efik,1.4,cldr
-NG,Nigeria,bin,Bini,0.71,cldr
-NG,Nigeria,kaj,Jju,0.21,cldr
-NG,Nigeria,kcg,Tyap,0.093,cldr
-NG,Nigeria,ar,Arabic,0.071,cldr
-NG,Nigeria,cch,Atsam,0.021,cldr
-NG,Nigeria,amo,amo,0.0087,cldr
-NI,Nicaragua,es,Spanish,78.0,cldr
-NL,Netherlands,nl,Dutch,98.0,eurobarometer_540_alllang
-NL,Netherlands,en,English,95.0,eurobarometer_540_alllang
-NL,Netherlands,de,German,61.0,eurobarometer_540_alllang
-NL,Netherlands,fr,French,27.0,eurobarometer_540_alllang
-NL,Netherlands,nds,Low German,11.0,cldr
-NL,Netherlands,es,Spanish,9.0,eurobarometer_540_alllang
-NL,Netherlands,li,Limburgish,5.5,cldr
-NL,Netherlands,fy,Western Frisian,4.3,cldr
-NL,Netherlands,gos,gos,3.6,cldr
-NL,Netherlands,id,Indonesian,1.8,cldr
-NL,Netherlands,zea,Zeelandic,1.4,cldr
-NL,Netherlands,tr,Turkish,1.2,cldr
-NL,Netherlands,rif,Riffian,1.2,cldr
-NL,Netherlands,pt,Portuguese,1.0,eurobarometer_540_alllang
-NL,Netherlands,it,Italian,1.0,eurobarometer_540_alllang
-NO,Norway,no,Norwegian,100.0,cldr
-NO,Norway,nb,Norwegian Bokmål,100.0,cldr
-NO,Norway,en,English,89.0,l2_override
-NO,Norway,nn,Norwegian Nynorsk,25.0,cldr
-NO,Norway,se,Northern Sami,0.29,cldr
-NP,Nepal,ne,Nepali,44.0,cldr
-NP,Nepal,mai,Maithili,11.0,cldr
-NP,Nepal,bho,Bhojpuri,6.8,cldr
-NP,Nepal,new,Newari,3.3,cldr
-NP,Nepal,jml,jml,3.2,cldr
-NP,Nepal,en,English,3.0,cldr
-NP,Nepal,dty,dty,2.5,cldr
-NP,Nepal,awa,Awadhi,2.2,cldr
-NP,Nepal,thl,thl,2.0,cldr
-NP,Nepal,bap,bap,1.5,cldr
-NP,Nepal,tdg,tdg,1.3,cldr
-NP,Nepal,thr,thr,1.2,cldr
-NP,Nepal,lif,lif,1.1,cldr
-NP,Nepal,mgp,mgp,1.1,cldr
-NP,Nepal,thq,thq,1.0,cldr
-NP,Nepal,bfy,bfy,0.54,cldr
-NP,Nepal,xsr,xsr,0.52,cldr
-NP,Nepal,rjs,rjs,0.44,cldr
-NP,Nepal,taj,taj,0.43,cldr
-NP,Nepal,hi,Hindi,0.42,cldr
-NP,Nepal,gvr,gvr,0.29,cldr
-NP,Nepal,bo,Tibetan,0.24,cldr
-NP,Nepal,tkt,tkt,0.24,cldr
-NP,Nepal,suz,suz,0.13,cldr
-NP,Nepal,tdh,tdh,0.12,cldr
-NP,Nepal,bn,Bangla,0.094,cldr
-NP,Nepal,unr,unr,0.018,cldr
-NP,Nepal,lep,lep,0.0091,cldr
-NR,Nauru,en,English,95.0,cldr
-NR,Nauru,na,Nauru,70.0,cldr
-NZ,New Zealand,en,English,98.0,cldr
-NZ,New Zealand,mi,Māori,2.8,cldr
-OM,Oman,ar,Arabic,81.0,cldr
-OM,Oman,bal,Baluchi,4.9,cldr
-OM,Oman,fa,Persian,0.94,cldr
-PA,Panama,es,Spanish,69.0,cldr
-PA,Panama,en,English,14.0,cldr
-PA,Panama,zh,Chinese,0.13,cldr
-PE,Peru,es,Spanish,73.0,cldr
-PE,Peru,qu,Quechua,15.0,cldr
-PE,Peru,ay,Aymara,1.6,cldr
-PF,French Polynesia,fr,French,98.0,cldr
-PF,French Polynesia,ty,Tahitian,31.0,cldr
-PF,French Polynesia,zh,Chinese,7.8,cldr
-PG,Papua New Guinea,tpi,Tok Pisin,71.0,cldr
-PG,Papua New Guinea,en,English,50.0,cldr
-PG,Papua New Guinea,ho,Hiri Motu,2.1,cldr
-PH,Philippines,fil,Filipino,60.0,cldr
-PH,Philippines,en,English,55.0,l2_override
-PH,Philippines,es,Spanish,31.0,cldr
-PH,Philippines,ceb,Cebuano,24.0,cldr
-PH,Philippines,ilo,Iloko,9.6,cldr
-PH,Philippines,hil,Hiligaynon,8.4,cldr
-PH,Philippines,bik,Bikol,3.0,cldr
-PH,Philippines,war,Waray,2.9,cldr
-PH,Philippines,fbl,fbl,2.3,cldr
-PH,Philippines,pam,Pampanga,2.3,cldr
-PH,Philippines,pag,Pangasinan,1.4,cldr
-PH,Philippines,mdh,mdh,1.2,cldr
-PH,Philippines,tsg,tsg,1.1,cldr
-PH,Philippines,zh,Chinese,0.73,cldr
-PH,Philippines,cps,Capiznon,0.66,cldr
-PH,Philippines,krj,Kinaray-a,0.39,cldr
-PH,Philippines,bto,bto,0.28,cldr
-PH,Philippines,hnn,hnn,0.016,cldr
-PH,Philippines,tbw,tbw,0.0085,cldr
-PH,Philippines,bku,bku,0.0068,cldr
-PK,Pakistan,ur,Urdu,95.0,cldr
-PK,Pakistan,pa,Punjabi,70.0,cldr
-PK,Pakistan,lah,Western Panjabi,40.0,cldr
-PK,Pakistan,ps,Pashto,16.0,cldr
-PK,Pakistan,sd,Sindhi,15.0,cldr
-PK,Pakistan,skr,skr,12.0,cldr
-PK,Pakistan,en,English,12.0,l2_override
-PK,Pakistan,bal,Baluchi,2.6,cldr
-PK,Pakistan,hno,hno,1.7,cldr
-PK,Pakistan,brh,Brahui,1.2,cldr
-PK,Pakistan,fa,Persian,0.66,cldr
-PK,Pakistan,bgn,Western Balochi,0.57,cldr
-PK,Pakistan,hnd,hnd,0.41,cldr
-PK,Pakistan,tg,Tajik,0.33,cldr
-PK,Pakistan,gju,gju,0.2,cldr
-PK,Pakistan,bft,bft,0.18,cldr
-PK,Pakistan,kvx,kvx,0.16,cldr
-PK,Pakistan,khw,Khowar,0.15,cldr
-PK,Pakistan,mvy,mvy,0.14,cldr
-PK,Pakistan,kxp,kxp,0.11,cldr
-PK,Pakistan,gjk,gjk,0.11,cldr
-PK,Pakistan,ks,Kashmiri,0.069,cldr
-PK,Pakistan,trw,Torwali,0.053,cldr
-PK,Pakistan,btv,btv,0.019,cldr
-PL,Poland,pl,Polish,96.0,cldr
-PL,Poland,en,English,31.0,eurobarometer_540_alllang
-PL,Poland,ru,Russian,5.0,eurobarometer_540_alllang
-PL,Poland,de,German,5.0,eurobarometer_540_alllang
-PL,Poland,szl,Silesian,1.3,cldr
-PL,Poland,it,Italian,1.0,eurobarometer_540_alllang
-PL,Poland,es,Spanish,1.0,eurobarometer_540_alllang
-PL,Poland,fr,French,1.0,eurobarometer_540_alllang
-PL,Poland,be,Belarusian,0.58,cldr
-PL,Poland,uk,Ukrainian,0.39,cldr
-PL,Poland,csb,Kashubian,0.13,cldr
-PL,Poland,sli,Lower Silesian,0.031,cldr
-PL,Poland,lt,Lithuanian,0.021,cldr
-PL,Poland,prg,Prussian,0.0001,cldr
-PR,Puerto Rico,es,Spanish,87.0,cldr
-PR,Puerto Rico,en,English,49.0,cldr
-PS,Palestinian Territories,ar,Arabic,100.0,cldr
-PS,Palestinian Territories,apc,apc,87.0,cldr
-PT,Portugal,pt,Portuguese,99.0,eurobarometer_540_alllang
-PT,Portugal,en,English,42.0,eurobarometer_540_alllang
-PT,Portugal,fr,French,13.0,eurobarometer_540_alllang
-PT,Portugal,es,Spanish,9.0,eurobarometer_540_alllang
-PT,Portugal,it,Italian,1.0,eurobarometer_540_alllang
-PT,Portugal,de,German,1.0,eurobarometer_540_alllang
-PT,Portugal,gl,Galician,0.14,cldr
-PW,Palau,pau,Palauan,74.0,cldr
-PW,Palau,en,English,8.6,cldr
-PY,Paraguay,gn,Guarani,69.0,cldr
-PY,Paraguay,es,Spanish,67.0,cldr
-PY,Paraguay,de,German,2.9,cldr
-PY,Paraguay,cag,cag,0.23,cldr
-PY,Paraguay,gun,gun,0.16,cldr
-PY,Paraguay,pta,pta,0.13,cldr
-PY,Paraguay,enl,enl,0.13,cldr
-PY,Paraguay,enx,enx,0.075,cldr
-PY,Paraguay,ayo,ayo,0.036,cldr
-PY,Paraguay,ceg,ceg,0.03,cldr
-PY,Paraguay,tmf,tmf,0.027,cldr
-PY,Paraguay,mca,mca,0.027,cldr
-PY,Paraguay,spn,spn,0.025,cldr
-PY,Paraguay,guq,guq,0.024,cldr
-PY,Paraguay,aqt,aqt,0.017,cldr
-PY,Paraguay,nhd,nhd,0.016,cldr
-PY,Paraguay,gva,gva,0.0003,cldr
-QA,Qatar,ar,Arabic,89.0,cldr
-QA,Qatar,fa,Persian,11.0,cldr
-QA,Qatar,ml,Malayalam,0.25,cldr
-RO,Romania,ro,Romanian,90.0,cldr
-RO,Romania,en,English,27.0,eurobarometer_540_alllang
-RO,Romania,fr,French,7.0,eurobarometer_540_alllang
-RO,Romania,hu,Hungarian,6.6,cldr
-RO,Romania,it,Italian,3.0,eurobarometer_540_alllang
-RO,Romania,es,Spanish,3.0,eurobarometer_540_alllang
-RO,Romania,de,German,3.0,eurobarometer_540_alllang
-RO,Romania,ru,Russian,1.0,eurobarometer_540_alllang
-RO,Romania,tr,Turkish,0.13,cldr
-RO,Romania,sr,Serbian,0.12,cldr
-RO,Romania,bg,Bulgarian,0.037,cldr
-RO,Romania,el,Greek,0.023,cldr
-RO,Romania,pl,Polish,0.015,cldr
-RS,Serbia,sr,Serbian,99.0,cldr
-RS,Serbia,sq,Albanian,19.0,cldr
-RS,Serbia,hu,Hungarian,4.8,cldr
-RS,Serbia,ro,Romanian,2.1,cldr
-RS,Serbia,hr,Croatian,0.93,cldr
-RS,Serbia,sk,Slovak,0.85,cldr
-RU,Russia,ru,Russian,99.0,cldr
-RU,Russia,en,English,5.5,l2_override
-RU,Russia,tt,Tatar,2.4,cldr
-RU,Russia,cv,Chuvash,1.3,cldr
-RU,Russia,ce,Chechen,1.1,cldr
-RU,Russia,hy,Armenian,0.84,cldr
-RU,Russia,ba,Bashkir,0.8,cldr
-RU,Russia,de,German,0.79,cldr
-RU,Russia,av,Avaric,0.48,cldr
-RU,Russia,uk,Ukrainian,0.46,cldr
-RU,Russia,kbd,Kabardian,0.34,cldr
-RU,Russia,myv,Erzya,0.31,cldr
-RU,Russia,kum,Kumyk,0.3,cldr
-RU,Russia,sah,Yakut,0.28,cldr
-RU,Russia,dar,Dargwa,0.27,cldr
-RU,Russia,os,Ossetic,0.26,cldr
-RU,Russia,inh,Ingush,0.25,cldr
-RU,Russia,bua,Buriat,0.23,cldr
-RU,Russia,az,Azerbaijani,0.22,cldr
-RU,Russia,mdf,Moksha,0.21,cldr
-RU,Russia,lez,Lezghian,0.21,cldr
-RU,Russia,krc,Karachay-Balkar,0.2,cldr
-RU,Russia,kk,Kazakh,0.2,cldr
-RU,Russia,udm,Udmurt,0.19,cldr
-RU,Russia,tyv,Tuvinian,0.19,cldr
-RU,Russia,chm,Mari,0.19,cldr
-RU,Russia,uz,Uzbek,0.17,cldr
-RU,Russia,tg,Tajik,0.16,cldr
-RU,Russia,ady,Adyghe,0.081,cldr
-RU,Russia,kv,Komi,0.081,cldr
-RU,Russia,xal,Kalmyk,0.08,cldr
-RU,Russia,lbe,lbe,0.065,cldr
-RU,Russia,ka,Georgian,0.06,cldr
-RU,Russia,alt,Southern Altai,0.047,cldr
-RU,Russia,be,Belarusian,0.045,cldr
-RU,Russia,pnt,Pontic,0.04,cldr
-RU,Russia,koi,Komi-Permyak,0.031,cldr
-RU,Russia,abq,abq,0.021,cldr
-RU,Russia,xdq,xdq,0.015,cldr
-RU,Russia,mrj,Western Mari,0.011,cldr
-RU,Russia,krl,Karelian,0.01,cldr
-RU,Russia,fi,Finnish,0.01,cldr
-RU,Russia,sr,Serbian,0.0042,cldr
-RU,Russia,mn,Mongolian,0.0033,cldr
-RU,Russia,vep,Veps,0.0016,cldr
-RU,Russia,cu,Church Slavic,0.001,cldr
-RU,Russia,kaa,Kara-Kalpak,0.0003,cldr
-RW,Rwanda,rw,Kinyarwanda,77.0,cldr
-RW,Rwanda,en,English,15.0,cldr
-RW,Rwanda,fr,French,5.8,cldr
-SA,Saudi Arabia,ar,Arabic,100.0,cldr
-SA,Saudi Arabia,en,English,10.0,l2_override
-SA,Saudi Arabia,ars,Najdi Arabic,3.0,cldr
-SB,Solomon Islands,en,English,100.0,cldr
-SB,Solomon Islands,pis,Pijin,82.0,cldr
-SB,Solomon Islands,rug,Roviana,1.4,cldr
-SC,Seychelles,crs,Seselwa Creole French,98.0,cldr
-SC,Seychelles,fr,French,53.0,cldr
-SC,Seychelles,en,English,38.0,cldr
-SD,Sudan,en,English,61.0,cldr
-SD,Sudan,ar,Arabic,61.0,cldr
-SD,Sudan,apd,apd,61.0,cldr
-SD,Sudan,bej,Beja,5.4,cldr
-SD,Sudan,fvr,fvr,2.7,cldr
-SD,Sudan,ha,Hausa,1.8,cldr
-SD,Sudan,mls,mls,0.99,cldr
-SD,Sudan,fia,fia,0.83,cldr
-SD,Sudan,zag,zag,0.51,cldr
-SE,Sweden,sv,Swedish,95.0,cldr
-SE,Sweden,en,English,91.0,eurobarometer_540_alllang
-SE,Sweden,de,German,25.0,eurobarometer_540_alllang
-SE,Sweden,fr,French,12.0,eurobarometer_540_alllang
-SE,Sweden,es,Spanish,10.0,eurobarometer_540_alllang
-SE,Sweden,it,Italian,3.0,eurobarometer_540_alllang
-SE,Sweden,fi,Finnish,2.2,cldr
-SE,Sweden,pt,Portuguese,1.0,eurobarometer_540_alllang
-SE,Sweden,ru,Russian,1.0,eurobarometer_540_alllang
-SE,Sweden,nl,Dutch,1.0,eurobarometer_540_alllang
-SE,Sweden,fit,Tornedalen Finnish,0.55,cldr
-SE,Sweden,se,Northern Sami,0.33,cldr
-SE,Sweden,rmu,rmu,0.09,cldr
-SE,Sweden,yi,Yiddish,0.028,cldr
-SE,Sweden,smj,Lule Sami,0.014,cldr
-SE,Sweden,sma,Southern Sami,0.0028,cldr
-SG,Singapore,en,English,80.0,cldr
-SG,Singapore,zh,Chinese,62.0,cldr
-SG,Singapore,ms,Malay,19.0,cldr
-SG,Singapore,nan,Min Nan Chinese,5.8,cldr
-SG,Singapore,ta,Tamil,4.9,cldr
-SG,Singapore,hak,Hakka Chinese,4.3,cldr
-SG,Singapore,fil,Filipino,2.6,cldr
-SG,Singapore,yue,Cantonese,2.1,cldr
-SG,Singapore,id,Indonesian,2.0,cldr
-SG,Singapore,jv,Javanese,1.5,cldr
-SG,Singapore,bn,Bangla,1.3,cldr
-SG,Singapore,cdo,cdo,0.9,cldr
-SG,Singapore,th,Thai,0.7,cldr
-SG,Singapore,ja,Japanese,0.6,cldr
-SG,Singapore,pa,Punjabi,0.4,cldr
-SG,Singapore,mad,Madurese,0.4,cldr
-SG,Singapore,cpx,cpx,0.4,cldr
-SG,Singapore,ml,Malayalam,0.4,cldr
-SG,Singapore,mnp,mnp,0.3,cldr
-SI,Slovenia,sl,Slovenian,87.0,cldr
-SI,Slovenia,en,English,62.0,eurobarometer_540_alllang
-SI,Slovenia,hr,Croatian,61.0,cldr
-SI,Slovenia,de,German,33.0,eurobarometer_540_alllang
-SI,Slovenia,it,Italian,13.0,eurobarometer_540_alllang
-SI,Slovenia,es,Spanish,4.0,eurobarometer_540_alllang
-SI,Slovenia,ru,Russian,2.0,eurobarometer_540_alllang
-SI,Slovenia,fr,French,2.0,eurobarometer_540_alllang
-SI,Slovenia,vec,Venetian,1.4,cldr
-SI,Slovenia,hu,Hungarian,0.44,cldr
-SK,Slovakia,sk,Slovak,90.0,cldr
-SK,Slovakia,cs,Czech,47.0,cldr
-SK,Slovakia,en,English,40.0,eurobarometer_540_alllang
-SK,Slovakia,de,German,21.0,eurobarometer_540_alllang
-SK,Slovakia,ru,Russian,15.0,eurobarometer_540_alllang
-SK,Slovakia,hu,Hungarian,11.0,cldr
-SK,Slovakia,it,Italian,2.0,eurobarometer_540_alllang
-SK,Slovakia,es,Spanish,2.0,eurobarometer_540_alllang
-SK,Slovakia,fr,French,2.0,eurobarometer_540_alllang
-SK,Slovakia,uk,Ukrainian,1.9,cldr
-SK,Slovakia,pl,Polish,0.93,cldr
-SL,Sierra Leone,kri,Krio,95.0,cldr
-SL,Sierra Leone,en,English,35.0,cldr
-SL,Sierra Leone,men,Mende,27.0,cldr
-SL,Sierra Leone,tem,Timne,26.0,cldr
-SL,Sierra Leone,sus,Susu,3.0,cldr
-SM,San Marino,it,Italian,89.0,cldr
-SM,San Marino,eo,Esperanto,0.85,cldr
-SN,Senegal,wo,Wolof,70.0,cldr
-SN,Senegal,fr,French,26.0,cldr
-SN,Senegal,ff,Fula,21.0,cldr
-SN,Senegal,srr,Serer,11.0,cldr
-SN,Senegal,dyo,Jola-Fonyi,2.6,cldr
-SN,Senegal,sav,sav,1.5,cldr
-SN,Senegal,mfv,mfv,0.77,cldr
-SN,Senegal,bjt,bjt,0.61,cldr
-SN,Senegal,snf,snf,0.24,cldr
-SN,Senegal,knf,knf,0.21,cldr
-SN,Senegal,bsc,bsc,0.097,cldr
-SN,Senegal,mey,mey,0.038,cldr
-SN,Senegal,tnr,tnr,0.018,cldr
-SO,Somalia,so,Somali,78.0,cldr
-SO,Somalia,ar,Arabic,34.0,cldr
-SO,Somalia,sw,Swahili,2.0,cldr
-SO,Somalia,om,Oromo,0.42,cldr
-SR,Suriname,nl,Dutch,90.0,cldr
-SR,Suriname,srn,Sranan Tongo,68.0,cldr
-SR,Suriname,zh,Chinese,1.1,cldr
-SR,Suriname,hnj,Hmong Njua,0.36,cldr
-SS,South Sudan,en,English,27.0,cldr
-SS,South Sudan,ar,Arabic,27.0,cldr
-SS,South Sudan,nus,Nuer,5.6,cldr
-ST,São Tomé & Príncipe,pt,Portuguese,85.0,cldr
-ST,São Tomé & Príncipe,fr,French,20.0,cldr
-SV,El Salvador,es,Spanish,89.0,cldr
-SV,El Salvador,ccr,ccr,0.056,cldr
-SV,El Salvador,ppl,ppl,0.041,cldr
-SV,El Salvador,len,len,0.02,cldr
-SX,Sint Maarten,en,English,68.0,cldr
-SX,Sint Maarten,es,Spanish,11.0,cldr
-SX,Sint Maarten,vic,vic,6.7,cldr
-SX,Sint Maarten,nl,Dutch,3.4,cldr
-SY,Syria,apc,apc,85.0,cldr
-SY,Syria,ar,Arabic,80.0,cldr
-SY,Syria,ku,Kurmanji,8.0,cldr
-SY,Syria,fr,French,5.9,cldr
-SY,Syria,hy,Armenian,1.8,cldr
-SY,Syria,syr,Syriac,0.084,cldr
-SZ,Eswatini,en,English,80.0,cldr
-SZ,Eswatini,ss,Swati,58.0,cldr
-SZ,Eswatini,zu,Zulu,6.8,cldr
-SZ,Eswatini,ts,Tsonga,1.7,cldr
-TC,Turks & Caicos Islands,en,English,98.0,cldr
-TD,Chad,ar,Arabic,17.0,cldr
-TD,Chad,fr,French,13.0,cldr
-TG,Togo,fr,French,41.0,cldr
-TG,Togo,ee,Ewe,17.0,cldr
-TG,Togo,ife,ife,1.3,cldr
-TG,Togo,blo,Anii,0.15,cldr
-TH,Thailand,th,Thai,80.0,cldr
-TH,Thailand,tts,tts,24.0,cldr
-TH,Thailand,en,English,15.0,l2_override
-TH,Thailand,nod,nod,9.6,cldr
-TH,Thailand,sou,sou,8.0,cldr
-TH,Thailand,mfa,mfa,5.0,cldr
-TH,Thailand,zh,Chinese,1.8,cldr
-TH,Thailand,kxm,kxm,1.7,cldr
-TH,Thailand,kdt,kdt,0.48,cldr
-TH,Thailand,mnw,mnw,0.17,cldr
-TH,Thailand,hnj,Hmong Njua,0.098,cldr
-TH,Thailand,shn,Shan,0.096,cldr
-TH,Thailand,mww,mww,0.047,cldr
-TH,Thailand,lwl,lwl,0.01,cldr
-TH,Thailand,lcp,lcp,0.01,cldr
-TJ,Tajikistan,tg,Tajik,100.0,cldr
-TJ,Tajikistan,ru,Russian,12.0,cldr
-TJ,Tajikistan,fa,Persian,0.78,cldr
-TJ,Tajikistan,ar,Arabic,0.0096,cldr
-TL,Timor-Leste,tet,Tetum,59.0,cldr
-TL,Timor-Leste,pt,Portuguese,59.0,cldr
-TM,Turkmenistan,tk,Turkmen,70.0,cldr
-TM,Turkmenistan,ru,Russian,12.0,cldr
-TM,Turkmenistan,uz,Uzbek,9.0,cldr
-TM,Turkmenistan,ku,Kurmanji,0.4,cldr
-TM,Turkmenistan,kaa,Kara-Kalpak,0.1,cldr
-TN,Tunisia,ar,Arabic,90.0,cldr
-TN,Tunisia,aeb,Tunisian Arabic,90.0,cldr
-TN,Tunisia,fr,French,53.0,cldr
-TO,Tonga,to,Tongan,95.0,cldr
-TO,Tonga,en,English,28.0,cldr
-TR,Türkiye,tr,Turkish,93.0,cldr
-TR,Türkiye,en,English,17.0,l2_override
-TR,Türkiye,ku,Kurmanji,5.5,cldr
-TR,Türkiye,apc,apc,5.2,cldr
-TR,Türkiye,zza,Zaza,1.4,cldr
-TR,Türkiye,kbd,Kabardian,0.77,cldr
-TR,Türkiye,az,Azerbaijani,0.74,cldr
-TR,Türkiye,ar,Arabic,0.56,cldr
-TR,Türkiye,bgx,bgx,0.46,cldr
-TR,Türkiye,bg,Bulgarian,0.42,cldr
-TR,Türkiye,ady,Adyghe,0.39,cldr
-TR,Türkiye,kiu,Kirmanjki,0.19,cldr
-TR,Türkiye,kaa,Kara-Kalpak,0.1,cldr
-TR,Türkiye,ka,Georgian,0.056,cldr
-TR,Türkiye,hy,Armenian,0.056,cldr
-TR,Türkiye,sr,Serbian,0.028,cldr
-TR,Türkiye,lzz,Laz,0.025,cldr
-TR,Türkiye,sq,Albanian,0.021,cldr
-TR,Türkiye,abq,abq,0.015,cldr
-TR,Türkiye,pnt,Pontic,0.0061,cldr
-TR,Türkiye,el,Greek,0.0048,cldr
-TR,Türkiye,ab,Abkhazian,0.0048,cldr
-TR,Türkiye,tru,Turoyo,0.0036,cldr
-TR,Türkiye,uz,Uzbek,0.0024,cldr
-TR,Türkiye,ky,Kyrgyz,0.0014,cldr
-TR,Türkiye,kk,Kazakh,0.0007,cldr
-TT,Trinidad & Tobago,en,English,88.0,cldr
-TT,Trinidad & Tobago,es,Spanish,0.29,cldr
-TV,Tuvalu,tvl,Tuvalu,85.0,cldr
-TV,Tuvalu,en,English,9.1,cldr
-TZ,Tanzania,sw,Swahili,90.0,cldr
-TZ,Tanzania,en,English,69.0,cldr
-TZ,Tanzania,suk,Sukuma,8.7,cldr
-TZ,Tanzania,nym,Nyamwezi,3.3,cldr
-TZ,Tanzania,kde,Makonde,2.5,cldr
-TZ,Tanzania,ksb,Shambala,1.7,cldr
-TZ,Tanzania,bez,Bena,1.7,cldr
-TZ,Tanzania,mas,Masai,1.5,cldr
-TZ,Tanzania,mgy,mgy,1.4,cldr
-TZ,Tanzania,asa,Asu,1.2,cldr
-TZ,Tanzania,lag,Langi,0.87,cldr
-TZ,Tanzania,jmc,Machame,0.74,cldr
-TZ,Tanzania,rof,Rombo,0.74,cldr
-TZ,Tanzania,vun,Vunjo,0.74,cldr
-TZ,Tanzania,rwk,Rwa,0.22,cldr
-TZ,Tanzania,sbp,Sangu,0.2,cldr
-UA,Ukraine,uk,Ukrainian,65.0,cldr
-UA,Ukraine,ru,Russian,46.0,cldr
-UA,Ukraine,en,English,10.0,l2_override
-UA,Ukraine,pl,Polish,2.4,cldr
-UA,Ukraine,yi,Yiddish,1.3,cldr
-UA,Ukraine,rue,Rusyn,1.2,cldr
-UA,Ukraine,be,Belarusian,0.83,cldr
-UA,Ukraine,crh,Crimean Tatar,0.56,cldr
-UA,Ukraine,ro,Romanian,0.52,cldr
-UA,Ukraine,bg,Bulgarian,0.49,cldr
-UA,Ukraine,tr,Turkish,0.42,cldr
-UA,Ukraine,hu,Hungarian,0.37,cldr
-UA,Ukraine,el,Greek,0.02,cldr
-UG,Uganda,sw,Swahili,75.0,cldr
-UG,Uganda,lg,Ganda,13.0,cldr
-UG,Uganda,nyn,Nyankole,6.3,cldr
-UG,Uganda,cgg,Chiga,5.4,cldr
-UG,Uganda,xog,Soga,5.3,cldr
-UG,Uganda,en,English,3.9,cldr
-UG,Uganda,teo,Teso,3.9,cldr
-UG,Uganda,laj,laj,3.8,cldr
-UG,Uganda,ach,Acoli,3.7,cldr
-UG,Uganda,myx,myx,2.9,cldr
-UG,Uganda,rw,Kinyarwanda,2.1,cldr
-UG,Uganda,ttj,ttj,1.9,cldr
-UG,Uganda,hi,Hindi,0.0045,cldr
-US,United States,en,English,96.0,cldr
-US,United States,es,Spanish,9.6,cldr
-US,United States,zh,Chinese,0.69,cldr
-US,United States,fr,French,0.56,cldr
-US,United States,de,German,0.47,cldr
-US,United States,fil,Filipino,0.42,cldr
-US,United States,it,Italian,0.34,cldr
-US,United States,vi,Vietnamese,0.34,cldr
-US,United States,ko,Korean,0.3,cldr
-US,United States,ru,Russian,0.24,cldr
-US,United States,mww,mww,0.068,cldr
-US,United States,nv,Navajo,0.05,cldr
-US,United States,yi,Yiddish,0.049,cldr
-US,United States,pdc,Pennsylvania German,0.039,cldr
-US,United States,hnj,Hmong Njua,0.035,cldr
-US,United States,haw,Hawaiian,0.0089,cldr
-US,United States,frc,Cajun French,0.0084,cldr
-US,United States,chr,Cherokee,0.0077,cldr
-US,United States,esu,Central Yupik,0.0063,cldr
-US,United States,dak,Dakota,0.0059,cldr
-US,United States,cho,Choctaw,0.0033,cldr
-US,United States,lkt,Lakota,0.0024,cldr
-US,United States,ik,Inupiaq,0.0023,cldr
-US,United States,mus,Muscogee,0.0012,cldr
-US,United States,oka,Okanagan,0.0001,cldr
-UY,Uruguay,es,Spanish,88.0,cldr
-UZ,Uzbekistan,uz,Uzbek,85.0,cldr
-UZ,Uzbekistan,ru,Russian,14.0,cldr
-UZ,Uzbekistan,kaa,Kara-Kalpak,2.1,cldr
-UZ,Uzbekistan,tr,Turkish,0.62,cldr
-VC,St. Vincent & Grenadines,en,English,96.0,cldr
-VE,Venezuela,es,Spanish,82.0,cldr
-VE,Venezuela,yrl,Nheengatu,0.0064,cldr
-VG,British Virgin Islands,en,English,98.0,cldr
-VI,U.S. Virgin Islands,en,English,75.0,cldr
-VN,Vietnam,vi,Vietnamese,86.0,cldr
-VN,Vietnam,en,English,8.0,l2_override
-VN,Vietnam,mww,mww,1.4,cldr
-VN,Vietnam,zh,Chinese,1.1,cldr
-VN,Vietnam,blt,Tai Dam,0.69,cldr
-VN,Vietnam,hnj,Hmong Njua,0.17,cldr
-VN,Vietnam,cjm,cjm,0.089,cldr
-VU,Vanuatu,bi,Bislama,90.0,cldr
-VU,Vanuatu,en,English,83.0,cldr
-VU,Vanuatu,fr,French,31.0,cldr
-WS,Samoa,sm,Samoan,100.0,cldr
-WS,Samoa,en,English,2.1,cldr
-XK,Kosovo,sq,Albanian,92.0,cldr
-XK,Kosovo,aln,Gheg Albanian,74.0,cldr
-XK,Kosovo,sr,Serbian,5.0,cldr
-YE,Yemen,ar,Arabic,74.0,cldr
-YE,Yemen,en,English,9.0,cldr
-ZA,South Africa,en,English,31.0,cldr
-ZA,South Africa,zu,Zulu,24.0,cldr
-ZA,South Africa,xh,Xhosa,18.0,cldr
-ZA,South Africa,af,Afrikaans,13.0,cldr
-ZA,South Africa,nso,Northern Sotho,9.4,cldr
-ZA,South Africa,tn,Tswana,8.2,cldr
-ZA,South Africa,st,Southern Sotho,7.9,cldr
-ZA,South Africa,ts,Tsonga,4.4,cldr
-ZA,South Africa,ss,Swati,2.7,cldr
-ZA,South Africa,ve,Venda,2.3,cldr
-ZA,South Africa,hi,Hindi,2.0,cldr
-ZA,South Africa,nr,South Ndebele,1.6,cldr
-ZA,South Africa,sw,Swahili,0.0017,cldr
-ZM,Zambia,bem,Bemba,34.0,cldr
-ZM,Zambia,ny,Nyanja,19.0,cldr
-ZM,Zambia,en,English,16.0,cldr
-ZM,Zambia,toi,toi,11.0,cldr
-ZM,Zambia,loz,Lozi,5.5,cldr
-ZM,Zambia,nse,nse,3.0,cldr
-ZM,Zambia,leb,leb,2.8,cldr
-ZM,Zambia,tum,Tumbuka,2.6,cldr
-ZM,Zambia,lun,Lunda,1.9,cldr
-ZM,Zambia,kqn,kqn,1.9,cldr
-ZM,Zambia,lue,lue,1.5,cldr
-ZW,Zimbabwe,sn,Shona,81.0,cldr
-ZW,Zimbabwe,en,English,42.0,cldr
-ZW,Zimbabwe,nd,North Ndebele,12.0,cldr
-ZW,Zimbabwe,mxc,mxc,6.5,cldr
-ZW,Zimbabwe,ndc,ndc,6.1,cldr
-ZW,Zimbabwe,kck,kck,5.3,cldr
-ZW,Zimbabwe,ny,Nyanja,1.9,cldr
-ZW,Zimbabwe,ve,Venda,0.64,cldr
-ZW,Zimbabwe,tn,Tswana,0.22,cldr
+iso2,country,lang,language_name,pct_speakers,source,definition
+AD,Andorra,ca,Catalan,51.0,cldr,cldr_l1_base
+AD,Andorra,es,Spanish,43.0,cldr,cldr_l1_base
+AD,Andorra,fr,French,6.8,cldr,cldr_l1_base
+AE,United Arab Emirates,ar,Arabic,78.0,cldr,cldr_l1_base
+AE,United Arab Emirates,en,English,50.0,cldr,cldr_l1_base
+AE,United Arab Emirates,ml,Malayalam,7.0,cldr,cldr_l1_base
+AE,United Arab Emirates,ps,Pashto,2.9,cldr,cldr_l1_base
+AE,United Arab Emirates,bal,Baluchi,2.3,cldr,cldr_l1_base
+AE,United Arab Emirates,fa,Persian,1.9,cldr,cldr_l1_base
+AF,Afghanistan,fa,Persian,50.0,cldr,cldr_l1_base
+AF,Afghanistan,ps,Pashto,43.0,cldr,cldr_l1_base
+AF,Afghanistan,haz,haz,5.9,cldr,cldr_l1_base
+AF,Afghanistan,uz,Uzbek,4.7,cldr,cldr_l1_base
+AF,Afghanistan,tk,Turkmen,1.7,cldr,cldr_l1_base
+AF,Afghanistan,prd,prd,1.2,cldr,cldr_l1_base
+AF,Afghanistan,bgn,Western Balochi,0.63,cldr,cldr_l1_base
+AF,Afghanistan,kaa,Kara-Kalpak,0.0084,cldr,cldr_l1_base
+AF,Afghanistan,ug,Uyghur,0.0075,cldr,cldr_l1_base
+AF,Afghanistan,kk,Kazakh,0.005,cldr,cldr_l1_base
+AG,Antigua & Barbuda,en,English,86.0,cldr,cldr_l1_base
+AG,Antigua & Barbuda,pt,Portuguese,1.6,cldr,cldr_l1_base
+AL,Albania,sq,Albanian,100.0,cldr,cldr_l1_base
+AL,Albania,el,Greek,1.9,cldr,cldr_l1_base
+AL,Albania,mk,Macedonian,0.47,cldr,cldr_l1_base
+AM,Armenia,hy,Armenian,99.0,cldr,cldr_l1_base
+AM,Armenia,ru,Russian,65.0,cldr,cldr_l1_base
+AM,Armenia,ku,Kurdish,3.3,cldr,cldr_l1_base
+AO,Angola,pt,Portuguese,67.0,cldr,cldr_l1_base
+AO,Angola,umb,Umbundu,29.0,cldr,cldr_l1_base
+AO,Angola,kmb,Kimbundu,25.0,cldr,cldr_l1_base
+AO,Angola,ln,Lingala,0.67,cldr,cldr_l1_base
+AR,Argentina,es,Spanish,100.0,cldr,cldr_l1_base
+AR,Argentina,en,English,15.0,l2_override,override_l2_conversational
+AR,Argentina,cy,Welsh,0.066,cldr,cldr_l1_base
+AR,Argentina,gn,Guarani,0.047,cldr,cldr_l1_base
+AS,American Samoa,sm,Samoan,99.0,cldr,cldr_l1_base
+AS,American Samoa,en,English,97.0,cldr,cldr_l1_base
+AT,Austria,de,German,98.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AT,Austria,bar,Bavarian,95.0,cldr,cldr_l1_base
+AT,Austria,en,English,59.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AT,Austria,fr,French,11.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AT,Austria,it,Italian,9.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AT,Austria,es,Spanish,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AT,Austria,cs,Czech,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AT,Austria,hr,Croatian,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AT,Austria,pt,Portuguese,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AT,Austria,sl,Slovenian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AT,Austria,sk,Slovak,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AT,Austria,ru,Russian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AT,Austria,nl,Dutch,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AT,Austria,bg,Bulgarian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AT,Austria,el,Greek,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AT,Austria,hu,Hungarian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+AU,Australia,en,English,96.0,cldr,cldr_l1_base
+AU,Australia,zh,Mandarin Chinese,2.1,cldr,cldr_l1_base
+AU,Australia,it,Italian,1.9,cldr,cldr_l1_base
+AU,Australia,wbp,Warlpiri,0.0093,cldr,cldr_l1_base
+AU,Australia,hnj,Hmong Njua,0.0082,cldr,cldr_l1_base
+AW,Aruba,nl,Dutch,97.0,cldr,cldr_l1_base
+AW,Aruba,pap,Papiamento,61.0,cldr,cldr_l1_base
+AW,Aruba,en,English,2.4,cldr,cldr_l1_base
+AZ,Azerbaijan,az,Azerbaijani,89.0,cldr,cldr_l1_base
+AZ,Azerbaijan,tly,Talysh,9.8,cldr,cldr_l1_base
+AZ,Azerbaijan,ku,Kurdish,0.24,cldr,cldr_l1_base
+AZ,Azerbaijan,ttt,Muslim Tat,0.22,cldr,cldr_l1_base
+AZ,Azerbaijan,tkr,Tsakhur,0.16,cldr,cldr_l1_base
+BA,Bosnia & Herzegovina,bs,Bosnian,99.0,cldr,cldr_l1_base
+BA,Bosnia & Herzegovina,en,English,45.0,cldr,cldr_l1_base
+BA,Bosnia & Herzegovina,hr,Croatian,12.0,cldr,cldr_l1_base
+BA,Bosnia & Herzegovina,sr,Serbian,10.0,cldr,cldr_l1_base
+BB,Barbados,en,English,100.0,cldr,cldr_l1_base
+BD,Bangladesh,bn,Bengali,98.0,cldr,cldr_l1_base
+BD,Bangladesh,en,English,18.0,cldr,cldr_l1_base
+BD,Bangladesh,rkt,Rangpuri,6.5,cldr,cldr_l1_base
+BD,Bangladesh,syl,syl,5.0,cldr,cldr_l1_base
+BD,Bangladesh,rhg,Rohingya,0.53,cldr,cldr_l1_base
+BD,Bangladesh,ccp,Chakma,0.22,cldr,cldr_l1_base
+BD,Bangladesh,my,Burmese,0.21,cldr,cldr_l1_base
+BD,Bangladesh,grt,grt,0.073,cldr,cldr_l1_base
+BD,Bangladesh,mro,mro,0.018,cldr,cldr_l1_base
+BD,Bangladesh,mni,Manipuri,0.011,cldr,cldr_l1_base
+BE,Belgium,fr,French,83.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BE,Belgium,nl,Dutch,63.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BE,Belgium,en,English,61.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BE,Belgium,de,German,18.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BE,Belgium,vls,West Flemish,10.0,cldr,cldr_l1_base
+BE,Belgium,es,Spanish,10.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BE,Belgium,it,Italian,7.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BE,Belgium,wa,Walloon,5.8,cldr,cldr_l1_base
+BE,Belgium,ru,Russian,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BE,Belgium,pl,Polish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BE,Belgium,pt,Portuguese,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BE,Belgium,ro,Romanian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BE,Belgium,el,Greek,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BF,Burkina Faso,mos,Mossi,40.0,cldr,cldr_l1_base
+BF,Burkina Faso,dyu,Dyula,32.0,cldr,cldr_l1_base
+BF,Burkina Faso,fr,French,25.0,cldr,cldr_l1_base
+BG,Bulgaria,bg,Bulgarian,98.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BG,Bulgaria,en,English,30.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BG,Bulgaria,ru,Russian,14.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BG,Bulgaria,tr,Turkish,11.0,cldr,cldr_l1_base
+BG,Bulgaria,de,German,5.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BG,Bulgaria,es,Spanish,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BG,Bulgaria,fr,French,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BG,Bulgaria,it,Italian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BG,Bulgaria,ro,Romanian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BG,Bulgaria,nl,Dutch,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BG,Bulgaria,el,Greek,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+BH,Bahrain,ar,Arabic,87.0,cldr,cldr_l1_base
+BH,Bahrain,ml,Malayalam,3.3,cldr,cldr_l1_base
+BI,Burundi,rn,Rundi,63.0,cldr,cldr_l1_base
+BI,Burundi,fr,French,59.0,cldr,cldr_l1_base
+BI,Burundi,sw,Swahili,0.047,cldr,cldr_l1_base
+BI,Burundi,en,English,0.046,cldr,cldr_l1_base
+BJ,Benin,fr,French,34.0,cldr,cldr_l1_base
+BJ,Benin,fon,Fon,25.0,cldr,cldr_l1_base
+BJ,Benin,yo,Yoruba,6.7,cldr,cldr_l1_base
+BJ,Benin,blo,Anii,0.3,cldr,cldr_l1_base
+BM,Bermuda,en,English,92.0,cldr,cldr_l1_base
+BN,Brunei,ms,Malay,93.0,cldr,cldr_l1_base
+BN,Brunei,zh,Mandarin Chinese,11.0,cldr,cldr_l1_base
+BN,Brunei,en,English,1.6,cldr,cldr_l1_base
+BO,Bolivia,es,Spanish,61.0,cldr,cldr_l1_base
+BO,Bolivia,qu,Quechua,32.0,cldr,cldr_l1_base
+BO,Bolivia,ay,Aymara,20.0,cldr,cldr_l1_base
+BO,Bolivia,gn,Guarani,0.45,cldr,cldr_l1_base
+BO,Bolivia,aro,Araona,0.0009,cldr,cldr_l1_base
+BR,Brazil,pt,Portuguese,98.0,l2_override,override_l1_census
+BR,Brazil,en,English,5.0,l2_override,override_l2_conversational
+BR,Brazil,de,German,0.84,cldr,cldr_l1_base
+BR,Brazil,hrx,hrx,0.59,cldr,cldr_l1_base
+BR,Brazil,it,Italian,0.28,cldr,cldr_l1_base
+BR,Brazil,vec,Venetian,0.24,cldr,cldr_l1_base
+BR,Brazil,ja,Japanese,0.21,cldr,cldr_l1_base
+BR,Brazil,es,Spanish,0.036,cldr,cldr_l1_base
+BR,Brazil,kgp,Kaingang,0.024,cldr,cldr_l1_base
+BR,Brazil,ko,Korean,0.021,cldr,cldr_l1_base
+BR,Brazil,yrl,Nheengatu,0.01,cldr,cldr_l1_base
+BR,Brazil,gub,gub,0.0084,cldr,cldr_l1_base
+BR,Brazil,xav,xav,0.0045,cldr,cldr_l1_base
+BS,Bahamas,en,English,100.0,cldr,cldr_l1_base
+BT,Bhutan,dz,Dzongkha,47.0,cldr,cldr_l1_base
+BT,Bhutan,ne,Nepali,17.0,cldr,cldr_l1_base
+BT,Bhutan,tsj,tsj,15.0,cldr,cldr_l1_base
+BT,Bhutan,en,English,11.0,cldr,cldr_l1_base
+BT,Bhutan,lep,lep,3.9,cldr,cldr_l1_base
+BW,Botswana,en,English,81.0,cldr,cldr_l1_base
+BW,Botswana,tn,Tswana,62.0,cldr,cldr_l1_base
+BW,Botswana,af,Afrikaans,0.24,cldr,cldr_l1_base
+BY,Belarus,ru,Russian,71.0,cldr,cldr_l1_base
+BY,Belarus,be,Belarusian,26.0,cldr,cldr_l1_base
+BZ,Belize,en,English,77.0,cldr,cldr_l1_base
+BZ,Belize,es,Spanish,55.0,cldr,cldr_l1_base
+BZ,Belize,bzj,bzj,50.0,cldr,cldr_l1_base
+BZ,Belize,kek,Qʼeqchiʼ,6.5,cldr,cldr_l1_base
+BZ,Belize,mop,mop,4.0,cldr,cldr_l1_base
+BZ,Belize,cab,cab,1.9,cldr,cldr_l1_base
+CA,Canada,en,English,87.0,cldr,cldr_l1_base
+CA,Canada,fr,French,29.0,cldr,cldr_l1_base
+CA,Canada,es,Spanish,3.2,cldr,cldr_l1_base
+CA,Canada,zh,Mandarin Chinese,2.7,cldr,cldr_l1_base
+CA,Canada,pa,Punjabi,2.6,cldr,cldr_l1_base
+CA,Canada,ar,Arabic,2.3,cldr,cldr_l1_base
+CA,Canada,hi,Hindi,2.1,cldr,cldr_l1_base
+CA,Canada,yue,Cantonese,2.0,cldr,cldr_l1_base
+CA,Canada,fil,Filipino,2.0,cldr,cldr_l1_base
+CA,Canada,it,Italian,1.5,cldr,cldr_l1_base
+CA,Canada,de,German,1.2,cldr,cldr_l1_base
+CA,Canada,ur,Urdu,1.1,cldr,cldr_l1_base
+CA,Canada,pt,Portuguese,0.93,cldr,cldr_l1_base
+CA,Canada,ru,Russian,0.85,cldr,cldr_l1_base
+CA,Canada,ta,Tamil,0.65,cldr,cldr_l1_base
+CA,Canada,vi,Vietnamese,0.64,cldr,cldr_l1_base
+CA,Canada,fa,Persian,0.61,cldr,cldr_l1_base
+CA,Canada,gu,Gujarati,0.58,cldr,cldr_l1_base
+CA,Canada,ko,Korean,0.56,cldr,cldr_l1_base
+CA,Canada,pl,Polish,0.56,cldr,cldr_l1_base
+CA,Canada,el,Greek,0.4,cldr,cldr_l1_base
+CA,Canada,uk,Ukrainian,0.36,cldr,cldr_l1_base
+CA,Canada,bn,Bengali,0.33,cldr,cldr_l1_base
+CA,Canada,ro,Romanian,0.32,cldr,cldr_l1_base
+CA,Canada,nl,Dutch,0.3,cldr,cldr_l1_base
+CA,Canada,ja,Japanese,0.27,cldr,cldr_l1_base
+CA,Canada,sr,Serbian,0.23,cldr,cldr_l1_base
+CA,Canada,tr,Turkish,0.22,cldr,cldr_l1_base
+CA,Canada,hr,Croatian,0.2,cldr,cldr_l1_base
+CA,Canada,hu,Hungarian,0.18,cldr,cldr_l1_base
+CA,Canada,so,Somali,0.16,cldr,cldr_l1_base
+CA,Canada,iu,Inuktitut,0.11,cldr,cldr_l1_base
+CA,Canada,pdt,Plautdietsch,0.11,cldr,cldr_l1_base
+CA,Canada,oj,Ojibwa,0.072,cldr,cldr_l1_base
+CA,Canada,ojs,Oji-Cree,0.042,cldr,cldr_l1_base
+CA,Canada,crk,Plains Cree,0.033,cldr,cldr_l1_base
+CA,Canada,chp,Chipewyan,0.032,cldr,cldr_l1_base
+CA,Canada,moe,Innu-aimun,0.03,cldr,cldr_l1_base
+CA,Canada,mic,Mi'kmaw,0.024,cldr,cldr_l1_base
+CA,Canada,atj,Atikamekw,0.018,cldr,cldr_l1_base
+CA,Canada,bla,Siksiká,0.017,cldr,cldr_l1_base
+CA,Canada,crl,Northern East Cree,0.013,cldr,cldr_l1_base
+CA,Canada,cr,Cree,0.013,cldr,cldr_l1_base
+CA,Canada,war,Waray,0.012,cldr,cldr_l1_base
+CA,Canada,csw,Swampy Cree,0.012,cldr,cldr_l1_base
+CA,Canada,ojw,Western Ojibwa,0.0094,cldr,cldr_l1_base
+CA,Canada,den,Slave,0.006,cldr,cldr_l1_base
+CA,Canada,dgr,Dogrib,0.0055,cldr,cldr_l1_base
+CA,Canada,crg,Michif,0.0049,cldr,cldr_l1_base
+CA,Canada,moh,Mohawk,0.0041,cldr,cldr_l1_base
+CA,Canada,dak,Dakota,0.0039,cldr,cldr_l1_base
+CA,Canada,hur,Halkomelem,0.0036,cldr,cldr_l1_base
+CA,Canada,nsk,nsk,0.0027,cldr,cldr_l1_base
+CA,Canada,clc,Chilcotin,0.0022,cldr,cldr_l1_base
+CA,Canada,pqm,Maliseet-Passamaquoddy,0.0021,cldr,cldr_l1_base
+CA,Canada,kwk,Kwakʼwala,0.0021,cldr,cldr_l1_base
+CA,Canada,oka,Okanagan,0.0018,cldr,cldr_l1_base
+CA,Canada,lil,Lillooet,0.0015,cldr,cldr_l1_base
+CA,Canada,gwi,Gwichʼin,0.0008,cldr,cldr_l1_base
+CD,Congo - Kinshasa,fr,French,51.0,cldr,cldr_l1_base
+CD,Congo - Kinshasa,sw,Swahili,50.0,cldr,cldr_l1_base
+CD,Congo - Kinshasa,lua,Luba-Lulua,9.6,cldr,cldr_l1_base
+CD,Congo - Kinshasa,ln,Lingala,3.1,cldr,cldr_l1_base
+CD,Congo - Kinshasa,lu,Luba-Katanga,2.3,cldr,cldr_l1_base
+CD,Congo - Kinshasa,kg,Kongo,1.5,cldr,cldr_l1_base
+CD,Congo - Kinshasa,lol,Mongo,0.61,cldr,cldr_l1_base
+CD,Congo - Kinshasa,rw,Kinyarwanda,0.38,cldr,cldr_l1_base
+CF,Central African Republic,sg,Sango,49.0,cldr,cldr_l1_base
+CF,Central African Republic,fr,French,29.0,cldr,cldr_l1_base
+CF,Central African Republic,ln,Lingala,0.24,cldr,cldr_l1_base
+CG,Congo - Brazzaville,fr,French,61.0,cldr,cldr_l1_base
+CG,Congo - Brazzaville,ln,Lingala,2.4,cldr,cldr_l1_base
+CH,Switzerland,de,German,76.0,cldr,cldr_l1_base
+CH,Switzerland,gsw,Swiss German,66.0,cldr,cldr_l1_base
+CH,Switzerland,en,English,45.0,l2_override,override_l2_conversational
+CH,Switzerland,fr,French,39.0,cldr,cldr_l1_base
+CH,Switzerland,it,Italian,15.0,cldr,cldr_l1_base
+CH,Switzerland,lmo,Lombard,4.1,cldr,cldr_l1_base
+CH,Switzerland,pt,Portuguese,3.4,cldr,cldr_l1_base
+CH,Switzerland,rm,Romansh,0.5,cldr,cldr_l1_base
+CH,Switzerland,rmo,rmo,0.29,cldr,cldr_l1_base
+CH,Switzerland,wae,Walser,0.11,cldr,cldr_l1_base
+CI,Côte d’Ivoire,fr,French,34.0,cldr,cldr_l1_base
+CI,Côte d’Ivoire,bci,bci,11.0,cldr,cldr_l1_base
+CI,Côte d’Ivoire,sef,sef,4.3,cldr,cldr_l1_base
+CI,Côte d’Ivoire,dnj,dnj,4.0,cldr,cldr_l1_base
+CI,Côte d’Ivoire,kfo,Koro,0.23,cldr,cldr_l1_base
+CL,Chile,es,Spanish,98.0,cldr,cldr_l1_base
+CL,Chile,en,English,9.5,cldr,cldr_l1_base
+CL,Chile,arn,Mapuche,1.5,cldr,cldr_l1_base
+CM,Cameroon,fr,French,68.0,cldr,cldr_l1_base
+CM,Cameroon,en,English,38.0,cldr,cldr_l1_base
+CM,Cameroon,bum,Bulu,4.6,cldr,cldr_l1_base
+CM,Cameroon,ff,Fula,3.6,cldr,cldr_l1_base
+CM,Cameroon,ewo,Ewondo,3.1,cldr,cldr_l1_base
+CM,Cameroon,ybb,Yemba,1.6,cldr,cldr_l1_base
+CM,Cameroon,nnh,Ngiemboon,1.4,cldr,cldr_l1_base
+CM,Cameroon,bbj,Ghomala,1.4,cldr,cldr_l1_base
+CM,Cameroon,bkm,Kom,1.3,cldr,cldr_l1_base
+CM,Cameroon,bax,Bamun,1.2,cldr,cldr_l1_base
+CM,Cameroon,bas,Basaa,1.2,cldr,cldr_l1_base
+CM,Cameroon,byv,Medumba,1.1,cldr,cldr_l1_base
+CM,Cameroon,mua,Mundang,1.0,cldr,cldr_l1_base
+CM,Cameroon,maf,Mafa,0.74,cldr,cldr_l1_base
+CM,Cameroon,bfd,Bafut,0.57,cldr,cldr_l1_base
+CM,Cameroon,kkj,Kako,0.54,cldr,cldr_l1_base
+CM,Cameroon,bss,Akoose,0.54,cldr,cldr_l1_base
+CM,Cameroon,dua,Duala,0.48,cldr,cldr_l1_base
+CM,Cameroon,mgo,Metaʼ,0.47,cldr,cldr_l1_base
+CM,Cameroon,ar,Arabic,0.39,cldr,cldr_l1_base
+CM,Cameroon,jgo,Ngomba,0.34,cldr,cldr_l1_base
+CM,Cameroon,ksf,Bafia,0.32,cldr,cldr_l1_base
+CM,Cameroon,ken,Kenyang,0.25,cldr,cldr_l1_base
+CM,Cameroon,ha,Hausa,0.14,cldr,cldr_l1_base
+CM,Cameroon,agq,Aghem,0.14,cldr,cldr_l1_base
+CM,Cameroon,nmg,Kwasio,0.029,cldr,cldr_l1_base
+CM,Cameroon,yav,Yangben,0.0074,cldr,cldr_l1_base
+CN,China,zh,Mandarin Chinese,90.0,cldr,cldr_l1_base
+CN,China,wuu,Wu Chinese,6.0,cldr,cldr_l1_base
+CN,China,yue,Cantonese,5.2,cldr,cldr_l1_base
+CN,China,hsn,Xiang Chinese,2.9,cldr,cldr_l1_base
+CN,China,hak,Hakka Chinese,2.3,cldr,cldr_l1_base
+CN,China,nan,Min Nan Chinese,1.9,cldr,cldr_l1_base
+CN,China,gan,Gan Chinese,1.7,cldr,cldr_l1_base
+CN,China,en,English,1.0,l2_override,override_l2_conversational
+CN,China,ii,Sichuan Yi,0.6,cldr,cldr_l1_base
+CN,China,ug,Uyghur,0.55,cldr,cldr_l1_base
+CN,China,za,Zhuang,0.31,cldr,cldr_l1_base
+CN,China,mn,Mongolian,0.26,cldr,cldr_l1_base
+CN,China,bo,Tibetan,0.2,cldr,cldr_l1_base
+CN,China,ko,Korean,0.15,cldr,cldr_l1_base
+CN,China,kk,Kazakh,0.085,cldr,cldr_l1_base
+CN,China,lis,lis,0.045,cldr,cldr_l1_base
+CN,China,ky,Kyrgyz,0.034,cldr,cldr_l1_base
+CN,China,nxq,nxq,0.024,cldr,cldr_l1_base
+CN,China,khb,khb,0.019,cldr,cldr_l1_base
+CN,China,tdd,tdd,0.019,cldr,cldr_l1_base
+CN,China,mww,mww,0.017,cldr,cldr_l1_base
+CN,China,lcp,lcp,0.0058,cldr,cldr_l1_base
+CN,China,hnj,Hmong Njua,0.004,cldr,cldr_l1_base
+CN,China,ru,Russian,0.001,cldr,cldr_l1_base
+CN,China,vi,Vietnamese,0.0005,cldr,cldr_l1_base
+CN,China,uz,Uzbek,0.0004,cldr,cldr_l1_base
+CO,Colombia,es,Spanish,93.0,cldr,cldr_l1_base
+CO,Colombia,en,English,5.0,l2_override,override_l2_conversational
+CO,Colombia,guc,Wayuu,0.27,cldr,cldr_l1_base
+CO,Colombia,yrl,Nheengatu,0.006,cldr,cldr_l1_base
+CR,Costa Rica,es,Spanish,95.0,cldr,cldr_l1_base
+CU,Cuba,es,Spanish,100.0,cldr,cldr_l1_base
+CV,Cape Verde,kea,Kabuverdianu,91.0,cldr,cldr_l1_base
+CV,Cape Verde,pt,Portuguese,76.0,cldr,cldr_l1_base
+CW,Curaçao,pap,Papiamento,81.0,cldr,cldr_l1_base
+CW,Curaçao,nl,Dutch,8.0,cldr,cldr_l1_base
+CW,Curaçao,es,Spanish,3.7,cldr,cldr_l1_base
+CY,Cyprus,el,Greek,95.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CY,Cyprus,en,English,80.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CY,Cyprus,tr,Turkish,23.0,cldr,cldr_l1_base
+CY,Cyprus,fr,French,9.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CY,Cyprus,de,German,7.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CY,Cyprus,ru,Russian,5.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CY,Cyprus,it,Italian,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CY,Cyprus,ro,Romanian,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CY,Cyprus,es,Spanish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CY,Cyprus,sk,Slovak,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CY,Cyprus,nl,Dutch,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CY,Cyprus,bg,Bulgarian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CY,Cyprus,hy,Armenian,0.21,cldr,cldr_l1_base
+CY,Cyprus,ar,Arabic,0.098,cldr,cldr_l1_base
+CY,Cyprus,ecy,ecy,0.0001,cldr,cldr_l1_base
+CZ,Czechia,cs,Czech,97.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CZ,Czechia,en,English,43.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CZ,Czechia,de,German,20.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CZ,Czechia,sk,Slovak,17.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CZ,Czechia,ru,Russian,15.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CZ,Czechia,fr,French,5.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CZ,Czechia,pl,Polish,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CZ,Czechia,es,Spanish,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CZ,Czechia,it,Italian,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CZ,Czechia,hr,Croatian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CZ,Czechia,hu,Hungarian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+CZ,Czechia,el,Greek,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DE,Germany,de,German,98.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DE,Germany,en,English,66.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DE,Germany,bar,Bavarian,17.0,cldr,cldr_l1_base
+DE,Germany,fr,French,16.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DE,Germany,nds,Low German,12.0,cldr,cldr_l1_base
+DE,Germany,es,Spanish,8.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DE,Germany,vmf,Main-Franconian,6.0,cldr,cldr_l1_base
+DE,Germany,it,Italian,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DE,Germany,ru,Russian,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DE,Germany,tr,Turkish,2.5,cldr,cldr_l1_base
+DE,Germany,gsw,Swiss German,2.3,cldr,cldr_l1_base
+DE,Germany,pl,Polish,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DE,Germany,swg,swg,1.0,cldr,cldr_l1_base
+DE,Germany,ro,Romanian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DE,Germany,nl,Dutch,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DE,Germany,da,Danish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DE,Germany,hr,Croatian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DE,Germany,el,Greek,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DE,Germany,ku,Kurdish,0.66,cldr,cldr_l1_base
+DE,Germany,ksh,Colognian,0.3,cldr,cldr_l1_base
+DE,Germany,hsb,Upper Sorbian,0.016,cldr,cldr_l1_base
+DE,Germany,frr,Northern Frisian,0.012,cldr,cldr_l1_base
+DE,Germany,dsb,Lower Sorbian,0.0083,cldr,cldr_l1_base
+DE,Germany,frs,Eastern Frisian,0.0024,cldr,cldr_l1_base
+DE,Germany,stq,Saterland Frisian,0.0012,cldr,cldr_l1_base
+DJ,Djibouti,fr,French,50.0,cldr,cldr_l1_base
+DJ,Djibouti,aa,Afar,42.0,cldr,cldr_l1_base
+DJ,Djibouti,so,Somali,41.0,cldr,cldr_l1_base
+DJ,Djibouti,ar,Arabic,7.3,cldr,cldr_l1_base
+DK,Denmark,da,Danish,97.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DK,Denmark,en,English,90.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DK,Denmark,de,German,50.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DK,Denmark,sv,Swedish,14.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DK,Denmark,fr,French,11.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DK,Denmark,es,Spanish,9.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DK,Denmark,pt,Portuguese,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DK,Denmark,it,Italian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DK,Denmark,nl,Dutch,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DK,Denmark,el,Greek,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+DK,Denmark,fo,Faroese,0.38,cldr,cldr_l1_base
+DK,Denmark,kl,Kalaallisut,0.12,cldr,cldr_l1_base
+DM,Dominica,en,English,94.0,cldr,cldr_l1_base
+DO,Dominican Republic,es,Spanish,78.0,cldr,cldr_l1_base
+DO,Dominican Republic,en,English,0.074,cldr,cldr_l1_base
+DZ,Algeria,arq,Algerian Arabic,83.0,cldr,cldr_l1_base
+DZ,Algeria,ar,Arabic,74.0,cldr,cldr_l1_base
+DZ,Algeria,fr,French,33.0,cldr,cldr_l1_base
+DZ,Algeria,mey,mey,11.0,cldr,cldr_l1_base
+DZ,Algeria,kab,Kabyle,7.8,cldr,cldr_l1_base
+DZ,Algeria,en,English,7.0,cldr,cldr_l1_base
+DZ,Algeria,mzb,mzb,0.36,cldr,cldr_l1_base
+DZ,Algeria,grr,grr,0.026,cldr,cldr_l1_base
+EC,Ecuador,es,Spanish,96.0,cldr,cldr_l1_base
+EC,Ecuador,qu,Quechua,17.0,cldr,cldr_l1_base
+EC,Ecuador,qug,Chimborazo Highland Quichua,5.7,cldr,cldr_l1_base
+EE,Estonia,et,Estonian,89.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+EE,Estonia,ru,Russian,74.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+EE,Estonia,en,English,59.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+EE,Estonia,fi,Finnish,19.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+EE,Estonia,de,German,14.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+EE,Estonia,vro,Võro,5.7,cldr,cldr_l1_base
+EE,Estonia,es,Spanish,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+EE,Estonia,sv,Swedish,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+EE,Estonia,fr,French,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+EE,Estonia,pl,Polish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+EE,Estonia,it,Italian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+EE,Estonia,lv,Latvian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+EE,Estonia,ie,Interlingue,0.0001,cldr,cldr_l1_base
+EG,Egypt,ar,Arabic,94.0,cldr,cldr_l1_base
+EG,Egypt,arz,Egyptian Arabic,64.0,cldr,cldr_l1_base
+EG,Egypt,en,English,10.0,l2_override,override_l2_conversational
+EG,Egypt,cop,Coptic,6.0,cldr,cldr_l1_base
+EG,Egypt,el,Greek,0.061,cldr,cldr_l1_base
+ER,Eritrea,ti,Tigrinya,60.0,cldr,cldr_l1_base
+ER,Eritrea,en,English,59.0,cldr,cldr_l1_base
+ER,Eritrea,tig,Tigre,18.0,cldr,cldr_l1_base
+ER,Eritrea,ar,Arabic,4.9,cldr,cldr_l1_base
+ER,Eritrea,ssy,Saho,3.6,cldr,cldr_l1_base
+ER,Eritrea,aa,Afar,3.6,cldr,cldr_l1_base
+ER,Eritrea,byn,Blin,1.3,cldr,cldr_l1_base
+ES,Spain,es,Spanish,97.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+ES,Spain,en,English,39.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+ES,Spain,ca,Catalan,17.0,cldr,cldr_l1_base
+ES,Spain,fr,French,13.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+ES,Spain,gl,Galician,7.0,cldr,cldr_l1_base
+ES,Spain,it,Italian,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+ES,Spain,pt,Portuguese,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+ES,Spain,de,German,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+ES,Spain,eu,Basque,2.0,cldr,cldr_l1_base
+ES,Spain,ast,Asturian,1.3,cldr,cldr_l1_base
+ES,Spain,ro,Romanian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+ES,Spain,ext,Extremaduran,0.49,cldr,cldr_l1_base
+ES,Spain,an,Aragonese,0.052,cldr,cldr_l1_base
+ES,Spain,oc,Occitan,0.01,cldr,cldr_l1_base
+ET,Ethiopia,am,Amharic,33.0,cldr,cldr_l1_base
+ET,Ethiopia,om,Oromo,32.0,cldr,cldr_l1_base
+ET,Ethiopia,en,English,10.0,l2_override,override_l2_conversational
+ET,Ethiopia,ti,Tigrinya,6.0,cldr,cldr_l1_base
+ET,Ethiopia,so,Somali,6.0,cldr,cldr_l1_base
+ET,Ethiopia,sid,Sidamo,3.5,cldr,cldr_l1_base
+ET,Ethiopia,wal,Wolaytta,1.8,cldr,cldr_l1_base
+ET,Ethiopia,aa,Afar,1.4,cldr,cldr_l1_base
+FI,Finland,fi,Finnish,98.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FI,Finland,en,English,82.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FI,Finland,sv,Swedish,52.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FI,Finland,de,German,19.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FI,Finland,es,Spanish,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FI,Finland,ru,Russian,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FI,Finland,fr,French,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FI,Finland,it,Italian,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FI,Finland,et,Estonian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FI,Finland,rmf,rmf,0.089,cldr,cldr_l1_base
+FI,Finland,se,Northern Sami,0.036,cldr,cldr_l1_base
+FI,Finland,sms,Skolt Sami,0.011,cldr,cldr_l1_base
+FI,Finland,smn,Inari Sami,0.011,cldr,cldr_l1_base
+FJ,Fiji,en,English,94.0,cldr,cldr_l1_base
+FJ,Fiji,hi,Hindi,44.0,cldr,cldr_l1_base
+FJ,Fiji,hif,Fiji Hindi,41.0,cldr,cldr_l1_base
+FJ,Fiji,fj,Fijian,39.0,cldr,cldr_l1_base
+FJ,Fiji,rtm,Rotuman,0.26,cldr,cldr_l1_base
+FM,Micronesia,en,English,57.0,cldr,cldr_l1_base
+FM,Micronesia,chk,Chuukese,30.0,cldr,cldr_l1_base
+FM,Micronesia,pon,Pohnpeian,23.0,cldr,cldr_l1_base
+FM,Micronesia,kos,Kosraean,8.0,cldr,cldr_l1_base
+FM,Micronesia,yap,Yapese,6.6,cldr,cldr_l1_base
+FM,Micronesia,uli,uli,3.0,cldr,cldr_l1_base
+FO,Faroe Islands,fo,Faroese,95.0,cldr,cldr_l1_base
+FR,France,fr,French,97.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FR,France,en,English,42.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FR,France,es,Spanish,14.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FR,France,de,German,6.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FR,France,it,Italian,5.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FR,France,oc,Occitan,3.0,cldr,cldr_l1_base
+FR,France,pt,Portuguese,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FR,France,pcd,Picard,1.1,cldr,cldr_l1_base
+FR,France,ru,Russian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+FR,France,gsw,Swiss German,0.91,cldr,cldr_l1_base
+FR,France,br,Breton,0.83,cldr,cldr_l1_base
+FR,France,co,Corsican,0.24,cldr,cldr_l1_base
+FR,France,hnj,Hmong Njua,0.19,cldr,cldr_l1_base
+FR,France,ca,Catalan,0.17,cldr,cldr_l1_base
+FR,France,eu,Basque,0.13,cldr,cldr_l1_base
+FR,France,frp,Arpitan,0.094,cldr,cldr_l1_base
+FR,France,mww,mww,0.015,cldr,cldr_l1_base
+FR,France,ia,Interlingua,0.0002,cldr,cldr_l1_base
+GA,Gabon,fr,French,63.0,cldr,cldr_l1_base
+GA,Gabon,puu,puu,9.0,cldr,cldr_l1_base
+GB,United Kingdom,en,English,98.0,cldr,cldr_l1_base
+GB,United Kingdom,fr,French,17.0,cldr,cldr_l1_base
+GB,United Kingdom,de,German,9.0,cldr,cldr_l1_base
+GB,United Kingdom,es,Spanish,8.0,cldr,cldr_l1_base
+GB,United Kingdom,pl,Polish,4.0,cldr,cldr_l1_base
+GB,United Kingdom,pa,Punjabi,3.6,cldr,cldr_l1_base
+GB,United Kingdom,ur,Urdu,3.5,cldr,cldr_l1_base
+GB,United Kingdom,ta,Tamil,3.2,cldr,cldr_l1_base
+GB,United Kingdom,gu,Gujarati,2.9,cldr,cldr_l1_base
+GB,United Kingdom,sco,Scots,2.5,cldr,cldr_l1_base
+GB,United Kingdom,cy,Welsh,1.3,cldr,cldr_l1_base
+GB,United Kingdom,ro,Romanian,0.8,cldr,cldr_l1_base
+GB,United Kingdom,bn,Bengali,0.4,cldr,cldr_l1_base
+GB,United Kingdom,ar,Arabic,0.3,cldr,cldr_l1_base
+GB,United Kingdom,zh,Mandarin Chinese,0.3,cldr,cldr_l1_base
+GB,United Kingdom,pt,Portuguese,0.2,cldr,cldr_l1_base
+GB,United Kingdom,lt,Lithuanian,0.2,cldr,cldr_l1_base
+GB,United Kingdom,it,Italian,0.2,cldr,cldr_l1_base
+GB,United Kingdom,so,Somali,0.2,cldr,cldr_l1_base
+GB,United Kingdom,tr,Turkish,0.2,cldr,cldr_l1_base
+GB,United Kingdom,ga,Irish,0.15,cldr,cldr_l1_base
+GB,United Kingdom,gd,Scottish Gaelic,0.11,cldr,cldr_l1_base
+GB,United Kingdom,kw,Cornish,0.0029,cldr,cldr_l1_base
+GB,United Kingdom,pi,Pali,0.0002,cldr,cldr_l1_base
+GD,Grenada,en,English,96.0,cldr,cldr_l1_base
+GE,Georgia,ka,Georgian,86.0,cldr,cldr_l1_base
+GE,Georgia,xmf,Mingrelian,11.0,cldr,cldr_l1_base
+GE,Georgia,ru,Russian,9.0,cldr,cldr_l1_base
+GE,Georgia,hy,Armenian,7.0,cldr,cldr_l1_base
+GE,Georgia,os,Ossetic,2.2,cldr,cldr_l1_base
+GE,Georgia,ab,Abkhazian,2.2,cldr,cldr_l1_base
+GE,Georgia,ku,Kurdish,0.89,cldr,cldr_l1_base
+GE,Georgia,lzz,Laz,0.002,cldr,cldr_l1_base
+GH,Ghana,ak,Akan,39.0,cldr,cldr_l1_base
+GH,Ghana,en,English,21.0,cldr,cldr_l1_base
+GH,Ghana,ee,Ewe,11.0,cldr,cldr_l1_base
+GH,Ghana,abr,abr,5.0,cldr,cldr_l1_base
+GH,Ghana,gur,Frafra,3.5,cldr,cldr_l1_base
+GH,Ghana,ada,Adangme,3.0,cldr,cldr_l1_base
+GH,Ghana,gaa,Ga,2.8,cldr,cldr_l1_base
+GH,Ghana,nzi,Nzima,1.0,cldr,cldr_l1_base
+GH,Ghana,ha,Hausa,0.86,cldr,cldr_l1_base
+GH,Ghana,saf,saf,0.012,cldr,cldr_l1_base
+GI,Gibraltar,en,English,80.0,cldr,cldr_l1_base
+GI,Gibraltar,es,Spanish,50.0,cldr,cldr_l1_base
+GL,Greenland,kl,Kalaallisut,84.0,cldr,cldr_l1_base
+GL,Greenland,da,Danish,14.0,cldr,cldr_l1_base
+GM,Gambia,en,English,40.0,cldr,cldr_l1_base
+GM,Gambia,man,Mandingo,29.0,cldr,cldr_l1_base
+GN,Guinea,fr,French,27.0,cldr,cldr_l1_base
+GN,Guinea,ff,Fula,26.0,cldr,cldr_l1_base
+GN,Guinea,sus,Susu,24.0,cldr,cldr_l1_base
+GN,Guinea,man,Mandingo,23.0,cldr,cldr_l1_base
+GN,Guinea,nqo,N’Ko,5.0,cldr,cldr_l1_base
+GN,Guinea,kpe,Kpelle,3.8,cldr,cldr_l1_base
+GQ,Equatorial Guinea,es,Spanish,87.0,cldr,cldr_l1_base
+GQ,Equatorial Guinea,fan,Fang,51.0,cldr,cldr_l1_base
+GQ,Equatorial Guinea,fr,French,29.0,cldr,cldr_l1_base
+GQ,Equatorial Guinea,bvb,bvb,7.9,cldr,cldr_l1_base
+GQ,Equatorial Guinea,pt,Portuguese,0.0001,cldr,cldr_l1_base
+GR,Greece,el,Greek,99.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+GR,Greece,en,English,52.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+GR,Greece,de,German,7.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+GR,Greece,fr,French,6.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+GR,Greece,pnt,Pontic,3.7,cldr,cldr_l1_base
+GR,Greece,it,Italian,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+GR,Greece,es,Spanish,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+GR,Greece,ru,Russian,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+GR,Greece,mk,Macedonian,1.6,cldr,cldr_l1_base
+GR,Greece,tr,Turkish,1.2,cldr,cldr_l1_base
+GR,Greece,ro,Romanian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+GR,Greece,sq,Albanian,0.096,cldr,cldr_l1_base
+GR,Greece,tsd,Tsakonian,0.0019,cldr,cldr_l1_base
+GT,Guatemala,es,Spanish,88.0,cldr,cldr_l1_base
+GT,Guatemala,kek,Qʼeqchiʼ,8.8,cldr,cldr_l1_base
+GT,Guatemala,cak,cak,8.8,cldr,cldr_l1_base
+GT,Guatemala,quc,Kʼicheʼ,8.6,cldr,cldr_l1_base
+GT,Guatemala,mam,mam,4.6,cldr,cldr_l1_base
+GT,Guatemala,en,English,3.1,cldr,cldr_l1_base
+GT,Guatemala,poh,poh,1.2,cldr,cldr_l1_base
+GT,Guatemala,kjb,kjb,1.2,cldr,cldr_l1_base
+GT,Guatemala,acr,acr,1.1,cldr,cldr_l1_base
+GT,Guatemala,ixl,ixl,0.89,cldr,cldr_l1_base
+GT,Guatemala,tzj,tzj,0.61,cldr,cldr_l1_base
+GT,Guatemala,knj,knj,0.58,cldr,cldr_l1_base
+GT,Guatemala,cac,cac,0.43,cldr,cldr_l1_base
+GT,Guatemala,jac,jac,0.31,cldr,cldr_l1_base
+GT,Guatemala,agu,agu,0.26,cldr,cldr_l1_base
+GT,Guatemala,caa,caa,0.13,cldr,cldr_l1_base
+GT,Guatemala,poc,poc,0.09,cldr,cldr_l1_base
+GT,Guatemala,quv,quv,0.054,cldr,cldr_l1_base
+GT,Guatemala,usp,usp,0.045,cldr,cldr_l1_base
+GT,Guatemala,qum,qum,0.036,cldr,cldr_l1_base
+GT,Guatemala,xin,xin,0.027,cldr,cldr_l1_base
+GT,Guatemala,ttc,ttc,0.027,cldr,cldr_l1_base
+GT,Guatemala,cab,cab,0.027,cldr,cldr_l1_base
+GT,Guatemala,mop,mop,0.018,cldr,cldr_l1_base
+GT,Guatemala,ckz,ckz,0.018,cldr,cldr_l1_base
+GT,Guatemala,itz,itz,0.0091,cldr,cldr_l1_base
+GU,Guam,en,English,91.0,cldr,cldr_l1_base
+GU,Guam,ch,Chamorro,22.0,cldr,cldr_l1_base
+GW,Guinea-Bissau,pt,Portuguese,100.0,cldr,cldr_l1_base
+GW,Guinea-Bissau,fr,French,15.0,cldr,cldr_l1_base
+GW,Guinea-Bissau,knf,knf,2.6,cldr,cldr_l1_base
+GY,Guyana,en,English,100.0,cldr,cldr_l1_base
+HK,Hong Kong SAR China,yue,Cantonese,90.0,cldr,cldr_l1_base
+HK,Hong Kong SAR China,zh,Mandarin Chinese,54.2,l2_override,override_l1_census
+HK,Hong Kong SAR China,en,English,51.0,cldr,cldr_l1_base
+HN,Honduras,es,Spanish,91.0,cldr,cldr_l1_base
+HN,Honduras,cab,cab,0.47,cldr,cldr_l1_base
+HN,Honduras,en,English,0.44,cldr,cldr_l1_base
+HR,Croatia,hr,Croatian,96.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HR,Croatia,en,English,45.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HR,Croatia,de,German,15.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HR,Croatia,it,Italian,8.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HR,Croatia,fr,French,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HR,Croatia,sl,Slovenian,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HR,Croatia,es,Spanish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HR,Croatia,sv,Swedish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HR,Croatia,ru,Russian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HR,Croatia,sk,Slovak,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HR,Croatia,da,Danish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HR,Croatia,et,Estonian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HR,Croatia,bg,Bulgarian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HR,Croatia,cs,Czech,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HR,Croatia,vec,Venetian,0.7,cldr,cldr_l1_base
+HT,Haiti,ht,Haitian Creole,81.0,cldr,cldr_l1_base
+HT,Haiti,fr,French,42.0,cldr,cldr_l1_base
+HU,Hungary,hu,Hungarian,99.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HU,Hungary,en,English,31.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HU,Hungary,de,German,13.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HU,Hungary,it,Italian,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HU,Hungary,es,Spanish,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HU,Hungary,ru,Russian,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HU,Hungary,fr,French,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+HU,Hungary,nl,Dutch,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+ID,Indonesia,id,Indonesian,94.0,l2_override,override_l1_census
+ID,Indonesia,jv,Javanese,34.0,cldr,cldr_l1_base
+ID,Indonesia,su,Sundanese,12.0,cldr,cldr_l1_base
+ID,Indonesia,en,English,10.0,l2_override,override_l2_conversational
+ID,Indonesia,mad,Madurese,6.3,cldr,cldr_l1_base
+ID,Indonesia,ms,Malay,3.4,cldr,cldr_l1_base
+ID,Indonesia,min,Minangkabau,3.0,cldr,cldr_l1_base
+ID,Indonesia,bew,Betawi,2.1,cldr,cldr_l1_base
+ID,Indonesia,ban,Balinese,1.8,cldr,cldr_l1_base
+ID,Indonesia,bug,Buginese,1.6,cldr,cldr_l1_base
+ID,Indonesia,bjn,Banjar,1.5,cldr,cldr_l1_base
+ID,Indonesia,ace,Acehnese,1.4,cldr,cldr_l1_base
+ID,Indonesia,sas,Sasak,0.97,cldr,cldr_l1_base
+ID,Indonesia,zh,Mandarin Chinese,0.92,cldr,cldr_l1_base
+ID,Indonesia,bbc,Batak Toba,0.92,cldr,cldr_l1_base
+ID,Indonesia,mak,Makasar,0.73,cldr,cldr_l1_base
+ID,Indonesia,ljp,ljp,0.69,cldr,cldr_l1_base
+ID,Indonesia,rej,Rejang,0.46,cldr,cldr_l1_base
+ID,Indonesia,gor,Gorontalo,0.41,cldr,cldr_l1_base
+ID,Indonesia,nij,nij,0.37,cldr,cldr_l1_base
+ID,Indonesia,kge,kge,0.32,cldr,cldr_l1_base
+ID,Indonesia,aoz,aoz,0.27,cldr,cldr_l1_base
+ID,Indonesia,kvr,kvr,0.14,cldr,cldr_l1_base
+ID,Indonesia,lbw,lbw,0.13,cldr,cldr_l1_base
+ID,Indonesia,gay,Gayo,0.12,cldr,cldr_l1_base
+ID,Indonesia,rob,rob,0.11,cldr,cldr_l1_base
+ID,Indonesia,sxn,sxn,0.092,cldr,cldr_l1_base
+ID,Indonesia,mdr,Mandar,0.092,cldr,cldr_l1_base
+ID,Indonesia,sly,Selayar,0.054,cldr,cldr_l1_base
+ID,Indonesia,mwv,Mentawai,0.024,cldr,cldr_l1_base
+IE,Ireland,en,English,97.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IE,Ireland,ga,Irish,21.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IE,Ireland,fr,French,13.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IE,Ireland,es,Spanish,7.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IE,Ireland,de,German,7.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IE,Ireland,pl,Polish,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IE,Ireland,it,Italian,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IE,Ireland,lt,Lithuanian,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IE,Ireland,pt,Portuguese,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IE,Ireland,ru,Russian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IE,Ireland,ro,Romanian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IE,Ireland,sk,Slovak,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IE,Ireland,nl,Dutch,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IE,Ireland,hu,Hungarian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IL,Israel,he,Hebrew,100.0,cldr,cldr_l1_base
+IL,Israel,en,English,80.0,l2_override,override_l2_conversational
+IL,Israel,ar,Arabic,20.0,cldr,cldr_l1_base
+IL,Israel,apc,Levantine Arabic,17.0,cldr,cldr_l1_base
+IL,Israel,ru,Russian,11.0,cldr,cldr_l1_base
+IL,Israel,ro,Romanian,3.7,cldr,cldr_l1_base
+IL,Israel,yi,Yiddish,3.0,cldr,cldr_l1_base
+IL,Israel,pl,Polish,1.5,cldr,cldr_l1_base
+IL,Israel,lad,Ladino,1.3,cldr,cldr_l1_base
+IL,Israel,hu,Hungarian,1.0,cldr,cldr_l1_base
+IL,Israel,am,Amharic,0.59,cldr,cldr_l1_base
+IL,Israel,ti,Tigrinya,0.11,cldr,cldr_l1_base
+IL,Israel,ml,Malayalam,0.085,cldr,cldr_l1_base
+IM,Isle of Man,en,English,100.0,cldr,cldr_l1_base
+IM,Isle of Man,gv,Manx,1.8,cldr,cldr_l1_base
+IN,India,hi,Hindi,41.0,cldr,cldr_l1_base
+IN,India,en,English,10.6,l2_override,override_l2_conversational
+IN,India,bn,Bengali,8.1,cldr,cldr_l1_base
+IN,India,te,Telugu,7.2,cldr,cldr_l1_base
+IN,India,mr,Marathi,7.0,cldr,cldr_l1_base
+IN,India,ta,Tamil,5.9,cldr,cldr_l1_base
+IN,India,ur,Urdu,5.0,cldr,cldr_l1_base
+IN,India,gu,Gujarati,4.5,cldr,cldr_l1_base
+IN,India,kn,Kannada,3.7,cldr,cldr_l1_base
+IN,India,or,Odia,3.2,cldr,cldr_l1_base
+IN,India,ml,Malayalam,3.2,cldr,cldr_l1_base
+IN,India,pa,Punjabi,2.8,cldr,cldr_l1_base
+IN,India,bho,Bhojpuri,2.3,cldr,cldr_l1_base
+IN,India,awa,Awadhi,1.9,cldr,cldr_l1_base
+IN,India,as,Assamese,1.3,cldr,cldr_l1_base
+IN,India,mwr,Marwari,1.2,cldr,cldr_l1_base
+IN,India,mai,Maithili,1.2,cldr,cldr_l1_base
+IN,India,mag,Magahi,1.2,cldr,cldr_l1_base
+IN,India,bgc,Haryanvi,1.2,cldr,cldr_l1_base
+IN,India,hne,Chhattisgarhi,1.1,cldr,cldr_l1_base
+IN,India,dcc,Deccan,0.99,cldr,cldr_l1_base
+IN,India,ne,Nepali,0.56,cldr,cldr_l1_base
+IN,India,bjj,Kanauji,0.56,cldr,cldr_l1_base
+IN,India,sat,Santali,0.55,cldr,cldr_l1_base
+IN,India,wtm,wtm,0.46,cldr,cldr_l1_base
+IN,India,rkt,Rangpuri,0.43,cldr,cldr_l1_base
+IN,India,ks,Kashmiri,0.41,cldr,cldr_l1_base
+IN,India,knn,knn,0.37,cldr,cldr_l1_base
+IN,India,kok,Konkani,0.32,cldr,cldr_l1_base
+IN,India,swv,swv,0.28,cldr,cldr_l1_base
+IN,India,gbm,gbm,0.27,cldr,cldr_l1_base
+IN,India,lmn,lmn,0.27,cldr,cldr_l1_base
+IN,India,sd,Sindhi,0.26,cldr,cldr_l1_base
+IN,India,gon,Gondi,0.24,cldr,cldr_l1_base
+IN,India,kfy,kfy,0.22,cldr,cldr_l1_base
+IN,India,doi,Dogri,0.2,cldr,cldr_l1_base
+IN,India,kru,Kurukh,0.19,cldr,cldr_l1_base
+IN,India,wbq,wbq,0.18,cldr,cldr_l1_base
+IN,India,sck,sck,0.18,cldr,cldr_l1_base
+IN,India,xnr,Kangri,0.16,cldr,cldr_l1_base
+IN,India,khn,khn,0.15,cldr,cldr_l1_base
+IN,India,wbr,wbr,0.15,cldr,cldr_l1_base
+IN,India,tcy,Tulu,0.15,cldr,cldr_l1_base
+IN,India,brx,Bodo,0.14,cldr,cldr_l1_base
+IN,India,noe,noe,0.13,cldr,cldr_l1_base
+IN,India,bhb,bhb,0.12,cldr,cldr_l1_base
+IN,India,mni,Manipuri,0.11,cldr,cldr_l1_base
+IN,India,raj,Rajasthani,0.1,cldr,cldr_l1_base
+IN,India,hoc,hoc,0.099,cldr,cldr_l1_base
+IN,India,mtr,mtr,0.097,cldr,cldr_l1_base
+IN,India,unr,unr,0.094,cldr,cldr_l1_base
+IN,India,bhi,bhi,0.092,cldr,cldr_l1_base
+IN,India,hoj,hoj,0.082,cldr,cldr_l1_base
+IN,India,kha,Khasi,0.08,cldr,cldr_l1_base
+IN,India,kfr,kfr,0.075,cldr,cldr_l1_base
+IN,India,grt,grt,0.053,cldr,cldr_l1_base
+IN,India,unx,unx,0.048,cldr,cldr_l1_base
+IN,India,bfy,bfy,0.037,cldr,cldr_l1_base
+IN,India,srx,srx,0.035,cldr,cldr_l1_base
+IN,India,saz,Sourashtra,0.029,cldr,cldr_l1_base
+IN,India,ccp,Chakma,0.028,cldr,cldr_l1_base
+IN,India,njo,Ao Naga,0.023,cldr,cldr_l1_base
+IN,India,bfq,Badaga,0.023,cldr,cldr_l1_base
+IN,India,wsg,wsg,0.021,cldr,cldr_l1_base
+IN,India,ria,ria,0.013,cldr,cldr_l1_base
+IN,India,bo,Tibetan,0.011,cldr,cldr_l1_base
+IN,India,bpy,Bishnupriya,0.0068,cldr,cldr_l1_base
+IN,India,bft,bft,0.0062,cldr,cldr_l1_base
+IN,India,bra,Braj,0.0041,cldr,cldr_l1_base
+IN,India,lep,lep,0.0035,cldr,cldr_l1_base
+IN,India,mrh,mrh,0.0034,cldr,cldr_l1_base
+IN,India,kxv,Kuvi,0.0029,cldr,cldr_l1_base
+IN,India,btv,btv,0.0026,cldr,cldr_l1_base
+IN,India,lif,lif,0.0026,cldr,cldr_l1_base
+IN,India,lah,Western Panjabi,0.0025,cldr,cldr_l1_base
+IN,India,sa,Sanskrit,0.0012,cldr,cldr_l1_base
+IN,India,kht,kht,0.0006,cldr,cldr_l1_base
+IN,India,dv,Divehi,0.0003,cldr,cldr_l1_base
+IN,India,dz,Dzongkha,0.0002,cldr,cldr_l1_base
+IQ,Iraq,ar,Arabic,68.0,cldr,cldr_l1_base
+IQ,Iraq,ckb,Central Kurdish,12.0,cldr,cldr_l1_base
+IQ,Iraq,ku,Kurdish,10.0,cldr,cldr_l1_base
+IQ,Iraq,en,English,10.0,l2_override,override_l2_conversational
+IQ,Iraq,az,Azerbaijani,1.8,cldr,cldr_l1_base
+IQ,Iraq,fa,Persian,0.87,cldr,cldr_l1_base
+IQ,Iraq,lrc,Northern Luri,0.61,cldr,cldr_l1_base
+IQ,Iraq,syr,Syriac,0.5,cldr,cldr_l1_base
+IR,Iran,fa,Persian,75.0,cldr,cldr_l1_base
+IR,Iran,az,Azerbaijani,24.0,cldr,cldr_l1_base
+IR,Iran,mzn,Mazanderani,5.0,cldr,cldr_l1_base
+IR,Iran,glk,Gilaki,4.6,cldr,cldr_l1_base
+IR,Iran,sdh,Southern Kurdish,4.5,cldr,cldr_l1_base
+IR,Iran,tk,Turkmen,2.8,cldr,cldr_l1_base
+IR,Iran,lrc,Northern Luri,2.1,cldr,cldr_l1_base
+IR,Iran,bal,Baluchi,2.0,cldr,cldr_l1_base
+IR,Iran,ar,Arabic,2.0,cldr,cldr_l1_base
+IR,Iran,rmt,rmt,1.9,cldr,cldr_l1_base
+IR,Iran,bqi,Bakhtiari,1.4,cldr,cldr_l1_base
+IR,Iran,luz,luz,1.2,cldr,cldr_l1_base
+IR,Iran,lki,lki,0.76,cldr,cldr_l1_base
+IR,Iran,kaa,Kara-Kalpak,0.67,cldr,cldr_l1_base
+IR,Iran,ckb,Central Kurdish,0.63,cldr,cldr_l1_base
+IR,Iran,ku,Kurdish,0.56,cldr,cldr_l1_base
+IR,Iran,bgn,Western Balochi,0.56,cldr,cldr_l1_base
+IR,Iran,prd,prd,0.5,cldr,cldr_l1_base
+IR,Iran,hy,Armenian,0.24,cldr,cldr_l1_base
+IR,Iran,ps,Pashto,0.16,cldr,cldr_l1_base
+IR,Iran,ka,Georgian,0.071,cldr,cldr_l1_base
+IR,Iran,gbz,Zoroastrian Dari,0.0091,cldr,cldr_l1_base
+IR,Iran,kk,Kazakh,0.0034,cldr,cldr_l1_base
+IS,Iceland,is,Icelandic,100.0,cldr,cldr_l1_base
+IS,Iceland,en,English,90.0,l2_override,override_l2_conversational
+IS,Iceland,da,Danish,0.62,cldr,cldr_l1_base
+IT,Italy,it,Italian,97.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IT,Italy,en,English,34.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IT,Italy,fr,French,10.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IT,Italy,es,Spanish,6.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IT,Italy,lmo,Lombard,5.7,cldr,cldr_l1_base
+IT,Italy,de,German,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IT,Italy,sc,Sardinian,1.7,cldr,cldr_l1_base
+IT,Italy,vec,Venetian,1.3,cldr,cldr_l1_base
+IT,Italy,pms,Piedmontese,1.1,cldr,cldr_l1_base
+IT,Italy,sl,Slovenian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IT,Italy,ro,Romanian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IT,Italy,ru,Russian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IT,Italy,hr,Croatian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IT,Italy,cs,Czech,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IT,Italy,el,Greek,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+IT,Italy,nap,Neapolitan,0.97,cldr,cldr_l1_base
+IT,Italy,lij,Ligurian,0.86,cldr,cldr_l1_base
+IT,Italy,scn,Sicilian,0.82,cldr,cldr_l1_base
+IT,Italy,sdc,Sassarese Sardinian,0.17,cldr,cldr_l1_base
+IT,Italy,fur,Friulian,0.06,cldr,cldr_l1_base
+IT,Italy,egl,Emilian,0.05,cldr,cldr_l1_base
+IT,Italy,lld,Ladin,0.048,cldr,cldr_l1_base
+IT,Italy,ca,Catalan,0.035,cldr,cldr_l1_base
+IT,Italy,mhn,mhn,0.0023,cldr,cldr_l1_base
+JM,Jamaica,en,English,98.0,cldr,cldr_l1_base
+JM,Jamaica,jam,Jamaican Creole English,95.0,cldr,cldr_l1_base
+JO,Jordan,ar,Arabic,100.0,cldr,cldr_l1_base
+JO,Jordan,apc,Levantine Arabic,66.0,cldr,cldr_l1_base
+JO,Jordan,en,English,45.0,cldr,cldr_l1_base
+JO,Jordan,ady,Adyghe,1.0,cldr,cldr_l1_base
+JP,Japan,ja,Japanese,95.0,cldr,cldr_l1_base
+JP,Japan,en,English,10.0,l2_override,override_l2_conversational
+JP,Japan,ryu,ryu,0.77,cldr,cldr_l1_base
+JP,Japan,ko,Korean,0.52,cldr,cldr_l1_base
+KE,Kenya,sw,Swahili,66.0,cldr,cldr_l1_base
+KE,Kenya,en,English,19.0,cldr,cldr_l1_base
+KE,Kenya,ki,Kikuyu,17.0,cldr,cldr_l1_base
+KE,Kenya,luy,Luyia,11.0,cldr,cldr_l1_base
+KE,Kenya,luo,Luo,9.8,cldr,cldr_l1_base
+KE,Kenya,kln,Kalenjin,7.6,cldr,cldr_l1_base
+KE,Kenya,kam,Kamba,7.6,cldr,cldr_l1_base
+KE,Kenya,guz,Gusii,4.9,cldr,cldr_l1_base
+KE,Kenya,mer,Meru,4.0,cldr,cldr_l1_base
+KE,Kenya,mas,Masai,1.6,cldr,cldr_l1_base
+KE,Kenya,ebu,Embu,1.5,cldr,cldr_l1_base
+KE,Kenya,so,Somali,1.3,cldr,cldr_l1_base
+KE,Kenya,dav,Taita,0.82,cldr,cldr_l1_base
+KE,Kenya,teo,Teso,0.74,cldr,cldr_l1_base
+KE,Kenya,pko,pko,0.69,cldr,cldr_l1_base
+KE,Kenya,om,Oromo,0.47,cldr,cldr_l1_base
+KE,Kenya,saq,Samburu,0.46,cldr,cldr_l1_base
+KE,Kenya,ar,Arabic,0.046,cldr,cldr_l1_base
+KE,Kenya,pa,Punjabi,0.017,cldr,cldr_l1_base
+KE,Kenya,gu,Gujarati,0.0086,cldr,cldr_l1_base
+KG,Kyrgyzstan,ky,Kyrgyz,48.0,cldr,cldr_l1_base
+KG,Kyrgyzstan,ru,Russian,36.0,cldr,cldr_l1_base
+KG,Kyrgyzstan,kaa,Kara-Kalpak,0.019,cldr,cldr_l1_base
+KH,Cambodia,km,Khmer,89.0,cldr,cldr_l1_base
+KH,Cambodia,cja,cja,1.6,cldr,cldr_l1_base
+KH,Cambodia,kdt,kdt,0.11,cldr,cldr_l1_base
+KI,Kiribati,en,English,100.0,cldr,cldr_l1_base
+KI,Kiribati,gil,Gilbertese,60.0,cldr,cldr_l1_base
+KM,Comoros,ar,Arabic,66.0,cldr,cldr_l1_base
+KM,Comoros,zdj,zdj,37.0,cldr,cldr_l1_base
+KM,Comoros,wni,wni,34.0,cldr,cldr_l1_base
+KM,Comoros,fr,French,26.0,cldr,cldr_l1_base
+KN,St. Kitts & Nevis,en,English,98.0,cldr,cldr_l1_base
+KP,North Korea,ko,Korean,88.0,cldr,cldr_l1_base
+KR,South Korea,ko,Korean,100.0,cldr,cldr_l1_base
+KR,South Korea,en,English,20.0,l2_override,override_l2_conversational
+KW,Kuwait,ar,Arabic,100.0,cldr,cldr_l1_base
+KY,Cayman Islands,en,English,98.0,cldr,cldr_l1_base
+KZ,Kazakhstan,ru,Russian,72.0,cldr,cldr_l1_base
+KZ,Kazakhstan,kk,Kazakh,64.0,cldr,cldr_l1_base
+KZ,Kazakhstan,en,English,15.0,cldr,cldr_l1_base
+KZ,Kazakhstan,de,German,6.4,cldr,cldr_l1_base
+KZ,Kazakhstan,ug,Uyghur,2.0,cldr,cldr_l1_base
+KZ,Kazakhstan,kaa,Kara-Kalpak,0.018,cldr,cldr_l1_base
+LA,Laos,lo,Lao,69.0,cldr,cldr_l1_base
+LA,Laos,kjg,kjg,5.8,cldr,cldr_l1_base
+LA,Laos,hnj,Hmong Njua,3.0,cldr,cldr_l1_base
+LA,Laos,mww,mww,2.3,cldr,cldr_l1_base
+LA,Laos,kdt,kdt,0.96,cldr,cldr_l1_base
+LB,Lebanon,apc,Levantine Arabic,100.0,cldr,cldr_l1_base
+LB,Lebanon,ar,Arabic,86.0,cldr,cldr_l1_base
+LB,Lebanon,en,English,40.0,cldr,cldr_l1_base
+LB,Lebanon,fr,French,38.0,cldr,cldr_l1_base
+LB,Lebanon,hy,Armenian,5.2,cldr,cldr_l1_base
+LB,Lebanon,ku,Kurdish,1.7,cldr,cldr_l1_base
+LC,St. Lucia,en,English,90.0,cldr,cldr_l1_base
+LI,Liechtenstein,de,German,100.0,cldr,cldr_l1_base
+LI,Liechtenstein,gsw,Swiss German,85.0,cldr,cldr_l1_base
+LI,Liechtenstein,wae,Walser,3.2,cldr,cldr_l1_base
+LK,Sri Lanka,si,Sinhala,68.0,cldr,cldr_l1_base
+LK,Sri Lanka,ta,Tamil,15.0,cldr,cldr_l1_base
+LK,Sri Lanka,en,English,10.0,cldr,cldr_l1_base
+LR,Liberia,en,English,83.0,cldr,cldr_l1_base
+LR,Liberia,lir,lir,74.0,cldr,cldr_l1_base
+LR,Liberia,kpe,Kpelle,20.0,cldr,cldr_l1_base
+LR,Liberia,bsq,bsq,14.0,cldr,cldr_l1_base
+LR,Liberia,kro,kro,10.0,cldr,cldr_l1_base
+LR,Liberia,grb,Grebo,9.9,cldr,cldr_l1_base
+LR,Liberia,dnj,dnj,7.9,cldr,cldr_l1_base
+LR,Liberia,mev,mev,7.2,cldr,cldr_l1_base
+LR,Liberia,kss,kss,4.3,cldr,cldr_l1_base
+LR,Liberia,vai,Vai,3.8,cldr,cldr_l1_base
+LR,Liberia,bza,bza,2.9,cldr,cldr_l1_base
+LR,Liberia,men,Mende,1.7,cldr,cldr_l1_base
+LS,Lesotho,st,Southern Sotho,98.0,cldr,cldr_l1_base
+LS,Lesotho,en,English,27.0,cldr,cldr_l1_base
+LS,Lesotho,zu,Zulu,14.0,cldr,cldr_l1_base
+LS,Lesotho,ss,Swati,2.4,cldr,cldr_l1_base
+LS,Lesotho,xh,Xhosa,0.99,cldr,cldr_l1_base
+LT,Lithuania,lt,Lithuanian,97.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LT,Lithuania,ru,Russian,66.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LT,Lithuania,en,English,45.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LT,Lithuania,pl,Polish,14.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LT,Lithuania,de,German,12.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LT,Lithuania,fr,French,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LT,Lithuania,it,Italian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LT,Lithuania,lv,Latvian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LT,Lithuania,es,Spanish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LU,Luxembourg,fr,French,94.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LU,Luxembourg,en,English,71.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LU,Luxembourg,lb,Luxembourgish,67.0,cldr,cldr_l1_base
+LU,Luxembourg,de,German,66.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LU,Luxembourg,pt,Portuguese,24.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LU,Luxembourg,es,Spanish,15.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LU,Luxembourg,it,Italian,10.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LU,Luxembourg,nl,Dutch,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LU,Luxembourg,pl,Polish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LU,Luxembourg,sv,Swedish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LU,Luxembourg,ro,Romanian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LU,Luxembourg,ru,Russian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LU,Luxembourg,da,Danish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LU,Luxembourg,el,Greek,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LV,Latvia,lv,Latvian,94.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LV,Latvia,ru,Russian,91.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LV,Latvia,en,English,55.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LV,Latvia,de,German,18.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LV,Latvia,ltg,Latgalian,8.9,cldr,cldr_l1_base
+LV,Latvia,lt,Lithuanian,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LV,Latvia,pl,Polish,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LV,Latvia,fr,French,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LV,Latvia,es,Spanish,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LV,Latvia,it,Italian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LV,Latvia,sv,Swedish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LV,Latvia,da,Danish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LV,Latvia,et,Estonian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LV,Latvia,bg,Bulgarian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+LY,Libya,ar,Arabic,74.0,cldr,cldr_l1_base
+MA,Morocco,ary,Moroccan Arabic,87.0,cldr,cldr_l1_base
+MA,Morocco,ar,Arabic,62.0,cldr,cldr_l1_base
+MA,Morocco,fr,French,36.0,cldr,cldr_l1_base
+MA,Morocco,zgh,Standard Moroccan Tamazight,22.0,cldr,cldr_l1_base
+MA,Morocco,en,English,14.0,cldr,cldr_l1_base
+MA,Morocco,tzm,Central Atlas Tamazight,9.8,cldr,cldr_l1_base
+MA,Morocco,shi,Tachelhit,8.7,cldr,cldr_l1_base
+MA,Morocco,rif,Riffian,4.9,cldr,cldr_l1_base
+MA,Morocco,mey,mey,0.82,cldr,cldr_l1_base
+MA,Morocco,es,Spanish,0.065,cldr,cldr_l1_base
+MC,Monaco,fr,French,97.0,cldr,cldr_l1_base
+MD,Moldova,ro,Romanian,63.0,cldr,cldr_l1_base
+MD,Moldova,uk,Ukrainian,14.0,cldr,cldr_l1_base
+MD,Moldova,bg,Bulgarian,9.4,cldr,cldr_l1_base
+MD,Moldova,gag,Gagauz,3.3,cldr,cldr_l1_base
+MD,Moldova,ru,Russian,3.0,cldr,cldr_l1_base
+ME,Montenegro,sr,Serbian,100.0,cldr,cldr_l1_base
+ME,Montenegro,sq,Albanian,7.9,cldr,cldr_l1_base
+MF,St. Martin,fr,French,84.0,cldr,cldr_l1_base
+MG,Madagascar,mg,Malagasy,90.0,cldr,cldr_l1_base
+MG,Madagascar,fr,French,27.0,cldr,cldr_l1_base
+MG,Madagascar,en,English,18.0,cldr,cldr_l1_base
+MH,Marshall Islands,en,English,93.0,cldr,cldr_l1_base
+MH,Marshall Islands,mh,Marshallese,73.0,cldr,cldr_l1_base
+MK,North Macedonia,mk,Macedonian,67.0,cldr,cldr_l1_base
+MK,North Macedonia,sq,Albanian,25.0,cldr,cldr_l1_base
+MK,North Macedonia,tr,Turkish,3.5,cldr,cldr_l1_base
+ML,Mali,bm,Bambara,46.0,cldr,cldr_l1_base
+ML,Mali,fr,French,17.0,cldr,cldr_l1_base
+ML,Mali,ffm,ffm,7.7,cldr,cldr_l1_base
+ML,Mali,snk,Soninke,5.9,cldr,cldr_l1_base
+ML,Mali,mwk,mwk,5.0,cldr,cldr_l1_base
+ML,Mali,ses,Koyraboro Senni,3.4,cldr,cldr_l1_base
+ML,Mali,tmh,Tamashek,2.1,cldr,cldr_l1_base
+ML,Mali,khq,Koyra Chiini,1.7,cldr,cldr_l1_base
+ML,Mali,dtm,dtm,1.1,cldr,cldr_l1_base
+ML,Mali,kao,kao,1.0,cldr,cldr_l1_base
+ML,Mali,ar,Arabic,0.9,cldr,cldr_l1_base
+ML,Mali,bmq,bmq,0.86,cldr,cldr_l1_base
+ML,Mali,bze,bze,0.85,cldr,cldr_l1_base
+MM,Myanmar (Burma),my,Burmese,64.0,cldr,cldr_l1_base
+MM,Myanmar (Burma),shn,Shan,6.4,cldr,cldr_l1_base
+MM,Myanmar (Burma),rhg,Rohingya,1.7,cldr,cldr_l1_base
+MM,Myanmar (Burma),kac,Kachin,1.7,cldr,cldr_l1_base
+MM,Myanmar (Burma),mnw,mnw,1.5,cldr,cldr_l1_base
+MM,Myanmar (Burma),mrh,mrh,0.036,cldr,cldr_l1_base
+MM,Myanmar (Burma),hnj,Hmong Njua,0.022,cldr,cldr_l1_base
+MM,Myanmar (Burma),stu,stu,0.017,cldr,cldr_l1_base
+MM,Myanmar (Burma),kht,kht,0.0074,cldr,cldr_l1_base
+MN,Mongolia,mn,Mongolian,93.0,cldr,cldr_l1_base
+MN,Mongolia,kk,Kazakh,7.2,cldr,cldr_l1_base
+MN,Mongolia,zh,Mandarin Chinese,1.4,cldr,cldr_l1_base
+MN,Mongolia,ru,Russian,0.12,cldr,cldr_l1_base
+MN,Mongolia,ug,Uyghur,0.03,cldr,cldr_l1_base
+MO,Macao SAR China,zh,Mandarin Chinese,98.0,cldr,cldr_l1_base
+MO,Macao SAR China,yue,Cantonese,86.0,cldr,cldr_l1_base
+MO,Macao SAR China,en,English,23.0,cldr,cldr_l1_base
+MO,Macao SAR China,nan,Min Nan Chinese,3.7,cldr,cldr_l1_base
+MO,Macao SAR China,fil,Filipino,3.1,cldr,cldr_l1_base
+MO,Macao SAR China,pt,Portuguese,2.3,cldr,cldr_l1_base
+MP,Northern Mariana Islands,en,English,97.0,cldr,cldr_l1_base
+MP,Northern Mariana Islands,ch,Chamorro,18.0,cldr,cldr_l1_base
+MR,Mauritania,mey,mey,87.0,cldr,cldr_l1_base
+MR,Mauritania,ar,Arabic,85.0,cldr,cldr_l1_base
+MR,Mauritania,fr,French,13.0,cldr,cldr_l1_base
+MR,Mauritania,ff,Fula,5.7,cldr,cldr_l1_base
+MR,Mauritania,wo,Wolof,0.23,cldr,cldr_l1_base
+MT,Malta,mt,Maltese,95.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+MT,Malta,en,English,91.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+MT,Malta,it,Italian,52.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+MT,Malta,fr,French,13.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+MT,Malta,es,Spanish,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+MT,Malta,de,German,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+MT,Malta,ro,Romanian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+MT,Malta,ru,Russian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+MT,Malta,el,Greek,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+MU,Mauritius,mfe,Morisyen,90.0,cldr,cldr_l1_base
+MU,Mauritius,fr,French,73.0,cldr,cldr_l1_base
+MU,Mauritius,en,English,72.0,cldr,cldr_l1_base
+MU,Mauritius,bho,Bhojpuri,8.6,cldr,cldr_l1_base
+MU,Mauritius,ur,Urdu,5.2,cldr,cldr_l1_base
+MU,Mauritius,ta,Tamil,2.5,cldr,cldr_l1_base
+MV,Maldives,dv,Divehi,98.0,cldr,cldr_l1_base
+MV,Maldives,en,English,75.0,cldr,cldr_l1_base
+MW,Malawi,ny,Nyanja,63.0,cldr,cldr_l1_base
+MW,Malawi,en,English,63.0,cldr,cldr_l1_base
+MW,Malawi,tum,Tumbuka,8.4,cldr,cldr_l1_base
+MW,Malawi,tog,Nyasa Tonga,0.98,cldr,cldr_l1_base
+MW,Malawi,zu,Zulu,0.33,cldr,cldr_l1_base
+MX,Mexico,es,Spanish,99.2,l2_override,override_l1_census
+MX,Mexico,en,English,12.9,l2_override,override_l2_conversational
+MX,Mexico,yua,Yucatec Maya,0.67,cldr,cldr_l1_base
+MX,Mexico,nhw,Eastern Huasteca Nahuatl,0.39,cldr,cldr_l1_base
+MX,Mexico,nhe,nhe,0.39,cldr,cldr_l1_base
+MX,Mexico,maz,maz,0.34,cldr,cldr_l1_base
+MX,Mexico,nch,nch,0.19,cldr,cldr_l1_base
+MX,Mexico,vec,Venetian,0.0019,cldr,cldr_l1_base
+MX,Mexico,sei,Seri,0.0007,cldr,cldr_l1_base
+MY,Malaysia,ms,Malay,75.0,cldr,cldr_l1_base
+MY,Malaysia,en,English,55.0,l2_override,override_l2_conversational
+MY,Malaysia,zh,Mandarin Chinese,17.0,cldr,cldr_l1_base
+MY,Malaysia,ta,Tamil,4.2,cldr,cldr_l1_base
+MY,Malaysia,iba,Iban,2.5,cldr,cldr_l1_base
+MY,Malaysia,zmi,zmi,1.2,cldr,cldr_l1_base
+MY,Malaysia,jv,Javanese,1.2,cldr,cldr_l1_base
+MY,Malaysia,dtp,Central Dusun,0.56,cldr,cldr_l1_base
+MY,Malaysia,ml,Malayalam,0.15,cldr,cldr_l1_base
+MY,Malaysia,bug,Buginese,0.079,cldr,cldr_l1_base
+MY,Malaysia,bjn,Banjar,0.014,cldr,cldr_l1_base
+MZ,Mozambique,pt,Portuguese,27.0,cldr,cldr_l1_base
+MZ,Mozambique,vmw,Makhuwa,13.0,cldr,cldr_l1_base
+MZ,Mozambique,ndc,ndc,9.9,cldr,cldr_l1_base
+MZ,Mozambique,ts,Tsonga,7.9,cldr,cldr_l1_base
+MZ,Mozambique,ngl,ngl,6.8,cldr,cldr_l1_base
+MZ,Mozambique,seh,Sena,4.6,cldr,cldr_l1_base
+MZ,Mozambique,mgh,Makhuwa-Meetto,4.5,cldr,cldr_l1_base
+MZ,Mozambique,rng,rng,3.4,cldr,cldr_l1_base
+MZ,Mozambique,ny,Nyanja,2.6,cldr,cldr_l1_base
+MZ,Mozambique,yao,Yao,2.4,cldr,cldr_l1_base
+MZ,Mozambique,sw,Swahili,0.028,cldr,cldr_l1_base
+MZ,Mozambique,zu,Zulu,0.0054,cldr,cldr_l1_base
+NA,Namibia,af,Afrikaans,75.0,cldr,cldr_l1_base
+NA,Namibia,kj,Kuanyama,35.0,cldr,cldr_l1_base
+NA,Namibia,ng,Ndonga,21.0,cldr,cldr_l1_base
+NA,Namibia,naq,Nama,11.0,cldr,cldr_l1_base
+NA,Namibia,hz,Herero,9.1,cldr,cldr_l1_base
+NA,Namibia,en,English,7.0,cldr,cldr_l1_base
+NA,Namibia,de,German,0.9,cldr,cldr_l1_base
+NA,Namibia,tn,Tswana,0.56,cldr,cldr_l1_base
+NC,New Caledonia,fr,French,99.0,cldr,cldr_l1_base
+NE,Niger,ha,Hausa,41.0,cldr,cldr_l1_base
+NE,Niger,dje,Zarma,17.0,cldr,cldr_l1_base
+NE,Niger,fr,French,13.0,cldr,cldr_l1_base
+NE,Niger,fuq,fuq,7.0,cldr,cldr_l1_base
+NE,Niger,tmh,Tamashek,6.0,cldr,cldr_l1_base
+NE,Niger,ar,Arabic,0.21,cldr,cldr_l1_base
+NE,Niger,twq,Tasawaq,0.03,cldr,cldr_l1_base
+NG,Nigeria,en,English,53.0,cldr,cldr_l1_base
+NG,Nigeria,pcm,Nigerian Pidgin,21.0,cldr,cldr_l1_base
+NG,Nigeria,yo,Yoruba,13.0,cldr,cldr_l1_base
+NG,Nigeria,ig,Igbo,13.0,cldr,cldr_l1_base
+NG,Nigeria,ha,Hausa,13.0,cldr,cldr_l1_base
+NG,Nigeria,fuv,Nigerian Fulfulde,6.7,cldr,cldr_l1_base
+NG,Nigeria,tiv,Tiv,1.6,cldr,cldr_l1_base
+NG,Nigeria,efi,Efik,1.4,cldr,cldr_l1_base
+NG,Nigeria,ibb,Ibibio,1.4,cldr,cldr_l1_base
+NG,Nigeria,bin,Bini,0.71,cldr,cldr_l1_base
+NG,Nigeria,kaj,Jju,0.21,cldr,cldr_l1_base
+NG,Nigeria,kcg,Tyap,0.093,cldr,cldr_l1_base
+NG,Nigeria,ar,Arabic,0.071,cldr,cldr_l1_base
+NG,Nigeria,cch,Atsam,0.021,cldr,cldr_l1_base
+NG,Nigeria,amo,amo,0.0087,cldr,cldr_l1_base
+NI,Nicaragua,es,Spanish,78.0,cldr,cldr_l1_base
+NL,Netherlands,nl,Dutch,98.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+NL,Netherlands,en,English,95.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+NL,Netherlands,de,German,61.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+NL,Netherlands,fr,French,27.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+NL,Netherlands,nds,Low German,11.0,cldr,cldr_l1_base
+NL,Netherlands,es,Spanish,9.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+NL,Netherlands,li,Limburgish,5.5,cldr,cldr_l1_base
+NL,Netherlands,fy,Western Frisian,4.3,cldr,cldr_l1_base
+NL,Netherlands,gos,gos,3.6,cldr,cldr_l1_base
+NL,Netherlands,id,Indonesian,1.8,cldr,cldr_l1_base
+NL,Netherlands,zea,Zeelandic,1.4,cldr,cldr_l1_base
+NL,Netherlands,tr,Turkish,1.2,cldr,cldr_l1_base
+NL,Netherlands,rif,Riffian,1.2,cldr,cldr_l1_base
+NL,Netherlands,pt,Portuguese,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+NL,Netherlands,it,Italian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+NL,Netherlands,sv,Swedish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+NO,Norway,no,Norwegian,100.0,cldr,cldr_l1_base
+NO,Norway,nb,Norwegian (Bokmål),100.0,cldr,cldr_l1_base
+NO,Norway,en,English,89.0,l2_override,override_l2_conversational
+NO,Norway,nn,Norwegian (Nynorsk),25.0,cldr,cldr_l1_base
+NO,Norway,se,Northern Sami,0.29,cldr,cldr_l1_base
+NP,Nepal,ne,Nepali,44.0,cldr,cldr_l1_base
+NP,Nepal,mai,Maithili,11.0,cldr,cldr_l1_base
+NP,Nepal,bho,Bhojpuri,6.8,cldr,cldr_l1_base
+NP,Nepal,new,Newari,3.3,cldr,cldr_l1_base
+NP,Nepal,jml,jml,3.2,cldr,cldr_l1_base
+NP,Nepal,en,English,3.0,cldr,cldr_l1_base
+NP,Nepal,dty,dty,2.5,cldr,cldr_l1_base
+NP,Nepal,awa,Awadhi,2.2,cldr,cldr_l1_base
+NP,Nepal,thl,thl,2.0,cldr,cldr_l1_base
+NP,Nepal,bap,bap,1.5,cldr,cldr_l1_base
+NP,Nepal,tdg,tdg,1.3,cldr,cldr_l1_base
+NP,Nepal,thr,thr,1.2,cldr,cldr_l1_base
+NP,Nepal,lif,lif,1.1,cldr,cldr_l1_base
+NP,Nepal,mgp,mgp,1.1,cldr,cldr_l1_base
+NP,Nepal,thq,thq,1.0,cldr,cldr_l1_base
+NP,Nepal,bfy,bfy,0.54,cldr,cldr_l1_base
+NP,Nepal,xsr,xsr,0.52,cldr,cldr_l1_base
+NP,Nepal,rjs,rjs,0.44,cldr,cldr_l1_base
+NP,Nepal,taj,taj,0.43,cldr,cldr_l1_base
+NP,Nepal,hi,Hindi,0.42,cldr,cldr_l1_base
+NP,Nepal,gvr,gvr,0.29,cldr,cldr_l1_base
+NP,Nepal,bo,Tibetan,0.24,cldr,cldr_l1_base
+NP,Nepal,tkt,tkt,0.24,cldr,cldr_l1_base
+NP,Nepal,suz,suz,0.13,cldr,cldr_l1_base
+NP,Nepal,tdh,tdh,0.12,cldr,cldr_l1_base
+NP,Nepal,bn,Bengali,0.094,cldr,cldr_l1_base
+NP,Nepal,unr,unr,0.018,cldr,cldr_l1_base
+NP,Nepal,lep,lep,0.0091,cldr,cldr_l1_base
+NR,Nauru,en,English,95.0,cldr,cldr_l1_base
+NR,Nauru,na,Nauru,70.0,cldr,cldr_l1_base
+NZ,New Zealand,en,English,98.0,cldr,cldr_l1_base
+NZ,New Zealand,mi,Māori,2.8,cldr,cldr_l1_base
+OM,Oman,ar,Arabic,81.0,cldr,cldr_l1_base
+OM,Oman,bal,Baluchi,4.9,cldr,cldr_l1_base
+OM,Oman,fa,Persian,0.94,cldr,cldr_l1_base
+PA,Panama,es,Spanish,69.0,cldr,cldr_l1_base
+PA,Panama,en,English,14.0,cldr,cldr_l1_base
+PA,Panama,zh,Mandarin Chinese,0.13,cldr,cldr_l1_base
+PE,Peru,es,Spanish,73.0,cldr,cldr_l1_base
+PE,Peru,qu,Quechua,15.0,cldr,cldr_l1_base
+PE,Peru,ay,Aymara,1.6,cldr,cldr_l1_base
+PF,French Polynesia,fr,French,98.0,cldr,cldr_l1_base
+PF,French Polynesia,ty,Tahitian,31.0,cldr,cldr_l1_base
+PF,French Polynesia,zh,Mandarin Chinese,7.8,cldr,cldr_l1_base
+PG,Papua New Guinea,tpi,Tok Pisin,71.0,cldr,cldr_l1_base
+PG,Papua New Guinea,en,English,50.0,cldr,cldr_l1_base
+PG,Papua New Guinea,ho,Hiri Motu,2.1,cldr,cldr_l1_base
+PH,Philippines,fil,Filipino,60.0,cldr,cldr_l1_base
+PH,Philippines,en,English,55.0,l2_override,override_l2_conversational
+PH,Philippines,es,Spanish,31.0,cldr,cldr_l1_base
+PH,Philippines,ceb,Cebuano,24.0,cldr,cldr_l1_base
+PH,Philippines,ilo,Iloko,9.6,cldr,cldr_l1_base
+PH,Philippines,hil,Hiligaynon,8.4,cldr,cldr_l1_base
+PH,Philippines,bik,Bikol,3.0,cldr,cldr_l1_base
+PH,Philippines,war,Waray,2.9,cldr,cldr_l1_base
+PH,Philippines,fbl,fbl,2.3,cldr,cldr_l1_base
+PH,Philippines,pam,Pampanga,2.3,cldr,cldr_l1_base
+PH,Philippines,pag,Pangasinan,1.4,cldr,cldr_l1_base
+PH,Philippines,mdh,mdh,1.2,cldr,cldr_l1_base
+PH,Philippines,tsg,tsg,1.1,cldr,cldr_l1_base
+PH,Philippines,zh,Mandarin Chinese,0.73,cldr,cldr_l1_base
+PH,Philippines,cps,Capiznon,0.66,cldr,cldr_l1_base
+PH,Philippines,krj,Kinaray-a,0.39,cldr,cldr_l1_base
+PH,Philippines,bto,bto,0.28,cldr,cldr_l1_base
+PH,Philippines,hnn,hnn,0.016,cldr,cldr_l1_base
+PH,Philippines,tbw,tbw,0.0085,cldr,cldr_l1_base
+PH,Philippines,bku,bku,0.0068,cldr,cldr_l1_base
+PK,Pakistan,ur,Urdu,95.0,cldr,cldr_l1_base
+PK,Pakistan,pa,Punjabi,70.0,cldr,cldr_l1_base
+PK,Pakistan,lah,Western Panjabi,40.0,cldr,cldr_l1_base
+PK,Pakistan,ps,Pashto,16.0,cldr,cldr_l1_base
+PK,Pakistan,sd,Sindhi,15.0,cldr,cldr_l1_base
+PK,Pakistan,skr,Saraiki,12.0,cldr,cldr_l1_base
+PK,Pakistan,en,English,12.0,l2_override,override_l2_conversational
+PK,Pakistan,bal,Baluchi,2.6,cldr,cldr_l1_base
+PK,Pakistan,hno,hno,1.7,cldr,cldr_l1_base
+PK,Pakistan,brh,Brahui,1.2,cldr,cldr_l1_base
+PK,Pakistan,fa,Persian,0.66,cldr,cldr_l1_base
+PK,Pakistan,bgn,Western Balochi,0.57,cldr,cldr_l1_base
+PK,Pakistan,hnd,hnd,0.41,cldr,cldr_l1_base
+PK,Pakistan,tg,Tajik,0.33,cldr,cldr_l1_base
+PK,Pakistan,gju,gju,0.2,cldr,cldr_l1_base
+PK,Pakistan,bft,bft,0.18,cldr,cldr_l1_base
+PK,Pakistan,kvx,kvx,0.16,cldr,cldr_l1_base
+PK,Pakistan,khw,Khowar,0.15,cldr,cldr_l1_base
+PK,Pakistan,mvy,mvy,0.14,cldr,cldr_l1_base
+PK,Pakistan,kxp,kxp,0.11,cldr,cldr_l1_base
+PK,Pakistan,gjk,gjk,0.11,cldr,cldr_l1_base
+PK,Pakistan,ks,Kashmiri,0.069,cldr,cldr_l1_base
+PK,Pakistan,trw,Torwali,0.053,cldr,cldr_l1_base
+PK,Pakistan,btv,btv,0.019,cldr,cldr_l1_base
+PL,Poland,pl,Polish,97.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+PL,Poland,en,English,31.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+PL,Poland,ru,Russian,5.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+PL,Poland,de,German,5.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+PL,Poland,szl,Silesian,1.3,cldr,cldr_l1_base
+PL,Poland,it,Italian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+PL,Poland,es,Spanish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+PL,Poland,fr,French,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+PL,Poland,be,Belarusian,0.58,cldr,cldr_l1_base
+PL,Poland,uk,Ukrainian,0.39,cldr,cldr_l1_base
+PL,Poland,csb,Kashubian,0.13,cldr,cldr_l1_base
+PL,Poland,sli,Lower Silesian,0.031,cldr,cldr_l1_base
+PL,Poland,prg,Prussian,0.0001,cldr,cldr_l1_base
+PR,Puerto Rico,es,Spanish,87.0,cldr,cldr_l1_base
+PR,Puerto Rico,en,English,49.0,cldr,cldr_l1_base
+PS,Palestinian Territories,ar,Arabic,100.0,cldr,cldr_l1_base
+PS,Palestinian Territories,apc,Levantine Arabic,87.0,cldr,cldr_l1_base
+PT,Portugal,pt,Portuguese,99.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+PT,Portugal,en,English,42.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+PT,Portugal,fr,French,13.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+PT,Portugal,es,Spanish,9.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+PT,Portugal,it,Italian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+PT,Portugal,de,German,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+PT,Portugal,gl,Galician,0.14,cldr,cldr_l1_base
+PW,Palau,pau,Palauan,74.0,cldr,cldr_l1_base
+PW,Palau,en,English,8.6,cldr,cldr_l1_base
+PY,Paraguay,gn,Guarani,69.0,cldr,cldr_l1_base
+PY,Paraguay,es,Spanish,67.0,cldr,cldr_l1_base
+PY,Paraguay,de,German,2.9,cldr,cldr_l1_base
+PY,Paraguay,cag,cag,0.23,cldr,cldr_l1_base
+PY,Paraguay,gun,gun,0.16,cldr,cldr_l1_base
+PY,Paraguay,pta,pta,0.13,cldr,cldr_l1_base
+PY,Paraguay,enl,enl,0.13,cldr,cldr_l1_base
+PY,Paraguay,enx,enx,0.075,cldr,cldr_l1_base
+PY,Paraguay,ayo,ayo,0.036,cldr,cldr_l1_base
+PY,Paraguay,ceg,ceg,0.03,cldr,cldr_l1_base
+PY,Paraguay,tmf,tmf,0.027,cldr,cldr_l1_base
+PY,Paraguay,mca,mca,0.027,cldr,cldr_l1_base
+PY,Paraguay,spn,spn,0.025,cldr,cldr_l1_base
+PY,Paraguay,guq,guq,0.024,cldr,cldr_l1_base
+PY,Paraguay,aqt,aqt,0.017,cldr,cldr_l1_base
+PY,Paraguay,nhd,nhd,0.016,cldr,cldr_l1_base
+PY,Paraguay,gva,gva,0.0003,cldr,cldr_l1_base
+QA,Qatar,ar,Arabic,89.0,cldr,cldr_l1_base
+QA,Qatar,fa,Persian,11.0,cldr,cldr_l1_base
+QA,Qatar,ml,Malayalam,0.25,cldr,cldr_l1_base
+RO,Romania,ro,Romanian,95.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+RO,Romania,en,English,27.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+RO,Romania,hu,Hungarian,7.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+RO,Romania,fr,French,7.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+RO,Romania,it,Italian,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+RO,Romania,es,Spanish,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+RO,Romania,de,German,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+RO,Romania,ru,Russian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+RO,Romania,tr,Turkish,0.13,cldr,cldr_l1_base
+RO,Romania,sr,Serbian,0.12,cldr,cldr_l1_base
+RS,Serbia,sr,Serbian,99.0,cldr,cldr_l1_base
+RS,Serbia,sq,Albanian,19.0,cldr,cldr_l1_base
+RS,Serbia,hu,Hungarian,4.8,cldr,cldr_l1_base
+RS,Serbia,ro,Romanian,2.1,cldr,cldr_l1_base
+RS,Serbia,hr,Croatian,0.93,cldr,cldr_l1_base
+RS,Serbia,sk,Slovak,0.85,cldr,cldr_l1_base
+RU,Russia,ru,Russian,99.0,cldr,cldr_l1_base
+RU,Russia,en,English,5.5,l2_override,override_l2_conversational
+RU,Russia,tt,Tatar,2.4,cldr,cldr_l1_base
+RU,Russia,cv,Chuvash,1.3,cldr,cldr_l1_base
+RU,Russia,ce,Chechen,1.1,cldr,cldr_l1_base
+RU,Russia,hy,Armenian,0.84,cldr,cldr_l1_base
+RU,Russia,ba,Bashkir,0.8,cldr,cldr_l1_base
+RU,Russia,de,German,0.79,cldr,cldr_l1_base
+RU,Russia,av,Avaric,0.48,cldr,cldr_l1_base
+RU,Russia,uk,Ukrainian,0.46,cldr,cldr_l1_base
+RU,Russia,kbd,Kabardian,0.34,cldr,cldr_l1_base
+RU,Russia,myv,Erzya,0.31,cldr,cldr_l1_base
+RU,Russia,kum,Kumyk,0.3,cldr,cldr_l1_base
+RU,Russia,sah,Yakut,0.28,cldr,cldr_l1_base
+RU,Russia,dar,Dargwa,0.27,cldr,cldr_l1_base
+RU,Russia,os,Ossetic,0.26,cldr,cldr_l1_base
+RU,Russia,inh,Ingush,0.25,cldr,cldr_l1_base
+RU,Russia,bua,Buriat,0.23,cldr,cldr_l1_base
+RU,Russia,az,Azerbaijani,0.22,cldr,cldr_l1_base
+RU,Russia,mdf,Moksha,0.21,cldr,cldr_l1_base
+RU,Russia,lez,Lezghian,0.21,cldr,cldr_l1_base
+RU,Russia,krc,Karachay-Balkar,0.2,cldr,cldr_l1_base
+RU,Russia,kk,Kazakh,0.2,cldr,cldr_l1_base
+RU,Russia,udm,Udmurt,0.19,cldr,cldr_l1_base
+RU,Russia,tyv,Tuvinian,0.19,cldr,cldr_l1_base
+RU,Russia,chm,Mari,0.19,cldr,cldr_l1_base
+RU,Russia,uz,Uzbek,0.17,cldr,cldr_l1_base
+RU,Russia,tg,Tajik,0.16,cldr,cldr_l1_base
+RU,Russia,ady,Adyghe,0.081,cldr,cldr_l1_base
+RU,Russia,kv,Komi,0.081,cldr,cldr_l1_base
+RU,Russia,xal,Kalmyk,0.08,cldr,cldr_l1_base
+RU,Russia,lbe,lbe,0.065,cldr,cldr_l1_base
+RU,Russia,ka,Georgian,0.06,cldr,cldr_l1_base
+RU,Russia,alt,Southern Altai,0.047,cldr,cldr_l1_base
+RU,Russia,be,Belarusian,0.045,cldr,cldr_l1_base
+RU,Russia,pnt,Pontic,0.04,cldr,cldr_l1_base
+RU,Russia,koi,Komi-Permyak,0.031,cldr,cldr_l1_base
+RU,Russia,abq,abq,0.021,cldr,cldr_l1_base
+RU,Russia,xdq,xdq,0.015,cldr,cldr_l1_base
+RU,Russia,mrj,Western Mari,0.011,cldr,cldr_l1_base
+RU,Russia,krl,Karelian,0.01,cldr,cldr_l1_base
+RU,Russia,fi,Finnish,0.01,cldr,cldr_l1_base
+RU,Russia,sr,Serbian,0.0042,cldr,cldr_l1_base
+RU,Russia,mn,Mongolian,0.0033,cldr,cldr_l1_base
+RU,Russia,vep,Veps,0.0016,cldr,cldr_l1_base
+RU,Russia,cu,Church Slavic,0.001,cldr,cldr_l1_base
+RU,Russia,kaa,Kara-Kalpak,0.0003,cldr,cldr_l1_base
+RW,Rwanda,rw,Kinyarwanda,77.0,cldr,cldr_l1_base
+RW,Rwanda,en,English,15.0,cldr,cldr_l1_base
+RW,Rwanda,fr,French,5.8,cldr,cldr_l1_base
+SA,Saudi Arabia,ar,Arabic,100.0,cldr,cldr_l1_base
+SA,Saudi Arabia,en,English,10.0,l2_override,override_l2_conversational
+SA,Saudi Arabia,ars,Najdi Arabic,3.0,cldr,cldr_l1_base
+SB,Solomon Islands,en,English,100.0,cldr,cldr_l1_base
+SB,Solomon Islands,pis,Pijin,82.0,cldr,cldr_l1_base
+SB,Solomon Islands,rug,Roviana,1.4,cldr,cldr_l1_base
+SC,Seychelles,crs,Seselwa Creole French,98.0,cldr,cldr_l1_base
+SC,Seychelles,fr,French,53.0,cldr,cldr_l1_base
+SC,Seychelles,en,English,38.0,cldr,cldr_l1_base
+SD,Sudan,ar,Arabic,61.0,cldr,cldr_l1_base
+SD,Sudan,apd,Sudanese Arabic,61.0,cldr,cldr_l1_base
+SD,Sudan,bej,Beja,5.4,cldr,cldr_l1_base
+SD,Sudan,en,English,5.0,l2_override,override_l2_conversational
+SD,Sudan,fvr,fvr,2.7,cldr,cldr_l1_base
+SD,Sudan,ha,Hausa,1.8,cldr,cldr_l1_base
+SD,Sudan,mls,mls,0.99,cldr,cldr_l1_base
+SD,Sudan,fia,fia,0.83,cldr,cldr_l1_base
+SD,Sudan,zag,zag,0.51,cldr,cldr_l1_base
+SE,Sweden,sv,Swedish,98.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SE,Sweden,en,English,91.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SE,Sweden,de,German,25.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SE,Sweden,fr,French,12.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SE,Sweden,es,Spanish,10.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SE,Sweden,da,Danish,8.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SE,Sweden,it,Italian,3.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SE,Sweden,fi,Finnish,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SE,Sweden,pl,Polish,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SE,Sweden,pt,Portuguese,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SE,Sweden,ru,Russian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SE,Sweden,nl,Dutch,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SE,Sweden,fit,Tornedalen Finnish,0.55,cldr,cldr_l1_base
+SE,Sweden,se,Northern Sami,0.33,cldr,cldr_l1_base
+SE,Sweden,rmu,rmu,0.09,cldr,cldr_l1_base
+SE,Sweden,yi,Yiddish,0.028,cldr,cldr_l1_base
+SE,Sweden,smj,Lule Sami,0.014,cldr,cldr_l1_base
+SE,Sweden,sma,Southern Sami,0.0028,cldr,cldr_l1_base
+SG,Singapore,en,English,80.0,cldr,cldr_l1_base
+SG,Singapore,zh,Mandarin Chinese,62.0,cldr,cldr_l1_base
+SG,Singapore,ms,Malay,19.0,cldr,cldr_l1_base
+SG,Singapore,nan,Min Nan Chinese,5.8,cldr,cldr_l1_base
+SG,Singapore,ta,Tamil,4.9,cldr,cldr_l1_base
+SG,Singapore,hak,Hakka Chinese,4.3,cldr,cldr_l1_base
+SG,Singapore,fil,Filipino,2.6,cldr,cldr_l1_base
+SG,Singapore,yue,Cantonese,2.1,cldr,cldr_l1_base
+SG,Singapore,id,Indonesian,2.0,cldr,cldr_l1_base
+SG,Singapore,jv,Javanese,1.5,cldr,cldr_l1_base
+SG,Singapore,bn,Bengali,1.3,cldr,cldr_l1_base
+SG,Singapore,cdo,cdo,0.9,cldr,cldr_l1_base
+SG,Singapore,th,Thai,0.7,cldr,cldr_l1_base
+SG,Singapore,ja,Japanese,0.6,cldr,cldr_l1_base
+SG,Singapore,pa,Punjabi,0.4,cldr,cldr_l1_base
+SG,Singapore,mad,Madurese,0.4,cldr,cldr_l1_base
+SG,Singapore,cpx,cpx,0.4,cldr,cldr_l1_base
+SG,Singapore,ml,Malayalam,0.4,cldr,cldr_l1_base
+SG,Singapore,mnp,mnp,0.3,cldr,cldr_l1_base
+SI,Slovenia,sl,Slovenian,98.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SI,Slovenia,en,English,62.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SI,Slovenia,hr,Croatian,56.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SI,Slovenia,de,German,33.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SI,Slovenia,it,Italian,13.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SI,Slovenia,es,Spanish,4.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SI,Slovenia,ru,Russian,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SI,Slovenia,fr,French,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SI,Slovenia,vec,Venetian,1.4,cldr,cldr_l1_base
+SI,Slovenia,hu,Hungarian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SK,Slovakia,sk,Slovak,95.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SK,Slovakia,en,English,40.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SK,Slovakia,cs,Czech,25.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SK,Slovakia,de,German,21.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SK,Slovakia,hu,Hungarian,18.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SK,Slovakia,ru,Russian,15.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SK,Slovakia,pl,Polish,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SK,Slovakia,it,Italian,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SK,Slovakia,es,Spanish,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SK,Slovakia,fr,French,2.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SK,Slovakia,uk,Ukrainian,1.9,cldr,cldr_l1_base
+SK,Slovakia,hr,Croatian,1.0,eurobarometer_540_alllang,eb540_l1_l2_conversational
+SL,Sierra Leone,kri,Krio,95.0,cldr,cldr_l1_base
+SL,Sierra Leone,en,English,35.0,cldr,cldr_l1_base
+SL,Sierra Leone,men,Mende,27.0,cldr,cldr_l1_base
+SL,Sierra Leone,tem,Timne,26.0,cldr,cldr_l1_base
+SL,Sierra Leone,sus,Susu,3.0,cldr,cldr_l1_base
+SM,San Marino,it,Italian,89.0,cldr,cldr_l1_base
+SM,San Marino,eo,Esperanto,0.85,cldr,cldr_l1_base
+SN,Senegal,wo,Wolof,70.0,cldr,cldr_l1_base
+SN,Senegal,fr,French,26.0,cldr,cldr_l1_base
+SN,Senegal,ff,Fula,21.0,cldr,cldr_l1_base
+SN,Senegal,srr,Serer,11.0,cldr,cldr_l1_base
+SN,Senegal,dyo,Jola-Fonyi,2.6,cldr,cldr_l1_base
+SN,Senegal,sav,sav,1.5,cldr,cldr_l1_base
+SN,Senegal,mfv,mfv,0.77,cldr,cldr_l1_base
+SN,Senegal,bjt,bjt,0.61,cldr,cldr_l1_base
+SN,Senegal,snf,snf,0.24,cldr,cldr_l1_base
+SN,Senegal,knf,knf,0.21,cldr,cldr_l1_base
+SN,Senegal,bsc,bsc,0.097,cldr,cldr_l1_base
+SN,Senegal,mey,mey,0.038,cldr,cldr_l1_base
+SN,Senegal,tnr,tnr,0.018,cldr,cldr_l1_base
+SO,Somalia,so,Somali,78.0,cldr,cldr_l1_base
+SO,Somalia,ar,Arabic,34.0,cldr,cldr_l1_base
+SO,Somalia,sw,Swahili,2.0,cldr,cldr_l1_base
+SO,Somalia,om,Oromo,0.42,cldr,cldr_l1_base
+SR,Suriname,nl,Dutch,90.0,cldr,cldr_l1_base
+SR,Suriname,srn,Sranan Tongo,68.0,cldr,cldr_l1_base
+SR,Suriname,zh,Mandarin Chinese,1.1,cldr,cldr_l1_base
+SR,Suriname,hnj,Hmong Njua,0.36,cldr,cldr_l1_base
+SS,South Sudan,en,English,27.0,cldr,cldr_l1_base
+SS,South Sudan,ar,Arabic,27.0,cldr,cldr_l1_base
+SS,South Sudan,nus,Nuer,5.6,cldr,cldr_l1_base
+ST,São Tomé & Príncipe,pt,Portuguese,85.0,cldr,cldr_l1_base
+ST,São Tomé & Príncipe,fr,French,20.0,cldr,cldr_l1_base
+SV,El Salvador,es,Spanish,89.0,cldr,cldr_l1_base
+SV,El Salvador,ccr,ccr,0.056,cldr,cldr_l1_base
+SV,El Salvador,ppl,ppl,0.041,cldr,cldr_l1_base
+SV,El Salvador,len,len,0.02,cldr,cldr_l1_base
+SX,Sint Maarten,en,English,68.0,cldr,cldr_l1_base
+SX,Sint Maarten,es,Spanish,11.0,cldr,cldr_l1_base
+SX,Sint Maarten,vic,vic,6.7,cldr,cldr_l1_base
+SX,Sint Maarten,nl,Dutch,3.4,cldr,cldr_l1_base
+SY,Syria,apc,Levantine Arabic,85.0,cldr,cldr_l1_base
+SY,Syria,ar,Arabic,80.0,cldr,cldr_l1_base
+SY,Syria,ku,Kurdish,8.0,cldr,cldr_l1_base
+SY,Syria,fr,French,5.9,cldr,cldr_l1_base
+SY,Syria,hy,Armenian,1.8,cldr,cldr_l1_base
+SY,Syria,syr,Syriac,0.084,cldr,cldr_l1_base
+SZ,Eswatini,en,English,80.0,cldr,cldr_l1_base
+SZ,Eswatini,ss,Swati,58.0,cldr,cldr_l1_base
+SZ,Eswatini,zu,Zulu,6.8,cldr,cldr_l1_base
+SZ,Eswatini,ts,Tsonga,1.7,cldr,cldr_l1_base
+TC,Turks & Caicos Islands,en,English,98.0,cldr,cldr_l1_base
+TD,Chad,ar,Arabic,17.0,cldr,cldr_l1_base
+TD,Chad,fr,French,13.0,cldr,cldr_l1_base
+TG,Togo,fr,French,41.0,cldr,cldr_l1_base
+TG,Togo,ee,Ewe,17.0,cldr,cldr_l1_base
+TG,Togo,ife,ife,1.3,cldr,cldr_l1_base
+TG,Togo,blo,Anii,0.15,cldr,cldr_l1_base
+TH,Thailand,th,Thai,80.0,cldr,cldr_l1_base
+TH,Thailand,tts,Isan (Northeastern Thai),24.0,cldr,cldr_l1_base
+TH,Thailand,en,English,15.0,l2_override,override_l2_conversational
+TH,Thailand,nod,nod,9.6,cldr,cldr_l1_base
+TH,Thailand,sou,sou,8.0,cldr,cldr_l1_base
+TH,Thailand,mfa,mfa,5.0,cldr,cldr_l1_base
+TH,Thailand,zh,Mandarin Chinese,1.8,cldr,cldr_l1_base
+TH,Thailand,kxm,kxm,1.7,cldr,cldr_l1_base
+TH,Thailand,kdt,kdt,0.48,cldr,cldr_l1_base
+TH,Thailand,mnw,mnw,0.17,cldr,cldr_l1_base
+TH,Thailand,hnj,Hmong Njua,0.098,cldr,cldr_l1_base
+TH,Thailand,shn,Shan,0.096,cldr,cldr_l1_base
+TH,Thailand,mww,mww,0.047,cldr,cldr_l1_base
+TH,Thailand,lwl,lwl,0.01,cldr,cldr_l1_base
+TH,Thailand,lcp,lcp,0.01,cldr,cldr_l1_base
+TJ,Tajikistan,tg,Tajik,100.0,cldr,cldr_l1_base
+TJ,Tajikistan,ru,Russian,12.0,cldr,cldr_l1_base
+TJ,Tajikistan,fa,Persian,0.78,cldr,cldr_l1_base
+TJ,Tajikistan,ar,Arabic,0.0096,cldr,cldr_l1_base
+TL,Timor-Leste,tet,Tetum,59.0,cldr,cldr_l1_base
+TL,Timor-Leste,pt,Portuguese,59.0,cldr,cldr_l1_base
+TM,Turkmenistan,tk,Turkmen,70.0,cldr,cldr_l1_base
+TM,Turkmenistan,ru,Russian,12.0,cldr,cldr_l1_base
+TM,Turkmenistan,uz,Uzbek,9.0,cldr,cldr_l1_base
+TM,Turkmenistan,ku,Kurdish,0.4,cldr,cldr_l1_base
+TM,Turkmenistan,kaa,Kara-Kalpak,0.1,cldr,cldr_l1_base
+TN,Tunisia,ar,Arabic,90.0,cldr,cldr_l1_base
+TN,Tunisia,aeb,Tunisian Arabic,90.0,cldr,cldr_l1_base
+TN,Tunisia,fr,French,53.0,cldr,cldr_l1_base
+TO,Tonga,to,Tongan,95.0,cldr,cldr_l1_base
+TO,Tonga,en,English,28.0,cldr,cldr_l1_base
+TR,Türkiye,tr,Turkish,93.0,cldr,cldr_l1_base
+TR,Türkiye,en,English,17.0,l2_override,override_l2_conversational
+TR,Türkiye,ku,Kurdish,5.5,cldr,cldr_l1_base
+TR,Türkiye,apc,Levantine Arabic,5.2,cldr,cldr_l1_base
+TR,Türkiye,zza,Zaza,1.4,cldr,cldr_l1_base
+TR,Türkiye,kbd,Kabardian,0.77,cldr,cldr_l1_base
+TR,Türkiye,az,Azerbaijani,0.74,cldr,cldr_l1_base
+TR,Türkiye,ar,Arabic,0.56,cldr,cldr_l1_base
+TR,Türkiye,bgx,bgx,0.46,cldr,cldr_l1_base
+TR,Türkiye,bg,Bulgarian,0.42,cldr,cldr_l1_base
+TR,Türkiye,ady,Adyghe,0.39,cldr,cldr_l1_base
+TR,Türkiye,kiu,Kirmanjki,0.19,cldr,cldr_l1_base
+TR,Türkiye,kaa,Kara-Kalpak,0.1,cldr,cldr_l1_base
+TR,Türkiye,ka,Georgian,0.056,cldr,cldr_l1_base
+TR,Türkiye,hy,Armenian,0.056,cldr,cldr_l1_base
+TR,Türkiye,sr,Serbian,0.028,cldr,cldr_l1_base
+TR,Türkiye,lzz,Laz,0.025,cldr,cldr_l1_base
+TR,Türkiye,sq,Albanian,0.021,cldr,cldr_l1_base
+TR,Türkiye,abq,abq,0.015,cldr,cldr_l1_base
+TR,Türkiye,pnt,Pontic,0.0061,cldr,cldr_l1_base
+TR,Türkiye,el,Greek,0.0048,cldr,cldr_l1_base
+TR,Türkiye,ab,Abkhazian,0.0048,cldr,cldr_l1_base
+TR,Türkiye,tru,Turoyo,0.0036,cldr,cldr_l1_base
+TR,Türkiye,uz,Uzbek,0.0024,cldr,cldr_l1_base
+TR,Türkiye,ky,Kyrgyz,0.0014,cldr,cldr_l1_base
+TR,Türkiye,kk,Kazakh,0.0007,cldr,cldr_l1_base
+TT,Trinidad & Tobago,en,English,88.0,cldr,cldr_l1_base
+TT,Trinidad & Tobago,es,Spanish,0.29,cldr,cldr_l1_base
+TV,Tuvalu,tvl,Tuvalu,85.0,cldr,cldr_l1_base
+TV,Tuvalu,en,English,9.1,cldr,cldr_l1_base
+TZ,Tanzania,sw,Swahili,90.0,cldr,cldr_l1_base
+TZ,Tanzania,suk,Sukuma,8.7,cldr,cldr_l1_base
+TZ,Tanzania,en,English,8.0,l2_override,override_l2_conversational
+TZ,Tanzania,nym,Nyamwezi,3.3,cldr,cldr_l1_base
+TZ,Tanzania,kde,Makonde,2.5,cldr,cldr_l1_base
+TZ,Tanzania,ksb,Shambala,1.7,cldr,cldr_l1_base
+TZ,Tanzania,bez,Bena,1.7,cldr,cldr_l1_base
+TZ,Tanzania,mas,Masai,1.5,cldr,cldr_l1_base
+TZ,Tanzania,mgy,mgy,1.4,cldr,cldr_l1_base
+TZ,Tanzania,asa,Asu,1.2,cldr,cldr_l1_base
+TZ,Tanzania,lag,Langi,0.87,cldr,cldr_l1_base
+TZ,Tanzania,jmc,Machame,0.74,cldr,cldr_l1_base
+TZ,Tanzania,rof,Rombo,0.74,cldr,cldr_l1_base
+TZ,Tanzania,vun,Vunjo,0.74,cldr,cldr_l1_base
+TZ,Tanzania,rwk,Rwa,0.22,cldr,cldr_l1_base
+TZ,Tanzania,sbp,Sangu,0.2,cldr,cldr_l1_base
+UA,Ukraine,uk,Ukrainian,65.0,cldr,cldr_l1_base
+UA,Ukraine,ru,Russian,46.0,cldr,cldr_l1_base
+UA,Ukraine,en,English,10.0,l2_override,override_l2_conversational
+UA,Ukraine,pl,Polish,2.4,cldr,cldr_l1_base
+UA,Ukraine,yi,Yiddish,1.3,cldr,cldr_l1_base
+UA,Ukraine,rue,Rusyn,1.2,cldr,cldr_l1_base
+UA,Ukraine,be,Belarusian,0.83,cldr,cldr_l1_base
+UA,Ukraine,crh,Crimean Tatar,0.56,cldr,cldr_l1_base
+UA,Ukraine,ro,Romanian,0.52,cldr,cldr_l1_base
+UA,Ukraine,bg,Bulgarian,0.49,cldr,cldr_l1_base
+UA,Ukraine,tr,Turkish,0.42,cldr,cldr_l1_base
+UA,Ukraine,hu,Hungarian,0.37,cldr,cldr_l1_base
+UA,Ukraine,el,Greek,0.02,cldr,cldr_l1_base
+UG,Uganda,sw,Swahili,75.0,cldr,cldr_l1_base
+UG,Uganda,lg,Ganda,13.0,cldr,cldr_l1_base
+UG,Uganda,nyn,Nyankole,6.3,cldr,cldr_l1_base
+UG,Uganda,cgg,Chiga,5.4,cldr,cldr_l1_base
+UG,Uganda,xog,Soga,5.3,cldr,cldr_l1_base
+UG,Uganda,en,English,3.9,cldr,cldr_l1_base
+UG,Uganda,teo,Teso,3.9,cldr,cldr_l1_base
+UG,Uganda,laj,laj,3.8,cldr,cldr_l1_base
+UG,Uganda,ach,Acoli,3.7,cldr,cldr_l1_base
+UG,Uganda,myx,myx,2.9,cldr,cldr_l1_base
+UG,Uganda,rw,Kinyarwanda,2.1,cldr,cldr_l1_base
+UG,Uganda,ttj,ttj,1.9,cldr,cldr_l1_base
+UG,Uganda,hi,Hindi,0.0045,cldr,cldr_l1_base
+US,United States,en,English,96.0,cldr,cldr_l1_base
+US,United States,es,Spanish,9.6,cldr,cldr_l1_base
+US,United States,zh,Mandarin Chinese,0.69,cldr,cldr_l1_base
+US,United States,fr,French,0.56,cldr,cldr_l1_base
+US,United States,de,German,0.47,cldr,cldr_l1_base
+US,United States,fil,Filipino,0.42,cldr,cldr_l1_base
+US,United States,it,Italian,0.34,cldr,cldr_l1_base
+US,United States,vi,Vietnamese,0.34,cldr,cldr_l1_base
+US,United States,ko,Korean,0.3,cldr,cldr_l1_base
+US,United States,ru,Russian,0.24,cldr,cldr_l1_base
+US,United States,mww,mww,0.068,cldr,cldr_l1_base
+US,United States,nv,Navajo,0.05,cldr,cldr_l1_base
+US,United States,yi,Yiddish,0.049,cldr,cldr_l1_base
+US,United States,pdc,Pennsylvania German,0.039,cldr,cldr_l1_base
+US,United States,hnj,Hmong Njua,0.035,cldr,cldr_l1_base
+US,United States,haw,Hawaiian,0.0089,cldr,cldr_l1_base
+US,United States,frc,Cajun French,0.0084,cldr,cldr_l1_base
+US,United States,chr,Cherokee,0.0077,cldr,cldr_l1_base
+US,United States,esu,Central Yupik,0.0063,cldr,cldr_l1_base
+US,United States,dak,Dakota,0.0059,cldr,cldr_l1_base
+US,United States,cho,Choctaw,0.0033,cldr,cldr_l1_base
+US,United States,lkt,Lakota,0.0024,cldr,cldr_l1_base
+US,United States,ik,Inupiaq,0.0023,cldr,cldr_l1_base
+US,United States,mus,Muscogee,0.0012,cldr,cldr_l1_base
+US,United States,oka,Okanagan,0.0001,cldr,cldr_l1_base
+UY,Uruguay,es,Spanish,88.0,cldr,cldr_l1_base
+UZ,Uzbekistan,uz,Uzbek,85.0,cldr,cldr_l1_base
+UZ,Uzbekistan,ru,Russian,14.0,cldr,cldr_l1_base
+UZ,Uzbekistan,kaa,Kara-Kalpak,2.1,cldr,cldr_l1_base
+UZ,Uzbekistan,tr,Turkish,0.62,cldr,cldr_l1_base
+VC,St. Vincent & Grenadines,en,English,96.0,cldr,cldr_l1_base
+VE,Venezuela,es,Spanish,82.0,cldr,cldr_l1_base
+VE,Venezuela,yrl,Nheengatu,0.0064,cldr,cldr_l1_base
+VG,British Virgin Islands,en,English,98.0,cldr,cldr_l1_base
+VI,U.S. Virgin Islands,en,English,75.0,cldr,cldr_l1_base
+VN,Vietnam,vi,Vietnamese,86.0,cldr,cldr_l1_base
+VN,Vietnam,en,English,8.0,l2_override,override_l2_conversational
+VN,Vietnam,mww,mww,1.4,cldr,cldr_l1_base
+VN,Vietnam,zh,Mandarin Chinese,1.1,cldr,cldr_l1_base
+VN,Vietnam,blt,Tai Dam,0.69,cldr,cldr_l1_base
+VN,Vietnam,hnj,Hmong Njua,0.17,cldr,cldr_l1_base
+VN,Vietnam,cjm,cjm,0.089,cldr,cldr_l1_base
+VU,Vanuatu,bi,Bislama,90.0,cldr,cldr_l1_base
+VU,Vanuatu,en,English,83.0,cldr,cldr_l1_base
+VU,Vanuatu,fr,French,31.0,cldr,cldr_l1_base
+WS,Samoa,sm,Samoan,100.0,cldr,cldr_l1_base
+WS,Samoa,en,English,2.1,cldr,cldr_l1_base
+XK,Kosovo,sq,Albanian,92.0,cldr,cldr_l1_base
+XK,Kosovo,aln,Gheg Albanian,74.0,cldr,cldr_l1_base
+XK,Kosovo,sr,Serbian,5.0,cldr,cldr_l1_base
+YE,Yemen,ar,Arabic,74.0,cldr,cldr_l1_base
+YE,Yemen,en,English,9.0,cldr,cldr_l1_base
+ZA,South Africa,en,English,31.0,cldr,cldr_l1_base
+ZA,South Africa,zu,Zulu,24.0,cldr,cldr_l1_base
+ZA,South Africa,xh,Xhosa,18.0,cldr,cldr_l1_base
+ZA,South Africa,af,Afrikaans,13.0,cldr,cldr_l1_base
+ZA,South Africa,nso,Northern Sotho,9.4,cldr,cldr_l1_base
+ZA,South Africa,tn,Tswana,8.2,cldr,cldr_l1_base
+ZA,South Africa,st,Southern Sotho,7.9,cldr,cldr_l1_base
+ZA,South Africa,ts,Tsonga,4.4,cldr,cldr_l1_base
+ZA,South Africa,ss,Swati,2.7,cldr,cldr_l1_base
+ZA,South Africa,ve,Venda,2.3,cldr,cldr_l1_base
+ZA,South Africa,hi,Hindi,2.0,cldr,cldr_l1_base
+ZA,South Africa,nr,South Ndebele,1.6,cldr,cldr_l1_base
+ZA,South Africa,sw,Swahili,0.0017,cldr,cldr_l1_base
+ZM,Zambia,bem,Bemba,34.0,cldr,cldr_l1_base
+ZM,Zambia,ny,Nyanja,19.0,cldr,cldr_l1_base
+ZM,Zambia,en,English,16.0,cldr,cldr_l1_base
+ZM,Zambia,toi,toi,11.0,cldr,cldr_l1_base
+ZM,Zambia,loz,Lozi,5.5,cldr,cldr_l1_base
+ZM,Zambia,nse,nse,3.0,cldr,cldr_l1_base
+ZM,Zambia,leb,leb,2.8,cldr,cldr_l1_base
+ZM,Zambia,tum,Tumbuka,2.6,cldr,cldr_l1_base
+ZM,Zambia,lun,Lunda,1.9,cldr,cldr_l1_base
+ZM,Zambia,kqn,kqn,1.9,cldr,cldr_l1_base
+ZM,Zambia,lue,lue,1.5,cldr,cldr_l1_base
+ZW,Zimbabwe,sn,Shona,81.0,cldr,cldr_l1_base
+ZW,Zimbabwe,en,English,42.0,cldr,cldr_l1_base
+ZW,Zimbabwe,nd,North Ndebele,12.0,cldr,cldr_l1_base
+ZW,Zimbabwe,mxc,mxc,6.5,cldr,cldr_l1_base
+ZW,Zimbabwe,ndc,ndc,6.1,cldr,cldr_l1_base
+ZW,Zimbabwe,kck,kck,5.3,cldr,cldr_l1_base
+ZW,Zimbabwe,ny,Nyanja,1.9,cldr,cldr_l1_base
+ZW,Zimbabwe,ve,Venda,0.64,cldr,cldr_l1_base
+ZW,Zimbabwe,tn,Tswana,0.22,cldr,cldr_l1_base
