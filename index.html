@@ -6,69 +6,75 @@
   <title>Who Can You Talk To? — Languages to 80%</title>
   <style>
     :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #64748b;
-      --border: #e2e8f0;
-      --soft: #f1f5f9;
-      --accent: #2563eb;
-      --danger: #ef4444;
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --soft: #F3F2EE;
+      --grid: #E2E8F0;
+      --accent: #2563EB;
+      --coral: #E11D48;
+      --goal-bg: #ECFDF5;
+      --goal-ink: #059669;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      font-family: "Inter", "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
       background: var(--bg);
-      color: var(--text);
+      color: var(--ink);
       line-height: 1.5;
-      padding: 28px 16px 48px;
+      padding: 36px 18px 56px;
+      -webkit-font-smoothing: antialiased;
     }
 
     .container {
-      max-width: 900px;
+      max-width: 920px;
       margin: 0 auto;
     }
 
     .card {
-      background: var(--card);
+      background: var(--bg);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
-      padding: 28px;
+      border-top: 3px solid var(--ink);
+      border-radius: 6px;
+      padding: 30px 32px 24px;
     }
 
     .eyebrow {
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: var(--accent);
+      letter-spacing: 0.1em;
+      color: var(--coral);
       margin-bottom: 6px;
     }
 
     h1 {
-      font-size: clamp(22px, 3vw, 30px);
+      font-size: clamp(23px, 3vw, 30px);
       font-weight: 800;
-      letter-spacing: -0.02em;
-      line-height: 1.2;
-      margin-bottom: 8px;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+      color: var(--ink);
+      margin-bottom: 6px;
     }
 
     .subtitle {
       color: var(--muted);
-      font-size: 14.5px;
-      margin-bottom: 22px;
+      font-size: 15px;
+      margin-bottom: 24px;
+      max-width: 740px;
     }
 
     /* Language Picker */
     .picker-box {
-      background: var(--soft);
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px;
-      margin-bottom: 22px;
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
     }
 
     .picker-top {
@@ -81,9 +87,11 @@
     }
 
     .picker-label {
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 700;
-      color: var(--text);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
     }
 
     .presets {
@@ -97,59 +105,61 @@
       font-weight: 600;
       padding: 4px 10px;
       border-radius: 999px;
-      border: 1px solid #cbd5e1;
-      background: #ffffff;
+      border: 1px solid #CBD5E1;
+      background: var(--bg);
       color: #334155;
       cursor: pointer;
       transition: all 0.14s ease;
     }
 
     .preset-btn:hover {
-      background: #e2e8f0;
-      border-color: #94a3b8;
+      background: var(--ink);
+      color: #FFFFFF;
+      border-color: var(--ink);
     }
 
     .selected-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 7px;
       align-items: center;
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid #CBD5E1;
+      border-radius: 8px;
       padding: 8px 10px;
       min-height: 46px;
       position: relative;
     }
 
     .selected-row:focus-within {
+      background: var(--surface);
       border-color: var(--accent);
-      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
     }
 
     .pill {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: #0f172a;
-      color: #ffffff;
+      background: var(--ink);
+      color: #FFFFFF;
       font-size: 13px;
       font-weight: 600;
-      padding: 5px 10px;
+      padding: 4px 10px;
       border-radius: 999px;
     }
 
     .pill button {
       background: none;
       border: none;
-      color: #cbd5e1;
+      color: #94A3B8;
       font-size: 15px;
       line-height: 1;
       cursor: pointer;
       padding: 0 2px;
     }
 
-    .pill button:hover { color: #ffffff; }
+    .pill button:hover { color: #FFFFFF; }
 
     .search-wrap {
       position: relative;
@@ -163,7 +173,7 @@
       outline: none;
       font-size: 14px;
       padding: 4px 6px;
-      color: var(--text);
+      color: var(--ink);
       background: transparent;
     }
 
@@ -172,10 +182,10 @@
       top: calc(100% + 8px);
       left: 0;
       right: 0;
-      background: #ffffff;
+      background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
+      border-radius: 8px;
+      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.12);
       max-height: 240px;
       overflow-y: auto;
       z-index: 30;
@@ -194,7 +204,7 @@
     }
 
     .drop-item:hover, .drop-item.focused {
-      background: var(--soft);
+      background: var(--bg);
     }
 
     .drop-meta {
@@ -217,12 +227,12 @@
     }
 
     .chip {
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 500;
-      padding: 4px 10px;
+      padding: 3px 10px;
       border-radius: 999px;
-      border: 1px dashed #cbd5e1;
-      background: #ffffff;
+      border: 1px dashed #CBD5E1;
+      background: var(--bg);
       color: #334155;
       cursor: pointer;
       transition: all 0.14s ease;
@@ -232,21 +242,23 @@
       border-style: solid;
       border-color: var(--accent);
       color: var(--accent);
+      background: var(--surface);
     }
 
-    /* Results Chart */
+    /* Editorial Chart Section */
     .section-head {
       display: flex;
       justify-content: space-between;
-      align-items: center;
+      align-items: baseline;
       gap: 12px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
       flex-wrap: wrap;
     }
 
     .section-title {
-      font-size: 15px;
+      font-size: 14.5px;
       font-weight: 700;
+      color: var(--ink);
     }
 
     .toggle {
@@ -260,31 +272,54 @@
     }
 
     .chart-card {
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px 20px;
-      background: #ffffff;
-      margin-bottom: 20px;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0 14px;
+      margin-bottom: 24px;
+    }
+
+    .goal-header-row {
+      display: grid;
+      grid-template-columns: 205px 1fr 86px;
+      gap: 14px;
+      margin-bottom: 6px;
+    }
+
+    .goal-header-track {
+      position: relative;
+      height: 16px;
+    }
+
+    .goal-badge {
+      position: absolute;
+      left: 80%;
+      transform: translateX(-50%);
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      color: var(--coral);
+      white-space: nowrap;
     }
 
     .scenario-list {
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      gap: 16px;
       position: relative;
     }
 
     .scenario-row {
       display: grid;
-      grid-template-columns: 185px 1fr 78px;
+      grid-template-columns: 205px 1fr 86px;
       gap: 14px;
       align-items: center;
     }
 
     .sc-name {
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 700;
-      color: var(--text);
+      color: var(--ink);
+      line-height: 1.25;
     }
 
     .sc-desc {
@@ -294,15 +329,22 @@
 
     .bar-area {
       position: relative;
-      height: 30px;
-      background: #f1f5f9;
-      border-radius: 8px;
+      height: 28px;
+      background: linear-gradient(
+        to right,
+        var(--soft) 0%,
+        var(--soft) 80%,
+        var(--goal-bg) 80%,
+        var(--goal-bg) 100%
+      );
+      border-radius: 4px;
       overflow: visible;
     }
 
     .bar-main {
       height: 100%;
-      border-radius: 8px;
+      border-radius: 4px;
+      opacity: 0.92;
       transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
       position: relative;
       z-index: 2;
@@ -312,10 +354,10 @@
       position: absolute;
       top: 50%;
       transform: translateY(-50%);
-      height: 12px;
+      height: 10px;
       border-radius: 999px;
-      border: 1.5px solid rgba(15, 23, 42, 0.45);
-      background: rgba(15, 23, 42, 0.08);
+      border: 1.5px solid rgba(15, 23, 42, 0.55);
+      background: rgba(255, 255, 255, 0.55);
       z-index: 3;
       pointer-events: none;
       transition: left 0.35s ease, width 0.35s ease;
@@ -324,13 +366,13 @@
     .goal-line {
       position: absolute;
       left: 80%;
-      top: -4px;
-      bottom: -4px;
-      width: 2px;
+      top: -6px;
+      bottom: -6px;
+      width: 1.8px;
       background: repeating-linear-gradient(
         to bottom,
-        #ef4444 0px,
-        #ef4444 4px,
+        var(--coral) 0px,
+        var(--coral) 4px,
         transparent 4px,
         transparent 8px
       );
@@ -339,14 +381,15 @@
     }
 
     .sc-pct {
-      font-size: 18px;
+      font-size: 17.5px;
       font-weight: 800;
       text-align: right;
       font-variant-numeric: tabular-nums;
+      color: var(--ink);
     }
 
     .sc-pct.reached {
-      color: #059669;
+      color: var(--goal-ink);
     }
 
     .sc-bounds-txt {
@@ -358,9 +401,9 @@
 
     .axis-row {
       display: grid;
-      grid-template-columns: 185px 1fr 78px;
+      grid-template-columns: 205px 1fr 86px;
       gap: 14px;
-      margin-top: 8px;
+      margin-top: 10px;
     }
 
     .axis-ticks {
@@ -379,38 +422,39 @@
     .axis-ticks span.t20 { left: 20%; }
     .axis-ticks span.t40 { left: 40%; }
     .axis-ticks span.t60 { left: 60%; }
-    .axis-ticks span.t80 { left: 80%; color: #ef4444; font-weight: 700; }
+    .axis-ticks span.t80 { left: 80%; color: var(--coral); font-weight: 700; }
     .axis-ticks span.t100 { left: 100%; transform: translateX(-100%); }
 
     /* Best Next Language Recommendations */
     .rec-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(156px, 1fr));
       gap: 10px;
     }
 
     .rec-card {
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px;
-      background: #f8fafc;
+      border-radius: 10px;
+      padding: 13px 14px;
+      background: var(--surface);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 8px;
+      gap: 10px;
     }
 
     .rec-sc {
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.05em;
     }
 
     .rec-lang {
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--text);
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--ink);
+      margin-top: 2px;
     }
 
     .rec-gain {
@@ -423,42 +467,44 @@
       font-size: 12px;
       font-weight: 600;
       padding: 5px 10px;
-      border-radius: 8px;
-      border: 1px solid #cbd5e1;
-      background: #ffffff;
-      color: var(--text);
+      border-radius: 6px;
+      border: 1px solid #CBD5E1;
+      background: var(--bg);
+      color: var(--ink);
       cursor: pointer;
       transition: all 0.14s ease;
     }
 
     .rec-btn:hover {
-      background: #0f172a;
-      color: #ffffff;
-      border-color: #0f172a;
+      background: var(--ink);
+      color: #FFFFFF;
+      border-color: var(--ink);
     }
 
     footer {
-      margin-top: 18px;
-      padding-top: 14px;
+      margin-top: 22px;
+      padding-top: 12px;
       border-top: 1px solid var(--border);
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--muted);
+      line-height: 1.5;
     }
 
     .error-box {
       padding: 20px;
-      border-radius: 12px;
-      background: #fef2f2;
-      border: 1px solid #fecaca;
-      color: #991b1b;
+      border-radius: 10px;
+      background: #FFF1F2;
+      border: 1px solid #FECDD3;
+      color: #9F1239;
     }
 
-    @media (max-width: 680px) {
-      .scenario-row, .axis-row {
+    @media (max-width: 700px) {
+      .card { padding: 20px 18px; }
+      .scenario-row, .axis-row, .goal-header-row {
         grid-template-columns: 1fr;
         gap: 6px;
       }
-      .axis-row .spacer { display: none; }
+      .axis-row .spacer, .goal-header-row .spacer { display: none; }
       .sc-pct, .sc-bounds-txt { text-align: left; }
     }
   </style>
@@ -469,7 +515,7 @@
       <div class="eyebrow">Interactive Language Calculator</div>
       <h1>Who can you talk to with the languages you know?</h1>
       <p class="subtitle">
-        Type or select any combination of languages below to see what percentage of people you can hold a conversation with across five real-world scenarios.
+        Type or select any combination of languages to see what share of people you can hold a basic conversation with across five real-world contexts.
       </p>
 
       <div class="picker-box">
@@ -502,11 +548,16 @@
 
       <div class="chart-card">
         <div class="section-head">
-          <div class="section-title">Share of People You Can Talk To (80% target line in red)</div>
+          <div class="section-title">Share of people you can hold a conversation with</div>
           <label class="toggle">
             <input type="checkbox" id="toggle-bounds" />
             Show bilingual overlap bounds [min, max]
           </label>
+        </div>
+        <div class="goal-header-row">
+          <div class="spacer"></div>
+          <div class="goal-header-track"><span class="goal-badge">80% GOAL</span></div>
+          <div class="spacer"></div>
         </div>
         <div class="scenario-list" id="scenario-list"></div>
         <div class="axis-row">
@@ -524,12 +575,11 @@
       </div>
 
       <div class="section-head">
-        <div class="section-title">Best Next Language to Learn (Click to Test)</div>
+        <div class="section-title">Best next language to learn (click to test)</div>
       </div>
       <div class="rec-grid" id="rec-grid"></div>
 
       <footer id="footer">
-        Model: within-country conditional independence (noisy-OR) over 216 territories and 101 languages.
         Sources: Unicode CLDR, Special Eurobarometer 540 (2024), World Bank (2019–2025), Eurostat (2024), U.S. NTTO (2024), and verified overrides.
       </footer>
     </div>
@@ -554,7 +604,7 @@
         const nLangs = MODEL.languages.length;
         const nCountries = Object.keys(MODEL.scenarios[0]?.weights || {}).length;
         document.getElementById("footer").textContent =
-          `Model: within-country conditional independence (noisy-OR) over ${nCountries} territories and ${nLangs} languages. ` +
+          `Model: within-country conditional independence (noisy-OR) across ${nCountries} territories and ${nLangs} languages. ` +
           `Sources: Unicode CLDR, Special Eurobarometer 540 (2024), World Bank (2019–2025), Eurostat (2024), U.S. NTTO (2024), and verified overrides.`;
 
         wireControls();
@@ -607,7 +657,6 @@
     }
 
     function bestNextLanguage(scenario, langCodes) {
-      // Precompute uncovered share per country under current selection
       const uncovered = {};
       for (const [iso2, w] of Object.entries(scenario.weights)) {
         const cmap = MODEL.country_langs[iso2] || {};
@@ -675,7 +724,6 @@
     }
 
     function formatPct(val) {
-      // Floor to 2 decimals when in [79.9, 80.0) so 79.996% displays as "79.99%", never "80.00%" while unreached
       if (val >= 79.9 && val < 80.0) return (Math.floor(val * 100) / 100).toFixed(2) + "%";
       return val.toFixed(1) + "%";
     }
@@ -717,7 +765,7 @@
         const best = bestNextLanguage(sc, selected);
         if (!best) return "";
         return `
-          <div class="rec-card">
+          <div class="rec-card" style="border-top: 2.5px solid ${sc.color}">
             <div>
               <div class="rec-sc" style="color:${sc.color}">${sc.label}</div>
               <div class="rec-lang">${best.name}</div>
