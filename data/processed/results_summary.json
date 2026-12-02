@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_on": "2026-12-01",
+    "generated_on": "2026-12-02",
     "target_threshold_pct": 80.0,
     "construct": "L1 (CLDR base + census overrides for MX/ID/BR/HK) + conversational English L2 (27 non-EU overrides) + EU-27 L1/L2 conversational (Eurobarometer 540, 25 languages)",
     "model": "Within-country conditional independence (noisy-OR) with re-optimized [zero-overlap, max-overlap] sensitivity bounds",

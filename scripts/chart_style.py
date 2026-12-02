@@ -11,14 +11,14 @@ import matplotlib.ticker as mtick
 BG_COLOR = "#FAF9F6"
 PANEL_BG = "#FFFFFF"
 INK = "#0F172A"
-MUTED = "#64748B"
+MUTED = "#475569"
 LIGHT_GRID = "#E2E8F0"
 SOFT_GRAY = "#CBD5E1"
 CORAL = "#E11D48"
 
 SCENARIO_PALETTE = {
     "World Population": "#2563EB",
-    "Online Population": "#0D9488",
+    "Online Population": "#BE185D",
     "Global Travelers (2019)": "#D97706",
     "Tourists in the U.S. (2024, Top 14)": "#059669",
     "Tourists in EU-27 (2024)": "#7C3AED",

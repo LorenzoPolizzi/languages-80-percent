@@ -453,7 +453,7 @@ def export_interactive_model(countries: pd.DataFrame, country_languages: pd.Data
 
     scenario_defs = [
         ("world", "Everyone on Earth", "population", "#2563EB", "Random resident worldwide (World Bank 2025)"),
-        ("online", "People Online", "online_users", "#0D9488", "Random internet user (World Bank 2021–2025)"),
+        ("online", "People Online", "online_users", "#BE185D", "Random internet user (World Bank 2021–2025)"),
         ("travelers", "Global Travelers", "tourism_departures_imputed", "#D97706", "Outbound international trips (World Bank 2019)"),
         ("us_tourists", "Tourists in the U.S.", "us_foreign_arrivals_2024", "#059669", "Top-14 inbound markets (NTTO 2024, 80.6% of total)"),
         ("eu_tourists", "Tourists in Europe (EU-27)", "eu_foreign_arrivals_2024", "#7C3AED", "Foreign arrivals in EU-27 (Eurostat 2024, 90.2% retained)"),
